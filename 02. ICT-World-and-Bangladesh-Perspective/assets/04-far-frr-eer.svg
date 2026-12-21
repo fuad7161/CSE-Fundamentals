@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="380.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">FAR vs FRR: moving the match threshold</text>
+<rect x="90" y="80" width="180" height="270" fill="#fee2e2" fill-opacity="0.45"/>
+<rect x="510" y="80" width="180" height="270" fill="#fef3c7" fill-opacity="0.6"/>
+<line x1="90" y1="350" x2="710" y2="350" stroke="#334155" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="90" y1="350" x2="90" y2="60" stroke="#334155" stroke-width="2" marker-end="url(#ah)"/>
+<text x="78" y="85" text-anchor="end" font-size="13" fill="#334155">high</text>
+<text x="78" y="355" text-anchor="end" font-size="13" fill="#334155">0</text>
+<text x="30" y="215.0" transform="rotate(-90 30 215.0)" text-anchor="middle" font-size="14" fill="#0f172a">Error rate</text>
+<text x="90" y="374" font-size="13" fill="#334155">lenient (low threshold)</text>
+<text x="690" y="374" text-anchor="end" font-size="13" fill="#334155">strict (high threshold)</text>
+<text x="390.0" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Match threshold →</text>
+<path d="M90.0,82.8 L96.0,83.1 L102.0,83.5 L108.0,84.0 L114.0,84.5 L120.0,85.1 L126.0,85.7 L132.0,86.4 L138.0,87.2 L144.0,88.1 L150.0,89.1 L156.0,90.2 L162.0,91.4 L168.0,92.8 L174.0,94.4 L180.0,96.1 L186.0,98.0 L192.0,100.1 L198.0,102.5 L204.0,105.1 L210.0,107.9 L216.0,111.1 L222.0,114.5 L228.0,118.3 L234.0,122.4 L240.0,126.9 L246.0,131.7 L252.0,136.9 L258.0,142.5 L264.0,148.4 L270.0,154.8 L276.0,161.4 L282.0,168.4 L288.0,175.7 L294.0,183.2 L300.0,191.0 L306.0,198.9 L312.0,206.9 L318.0,215.0 L324.0,223.1 L330.0,231.1 L336.0,239.0 L342.0,246.8 L348.0,254.3 L354.0,261.6 L360.0,268.6 L366.0,275.2 L372.0,281.6 L378.0,287.5 L384.0,293.1 L390.0,298.3 L396.0,303.1 L402.0,307.6 L408.0,311.7 L414.0,315.5 L420.0,318.9 L426.0,322.1 L432.0,324.9 L438.0,327.5 L444.0,329.9 L450.0,332.0 L456.0,333.9 L462.0,335.6 L468.0,337.2 L474.0,338.6 L480.0,339.8 L486.0,340.9 L492.0,341.9 L498.0,342.8 L504.0,343.6 L510.0,344.3 L516.0,344.9 L522.0,345.5 L528.0,346.0 L534.0,346.5 L540.0,346.9 L546.0,347.2 L552.0,347.5 L558.0,347.8 L564.0,348.0 L570.0,348.3 L576.0,348.5 L582.0,348.6 L588.0,348.8 L594.0,348.9 L600.0,349.0 L606.0,349.2 L612.0,349.2 L618.0,349.3 L624.0,349.4 L630.0,349.5 L636.0,349.5 L642.0,349.6 L648.0,349.6 L654.0,349.7 L660.0,349.7 L666.0,349.7 L672.0,349.8 L678.0,349.8 L684.0,349.8 L690.0,349.8" fill="none" stroke="#dc2626" stroke-width="3.5"/>
+<path d="M90.0,349.8 L96.0,349.8 L102.0,349.8 L108.0,349.8 L114.0,349.7 L120.0,349.7 L126.0,349.7 L132.0,349.6 L138.0,349.6 L144.0,349.5 L150.0,349.5 L156.0,349.4 L162.0,349.3 L168.0,349.2 L174.0,349.2 L180.0,349.0 L186.0,348.9 L192.0,348.8 L198.0,348.6 L204.0,348.5 L210.0,348.3 L216.0,348.0 L222.0,347.8 L228.0,347.5 L234.0,347.2 L240.0,346.9 L246.0,346.5 L252.0,346.0 L258.0,345.5 L264.0,344.9 L270.0,344.3 L276.0,343.6 L282.0,342.8 L288.0,341.9 L294.0,340.9 L300.0,339.8 L306.0,338.6 L312.0,337.2 L318.0,335.6 L324.0,333.9 L330.0,332.0 L336.0,329.9 L342.0,327.5 L348.0,324.9 L354.0,322.1 L360.0,318.9 L366.0,315.5 L372.0,311.7 L378.0,307.6 L384.0,303.1 L390.0,298.3 L396.0,293.1 L402.0,287.5 L408.0,281.6 L414.0,275.2 L420.0,268.6 L426.0,261.6 L432.0,254.3 L438.0,246.8 L444.0,239.0 L450.0,231.1 L456.0,223.1 L462.0,215.0 L468.0,206.9 L474.0,198.9 L480.0,191.0 L486.0,183.2 L492.0,175.7 L498.0,168.4 L504.0,161.4 L510.0,154.8 L516.0,148.4 L522.0,142.5 L528.0,136.9 L534.0,131.7 L540.0,126.9 L546.0,122.4 L552.0,118.3 L558.0,114.5 L564.0,111.1 L570.0,107.9 L576.0,105.1 L582.0,102.5 L588.0,100.1 L594.0,98.0 L600.0,96.1 L606.0,94.4 L612.0,92.8 L618.0,91.4 L624.0,90.2 L630.0,89.1 L636.0,88.1 L642.0,87.2 L648.0,86.4 L654.0,85.7 L660.0,85.1 L666.0,84.5 L672.0,84.0 L678.0,83.5 L684.0,83.1 L690.0,82.8" fill="none" stroke="#d97706" stroke-width="3.5"/>
+<text x="126" y="74" font-size="15" font-weight="700" fill="#dc2626">FAR: impostor let in</text>
+<text x="654" y="74" text-anchor="end" font-size="15" font-weight="700" fill="#b45309">FRR: real user rejected</text>
+<line x1="390" y1="298" x2="390" y2="350" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="390.0" cy="298.3" r="8" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<rect x="410" y="286" width="132" height="24" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+<text x="476" y="303" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">EER (FAR = FRR)</text>
+<text x="180" y="334" text-anchor="middle" font-size="13" fill="#450a0a">weak security</text>
+<text x="600" y="334" text-anchor="middle" font-size="13" fill="#451a03">annoyed users</text>
+</svg>

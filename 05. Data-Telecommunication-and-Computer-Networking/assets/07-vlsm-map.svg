@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="880" height="370" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">VLSM: cutting 192.168.50.0/24 into right-sized pieces</text>
+<rect x="56.0" y="64" width="384.0" height="64" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="248.0" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Sales</text>
+<text x="248.0" y="112" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">/25 · 126 hosts</text>
+<rect x="440.0" y="64" width="192.0" height="64" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="536.0" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">HR</text>
+<text x="536.0" y="112" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">/26 · 62 hosts</text>
+<rect x="632.0" y="64" width="96.0" height="64" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="680.0" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">IT</text>
+<text x="680.0" y="112" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">/27 · 30 hosts</text>
+<rect x="728.0" y="64" width="96.0" height="64" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<rect x="728.0" y="64" width="96.0" height="64" fill="#fef3c7" stroke="#d97706" stroke-width="2" rx="4"/>
+<text x="776.0" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">WAN +</text>
+<text x="776.0" y="112" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">free</text>
+<line x1="56.0" y1="128" x2="56.0" y2="136" stroke="#334155" stroke-width="1.5"/>
+<text x="56.0" y="152" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.0</text>
+<line x1="440.0" y1="128" x2="440.0" y2="136" stroke="#334155" stroke-width="1.5"/>
+<text x="440.0" y="152" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.128</text>
+<line x1="632.0" y1="128" x2="632.0" y2="136" stroke="#334155" stroke-width="1.5"/>
+<text x="632.0" y="152" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.192</text>
+<line x1="728.0" y1="128" x2="728.0" y2="136" stroke="#334155" stroke-width="1.5"/>
+<text x="728.0" y="152" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.224</text>
+<text x="824.0" y="152" text-anchor="end" font-size="13.5" font-weight="600" fill="#334155">.255</text>
+<path d="M728.0,158 L56,202 M824.0,158 L824,202" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<text x="440.0" y="192" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d97706">zoom into .224 – .255</text>
+<rect x="56.0" y="210" width="96.0" height="64" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="104.0" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">WAN 1</text>
+<text x="104.0" y="258" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">/30 · 2 hosts</text>
+<rect x="152.0" y="210" width="96.0" height="64" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="200.0" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">WAN 2</text>
+<text x="200.0" y="258" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">/30 · 2 hosts</text>
+<rect x="248.0" y="210" width="576.0" height="64" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="536.0" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Free for growth</text>
+<text x="536.0" y="258" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">.232 – .255 (24 addresses)</text>
+<text x="56.0" y="296" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.224</text>
+<text x="152.0" y="296" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.228</text>
+<text x="248.0" y="296" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">.232</text>
+<text x="824" y="296" text-anchor="end" font-size="13.5" font-weight="600" fill="#334155">.255</text>
+<text x="440.0" y="350" text-anchor="middle" font-size="13.5" font-weight="400" fill="#475569">Width = number of addresses. Biggest need gets the first, biggest block; each next block starts where the last ended.</text>
+</svg>

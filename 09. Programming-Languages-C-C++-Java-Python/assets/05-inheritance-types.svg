@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="450.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Five types of inheritance (arrow = parent → child)</text>
+<rect x="16" y="56" width="164" height="280" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="98.0" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Single</text>
+<line x1="98.0" y1="142.0" x2="98.0" y2="163.0" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="98.0" cy="122" r="19" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="98.0" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">A</text>
+<circle cx="98.0" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="98.0" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">B</text>
+<text x="98.0" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">C++ ✓</text>
+<text x="98.0" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Java ✓</text>
+<rect x="192" y="56" width="164" height="280" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="274.0" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Multilevel</text>
+<line x1="274.0" y1="142.0" x2="274.0" y2="163.0" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="274.0" y1="206.0" x2="274.0" y2="227.0" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="274.0" cy="122" r="19" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="274.0" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">A</text>
+<circle cx="274.0" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="274.0" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">B</text>
+<circle cx="274.0" cy="250" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="274.0" y="255" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">C</text>
+<text x="274.0" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">C++ ✓</text>
+<text x="274.0" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Java ✓</text>
+<rect x="368" y="56" width="164" height="280" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="450.0" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Hierarchical</text>
+<line x1="440.2" y1="139.5" x2="425.4" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="459.8" y1="139.5" x2="474.6" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="450.0" cy="122" r="19" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450.0" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">A</text>
+<circle cx="414.16" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="414.16" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">B</text>
+<circle cx="485.84000000000003" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="485.84000000000003" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">C</text>
+<text x="450.0" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">C++ ✓</text>
+<text x="450.0" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Java ✓</text>
+<rect x="544" y="56" width="164" height="280" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="626.0" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Multiple</text>
+<line x1="599.9" y1="139.5" x2="614.8" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="652.1" y1="139.5" x2="637.2" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="590.16" cy="122" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="590.16" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">A</text>
+<circle cx="661.84" cy="122" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="661.84" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">B</text>
+<circle cx="626.0" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="626.0" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">C</text>
+<text x="626.0" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">C++ ✓</text>
+<text x="626.0" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Java: interfaces only</text>
+<rect x="720" y="56" width="164" height="280" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="802.0" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Hybrid (diamond)</text>
+<line x1="792.2" y1="139.5" x2="777.4" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="811.8" y1="139.5" x2="826.6" y2="165.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="775.9" y1="203.5" x2="790.8" y2="229.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="828.1" y1="203.5" x2="813.2" y2="229.9" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="802.0" cy="122" r="19" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="802.0" y="127" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">A</text>
+<circle cx="766.16" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="766.16" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">B</text>
+<circle cx="837.84" cy="186" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="837.84" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">C</text>
+<circle cx="802.0" cy="250" r="19" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="802.0" y="255" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">D</text>
+<text x="802.0" y="292" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">C++ ✓ (virtual base)</text>
+<text x="802.0" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Java: interfaces only</text>
+<text x="450.0" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#b91c1c">Red D in the diamond inherits A twice (via B and via C): the diamond problem.</text>
+</svg>

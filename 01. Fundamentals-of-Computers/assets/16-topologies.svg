@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<text x="450.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">The five basic network topologies</text>
+<rect x="20" y="50" width="276" height="255" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="158.0" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Bus</text>
+<text x="158.0" y="273" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">one backbone cable, terminators</text>
+<text x="158.0" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">backbone cut → all stop</text>
+<rect x="312" y="50" width="276" height="255" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="450.0" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Star</text>
+<text x="450.0" y="273" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">every PC has its own cable</text>
+<text x="450.0" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">centre fails → all stop</text>
+<rect x="604" y="50" width="276" height="255" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="742.0" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Ring</text>
+<text x="742.0" y="273" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">closed loop, data goes round</text>
+<text x="742.0" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">one break → ring stops</text>
+<rect x="20" y="320" width="276" height="255" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="158.0" y="346" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Mesh (full)</text>
+<text x="158.0" y="543" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">every PC linked to every PC</text>
+<text x="158.0" y="563" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">costly: 4 nodes need 6 links</text>
+<rect x="312" y="320" width="276" height="255" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="450.0" y="346" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Tree</text>
+<text x="450.0" y="543" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">stars joined in a hierarchy</text>
+<text x="450.0" y="563" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">root fails → branches cut</text>
+<line x1="50" y1="175" x2="266" y2="175" stroke="#0d9488" stroke-width="5"/>
+<rect x="42" y="165" width="10" height="20" fill="#0f172a"/>
+<rect x="264" y="165" width="10" height="20" fill="#0f172a"/>
+<line x1="90" y1="175" x2="90" y2="137" stroke="#64748b" stroke-width="2"/>
+<rect x="65.0" y="109.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="90.0" y="127.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC1</text>
+<line x1="158" y1="175" x2="158" y2="137" stroke="#64748b" stroke-width="2"/>
+<rect x="133.0" y="109.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="158.0" y="127.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC2</text>
+<line x1="226" y1="175" x2="226" y2="137" stroke="#64748b" stroke-width="2"/>
+<rect x="201.0" y="109.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="226.0" y="127.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC3</text>
+<line x1="124" y1="175" x2="124" y2="209" stroke="#64748b" stroke-width="2"/>
+<rect x="99.0" y="209.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="124.0" y="227.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC4</text>
+<line x1="192" y1="175" x2="192" y2="209" stroke="#64748b" stroke-width="2"/>
+<rect x="167.0" y="209.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="192.0" y="227.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC5</text>
+<line x1="450.0" y1="170" x2="360.0" y2="120" stroke="#64748b" stroke-width="2"/>
+<line x1="450.0" y1="170" x2="540.0" y2="120" stroke="#64748b" stroke-width="2"/>
+<line x1="450.0" y1="170" x2="360.0" y2="225" stroke="#64748b" stroke-width="2"/>
+<line x1="450.0" y1="170" x2="540.0" y2="225" stroke="#64748b" stroke-width="2"/>
+<line x1="450.0" y1="170" x2="450.0" y2="100" stroke="#64748b" stroke-width="2"/>
+<circle cx="450.0" cy="170" r="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="450.0" y="175" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Switch</text>
+<rect x="335.0" y="106.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="360.0" y="124.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC1</text>
+<rect x="515.0" y="106.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="540.0" y="124.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC2</text>
+<rect x="335.0" y="211.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="360.0" y="229.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC3</text>
+<rect x="515.0" y="211.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="540.0" y="229.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC4</text>
+<rect x="425.0" y="86.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="450.0" y="104.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC5</text>
+<circle cx="742.0" cy="172" r="66" fill="none" stroke="#0d9488" stroke-width="3"/>
+<rect x="717.0" y="92.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="742.0" y="110.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC1</text>
+<rect x="779.7697300754801" y="137.60487837125348" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="804.7697300754801" y="155.80487837125347" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC2</text>
+<rect x="755.7938266513032" y="211.39512162874652" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="780.7938266513032" y="229.5951216287465" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC3</text>
+<rect x="678.2061733486968" y="211.39512162874652" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="703.2061733486968" y="229.5951216287465" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC4</text>
+<rect x="654.2302699245199" y="137.60487837125348" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="679.2302699245199" y="155.80487837125347" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC5</text>
+<path d="M 772.0 152 A 36 36 0 0 1 772.0 192" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#aha)"/>
+<text x="734.0" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">token</text>
+<line x1="90" y1="390" x2="226" y2="390" stroke="#64748b" stroke-width="2"/>
+<line x1="90" y1="390" x2="90" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="90" y1="390" x2="226" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="226" y1="390" x2="90" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="226" y1="390" x2="226" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="90" y1="500" x2="226" y2="500" stroke="#64748b" stroke-width="2"/>
+<rect x="65.0" y="376.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="90.0" y="394.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC1</text>
+<rect x="201.0" y="376.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="226.0" y="394.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC2</text>
+<rect x="65.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="90.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC3</text>
+<rect x="201.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="226.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC4</text>
+<line x1="450.0" y1="382" x2="382" y2="442" stroke="#64748b" stroke-width="2"/>
+<line x1="450.0" y1="382" x2="518" y2="442" stroke="#64748b" stroke-width="2"/>
+<line x1="382" y1="442" x2="346" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="382" y1="442" x2="418" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="518" y1="442" x2="482" y2="500" stroke="#64748b" stroke-width="2"/>
+<line x1="518" y1="442" x2="554" y2="500" stroke="#64748b" stroke-width="2"/>
+<rect x="416.0" y="367" width="68" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="450.0" y="386.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Root</text>
+<rect x="348" y="427" width="68" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="382.0" y="446.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Switch</text>
+<rect x="484" y="427" width="68" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="518.0" y="446.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Switch</text>
+<rect x="321.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="346.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC1</text>
+<rect x="393.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="418.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC2</text>
+<rect x="457.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="482.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC3</text>
+<rect x="529.0" y="486.0" width="50" height="28" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="554.0" y="504.2" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">PC4</text>
+<rect x="604" y="320" width="276" height="255" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="742.0" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Remember</text>
+<text x="624" y="384" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Star</text>
+<text x="694" y="384" text-anchor="start" font-size="13" font-weight="400" fill="#334155">most common LAN today</text>
+<text x="624" y="418" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Bus</text>
+<text x="694" y="418" text-anchor="start" font-size="13" font-weight="400" fill="#334155">least cable</text>
+<text x="624" y="452" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Mesh</text>
+<text x="694" y="452" text-anchor="start" font-size="13" font-weight="400" fill="#334155">most reliable, most costly</text>
+<text x="624" y="486" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Ring</text>
+<text x="694" y="486" text-anchor="start" font-size="13" font-weight="400" fill="#334155">token passing</text>
+<text x="624" y="520" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Hybrid</text>
+<text x="694" y="520" text-anchor="start" font-size="13" font-weight="400" fill="#334155">mix of two or more</text>
+<rect x="624" y="541" width="22" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="652" y="554" text-anchor="start" font-size="13" font-weight="400" fill="#334155">PC / node</text>
+<rect x="744" y="541" width="22" height="16" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="772" y="554" text-anchor="start" font-size="13" font-weight="400" fill="#334155">central device</text>
+</svg>

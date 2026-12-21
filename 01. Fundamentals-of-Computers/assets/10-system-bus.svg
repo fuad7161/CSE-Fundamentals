@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<text x="430" y="34" font-size="18" text-anchor="middle" font-weight="700" fill="#0f172a">The system bus = three buses shared by everyone</text>
+<rect x="60" y="62" width="160" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="140" y="98" font-size="16" text-anchor="middle" font-weight="700" fill="#0f172a">CPU</text>
+<text x="140" y="120" font-size="13" text-anchor="middle" font-weight="400" fill="#334155">sends addresses</text>
+<rect x="350" y="62" width="160" height="80" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="430" y="98" font-size="16" text-anchor="middle" font-weight="700" fill="#0f172a">Memory (RAM)</text>
+<rect x="640" y="62" width="160" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="720" y="98" font-size="16" text-anchor="middle" font-weight="700" fill="#0f172a">I/O devices</text>
+<line x1="36" y1="215" x2="824" y2="215" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+<text x="206" y="203" font-size="15" font-weight="700" fill="#2563eb">Address bus <tspan font-size="13" font-weight="600" fill="#334155">· one-way</tspan></text>
+<text x="498" y="203" font-size="13" text-anchor="start" font-weight="600" fill="#334155">width n → 2ⁿ memory</text>
+<line x1="36" y1="285" x2="824" y2="285" stroke="#16a34a" stroke-width="9" stroke-linecap="round"/>
+<text x="206" y="273" font-size="15" font-weight="700" fill="#16a34a">Data bus <tspan font-size="13" font-weight="600" fill="#334155">· two-way</tspan></text>
+<text x="498" y="273" font-size="13" text-anchor="start" font-weight="600" fill="#334155">width = bits per transfer</text>
+<line x1="36" y1="355" x2="824" y2="355" stroke="#d97706" stroke-width="9" stroke-linecap="round"/>
+<text x="206" y="343" font-size="15" font-weight="700" fill="#d97706">Control bus <tspan font-size="13" font-weight="600" fill="#334155">· two-way</tspan></text>
+<text x="498" y="343" font-size="13" text-anchor="start" font-weight="600" fill="#334155">read, write, IRQ, clock</text>
+<line x1="100" y1="143" x2="100" y2="207" stroke="#2563eb" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="100" cy="215" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="140" y1="146" x2="140" y2="277" stroke="#16a34a" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="140" cy="285" r="5" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="180" y1="146" x2="180" y2="347" stroke="#d97706" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="180" cy="355" r="5" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+<line x1="390" y1="209" x2="390" y2="146" stroke="#2563eb" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="390" cy="215" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="430" y1="146" x2="430" y2="277" stroke="#16a34a" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="430" cy="285" r="5" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="470" y1="146" x2="470" y2="347" stroke="#d97706" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="470" cy="355" r="5" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+<line x1="680" y1="209" x2="680" y2="146" stroke="#2563eb" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="680" cy="215" r="5" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="720" y1="146" x2="720" y2="277" stroke="#16a34a" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="720" cy="285" r="5" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="760" y1="146" x2="760" y2="347" stroke="#d97706" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<circle cx="760" cy="355" r="5" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+<text x="430" y="405" font-size="13" text-anchor="middle" font-weight="400" fill="#334155">Every part taps the same three wire bundles; only one part can talk on a bus at a time (arbitration).</text>
+</svg>

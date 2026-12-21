@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 636" width="880" height="636" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<text x="440.0" y="34.0" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle" >Chomsky hierarchy: each language class sits inside the next</text>
+<ellipse cx="420" cy="332" rx="380" ry="262" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<ellipse cx="420" cy="332" rx="310" ry="192" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<ellipse cx="420" cy="332" rx="240" ry="124" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<ellipse cx="420" cy="332" rx="150" ry="60" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="420.0" y="100.0" font-size="15.5" font-weight="700" fill="#7c3aed" text-anchor="middle" >Type 0 · Recursively enumerable</text>
+<text x="420.0" y="120.0" font-size="13.5" font-weight="400" fill="#0f172a" text-anchor="middle" >Turing machine (infinite tape)  ·  e.g. the halting-problem set</text>
+<text x="420.0" y="170.0" font-size="15.5" font-weight="700" fill="#d97706" text-anchor="middle" >Type 1 · Context-sensitive</text>
+<text x="420.0" y="190.0" font-size="13.5" font-weight="400" fill="#0f172a" text-anchor="middle" >Linear bounded automaton  ·  e.g. aⁿbⁿcⁿ</text>
+<text x="420.0" y="238.0" font-size="15.5" font-weight="700" fill="#2563eb" text-anchor="middle" >Type 2 · Context-free</text>
+<text x="420.0" y="258.0" font-size="13.5" font-weight="400" fill="#0f172a" text-anchor="middle" >Pushdown automaton (FA + stack)  ·  e.g. aⁿbⁿ, balanced ( )</text>
+<text x="420.0" y="316.0" font-size="15.5" font-weight="700" fill="#16a34a" text-anchor="middle" >Type 3 · Regular</text>
+<text x="420.0" y="336.0" font-size="13.5" font-weight="400" fill="#0f172a" text-anchor="middle" >Finite automaton (DFA / NFA)</text>
+<text x="420.0" y="355.0" font-size="13.5" font-weight="400" fill="#0f172a" text-anchor="middle" >e.g. (0+1)*01</text>
+<line x1="842.0" y1="590.0" x2="842.0" y2="80.0" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)" />
+<text x="864.0" y="335.0" font-size="14" font-weight="700" fill="#334155" text-anchor="middle" transform="rotate(-90 864 335)">more power · more memory</text>
+<text x="420.0" y="620.0" font-size="13.5" font-weight="400" fill="#475569" text-anchor="middle" >Every regular language is also context-free, every context-free one is context-sensitive, and so on.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="430" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Anatomy of a relation (table): Student</text>
+<rect x="190" y="110" width="120" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="250.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">student_id</text>
+<rect x="310" y="110" width="130" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="375.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">name</text>
+<rect x="440" y="110" width="100" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="490.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">dept</text>
+<rect x="540" y="110" width="100" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="590.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">cgpa</text>
+<rect x="190" y="154" width="120" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="250.0" y="182" text-anchor="middle" font-size="15" fill="#0f172a">1</text>
+<rect x="310" y="154" width="130" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="375.0" y="182" text-anchor="middle" font-size="15" fill="#0f172a">Rahim</text>
+<rect x="440" y="154" width="100" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="490.0" y="182" text-anchor="middle" font-size="15" fill="#0f172a">CSE</text>
+<rect x="540" y="154" width="100" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="590.0" y="182" text-anchor="middle" font-size="15" fill="#0f172a">3.75</text>
+<rect x="190" y="198" width="120" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="250.0" y="226" text-anchor="middle" font-size="15" fill="#0f172a">2</text>
+<rect x="310" y="198" width="130" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="226" text-anchor="middle" font-size="15" fill="#0f172a">Karim</text>
+<rect x="440" y="198" width="100" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="490.0" y="226" text-anchor="middle" font-size="15" fill="#0f172a">EEE</text>
+<rect x="540" y="198" width="100" height="44" fill="#fef3c7" stroke="#94a3b8" stroke-width="1"/>
+<text x="590.0" y="226" text-anchor="middle" font-size="15" fill="#0f172a">3.20</text>
+<rect x="190" y="242" width="120" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="250.0" y="270" text-anchor="middle" font-size="15" fill="#0f172a">3</text>
+<rect x="310" y="242" width="130" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="270" text-anchor="middle" font-size="15" fill="#0f172a">Nusrat</text>
+<rect x="440" y="242" width="100" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="490.0" y="270" text-anchor="middle" font-size="15" fill="#0f172a">CSE</text>
+<rect x="540" y="242" width="100" height="44" fill="#fef3c7" stroke="#94a3b8" stroke-width="1"/>
+<text x="590.0" y="270" text-anchor="middle" font-size="15" fill="#0f172a">3.90</text>
+<rect x="190" y="286" width="120" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="250.0" y="314" text-anchor="middle" font-size="15" fill="#0f172a">4</text>
+<rect x="310" y="286" width="130" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="314" text-anchor="middle" font-size="15" fill="#0f172a">Fatema</text>
+<rect x="440" y="286" width="100" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="490.0" y="314" text-anchor="middle" font-size="15" fill="#0f172a">BBA</text>
+<rect x="540" y="286" width="100" height="44" fill="#fef3c7" stroke="#94a3b8" stroke-width="1"/>
+<text x="590.0" y="314" text-anchor="middle" font-size="15" fill="#0f172a">3.50</text>
+<rect x="190" y="330" width="120" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="250.0" y="358" text-anchor="middle" font-size="15" fill="#0f172a">5</text>
+<rect x="310" y="330" width="130" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="358" text-anchor="middle" font-size="15" fill="#0f172a">Tanvir</text>
+<rect x="440" y="330" width="100" height="44" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+<text x="490.0" y="358" text-anchor="middle" font-size="15" fill="#0f172a">CSE</text>
+<rect x="540" y="330" width="100" height="44" fill="#fef3c7" stroke="#94a3b8" stroke-width="1"/>
+<text x="590.0" y="358" text-anchor="middle" font-size="15" fill="#0f172a">2.95</text>
+<rect x="540" y="110" width="100" height="264" fill="none" stroke="#d97706" stroke-width="3" rx="3"/>
+<rect x="190" y="154" width="450" height="44" fill="none" stroke="#2563eb" stroke-width="3" rx="3"/>
+<text x="190" y="96" font-size="14" fill="#334155">Header row = <tspan font-weight="700" fill="#7c3aed">schema</tspan>  Student(student_id, name, dept, cgpa)</text>
+<path d="M190,392 v10 H640 v-10" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<text x="415.0" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#7c3aed">Degree = 4 (number of columns / attributes)</text>
+<path d="M658,154 h10 V374 h-10" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="678" y="260.0" font-size="15" font-weight="700" fill="#0d9488">Cardinality = 5</text>
+<text x="678" y="280.0" font-size="13" fill="#334155">(number of rows / tuples)</text>
+<text x="30" y="172.0" font-size="15" font-weight="700" fill="#2563eb">Tuple / row / record</text>
+<text x="30" y="190.0" font-size="13" fill="#334155">one student</text>
+<line x1="150" y1="192.0" x2="184" y2="176.0" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<text x="30" y="130" font-size="15" font-weight="700" fill="#7c3aed">Attribute / column</text>
+<text x="30" y="148" font-size="13" fill="#334155">one property</text>
+<text x="678" y="80" font-size="15" font-weight="700" fill="#d97706">Domain of cgpa</text>
+<text x="678" y="98" font-size="13" fill="#334155">allowed values 0.00 – 4.00</text>
+<line x1="674" y1="86" x2="634" y2="114" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<text x="30" y="286" font-size="15" font-weight="700" fill="#0f172a">All 5 rows now</text>
+<text x="30" y="304" font-size="13" fill="#334155">= the <tspan font-weight="700">instance</tspan></text>
+<text x="30" y="322" font-size="13" fill="#334155">(changes with every INSERT)</text>
+<text x="430" y="460" text-anchor="middle" font-size="13" fill="#334155">Relation = table · Tuple = row · Attribute = column · Schema rarely changes, instance changes often</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d9488"/></marker></defs>
+<text x="440.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Forwarding: send the result straight to the next ALU</text>
+<text x="20" y="62" text-anchor="start" font-size="15" font-weight="700" fill="#0f172a">A) ALU result → next instruction: 0 stalls</text>
+<text x="236.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 1</text>
+<text x="328.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 2</text>
+<text x="420.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 3</text>
+<text x="512.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 4</text>
+<text x="604.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 5</text>
+<text x="696.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 6</text>
+<text x="788.0" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 7</text>
+<text x="178" y="121" text-anchor="end" font-size="14" font-weight="700" fill="#0f172a">ADD R1,R2,R3</text>
+<rect x="190" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="466" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="558" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="650" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="742" y="98" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="193" y="101" width="86" height="30" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="236.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">IF</text>
+<rect x="285" y="101" width="86" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="328.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">ID</text>
+<rect x="377" y="101" width="86" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="420.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">EX</text>
+<rect x="469" y="101" width="86" height="30" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="512.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">MEM</text>
+<rect x="561" y="101" width="86" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="604.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">WB</text>
+<text x="178" y="167" text-anchor="end" font-size="14" font-weight="700" fill="#0f172a">SUB R4,R1,R5</text>
+<rect x="190" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="466" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="558" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="650" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="742" y="144" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="285" y="147" width="86" height="30" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="328.0" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">IF</text>
+<rect x="377" y="147" width="86" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="420.0" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">ID</text>
+<rect x="469" y="147" width="86" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="512.0" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">EX</text>
+<rect x="561" y="147" width="86" height="30" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="604.0" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">MEM</text>
+<rect x="653" y="147" width="86" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="696.0" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">WB</text>
+<path d="M452,131 C460,148 462,154 472,162.0" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#ahg)"/>
+<text x="832" y="206" text-anchor="end" font-size="13" font-weight="600" fill="#15803d">R1 ready at the end of EX (cycle 3), used at the start of EX (cycle 4): just in time</text>
+<text x="20" y="250" text-anchor="start" font-size="15" font-weight="700" fill="#0f172a">B) LOAD result → next instruction: 1 stall even with forwarding</text>
+<text x="236.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 1</text>
+<text x="328.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 2</text>
+<text x="420.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 3</text>
+<text x="512.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 4</text>
+<text x="604.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 5</text>
+<text x="696.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 6</text>
+<text x="788.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">cycle 7</text>
+<text x="178" y="309" text-anchor="end" font-size="14" font-weight="700" fill="#0f172a">LW R1,0(R2)</text>
+<rect x="190" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="466" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="558" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="650" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="742" y="286" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="193" y="289" width="86" height="30" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="236.0" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">IF</text>
+<rect x="285" y="289" width="86" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="328.0" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">ID</text>
+<rect x="377" y="289" width="86" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="420.0" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">EX</text>
+<rect x="469" y="289" width="86" height="30" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="512.0" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">MEM</text>
+<rect x="561" y="289" width="86" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="604.0" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">WB</text>
+<text x="178" y="355" text-anchor="end" font-size="14" font-weight="700" fill="#0f172a">SUB R4,R1,R5</text>
+<rect x="190" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="282" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="374" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="466" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="558" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="650" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="742" y="332" width="92" height="36" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="285" y="335" width="86" height="30" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="328.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">IF</text>
+<rect x="377" y="335" width="86" height="30" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="420.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">ID</text>
+<rect x="469" y="335" width="86" height="30" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="512.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">bubble</text>
+<rect x="561" y="335" width="86" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="604.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">EX</text>
+<rect x="653" y="335" width="86" height="30" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="696.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">MEM</text>
+<rect x="745" y="335" width="86" height="30" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="788.0" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">WB</text>
+<path d="M548,319 C518,334 496,330 474,340" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ahr)"/>
+<path d="M552,319 C560,336 560,342 566,350.0" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#ahg)"/>
+<text x="20" y="398" text-anchor="start" font-size="13" font-weight="600" fill="#b91c1c">✘ red: data is ready only at the end of cycle 4, it cannot go back to the start of cycle 4</text>
+<text x="20" y="418" text-anchor="start" font-size="13" font-weight="600" fill="#15803d">✔ green: after one bubble, MEM/WB forwards R1 to EX in cycle 5</text>
+</svg>

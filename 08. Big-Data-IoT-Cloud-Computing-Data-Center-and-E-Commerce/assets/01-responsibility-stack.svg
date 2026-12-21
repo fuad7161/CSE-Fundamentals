@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Who manages which layer? (blue = you, green = cloud provider)</text>
+<text x="276.0" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">On-premises</text>
+<text x="276.0" y="86" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">your own server room</text>
+<rect x="200" y="110" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="148" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="186" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="224" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="262" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="300" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="338" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="376" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="398" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="200" y="414" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276.0" y="436" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<text x="440.0" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">IaaS</text>
+<text x="440.0" y="86" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. AWS EC2</text>
+<rect x="364" y="110" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440.0" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="364" y="148" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440.0" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="364" y="186" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440.0" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="364" y="224" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440.0" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="364" y="262" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="364" y="300" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="364" y="338" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="364" y="376" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="398" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="364" y="414" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="440.0" y="436" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<text x="604.0" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">PaaS</text>
+<text x="604.0" y="86" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. Heroku</text>
+<rect x="528" y="110" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="604.0" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="528" y="148" width="152" height="33" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="604.0" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">You</text>
+<rect x="528" y="186" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="224" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="262" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="300" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="338" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="376" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="398" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="528" y="414" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="604.0" y="436" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<text x="768.0" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">SaaS</text>
+<text x="768.0" y="86" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. Gmail</text>
+<rect x="692" y="110" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="148" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="186" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="224" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="246" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="262" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="284" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="300" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="322" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="338" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="360" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="376" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="398" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<rect x="692" y="414" width="152" height="33" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="768.0" y="436" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Provider</text>
+<text x="186" y="132" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Applications</text>
+<text x="186" y="170" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Data</text>
+<text x="186" y="208" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Runtime</text>
+<text x="186" y="246" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Middleware</text>
+<text x="186" y="284" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Operating system</text>
+<text x="186" y="322" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Virtualization</text>
+<text x="186" y="360" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Servers</text>
+<text x="186" y="398" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Storage</text>
+<text x="186" y="436" text-anchor="end" font-size="14" font-weight="600" fill="#0f172a">Networking</text>
+<line x1="360" y1="258" x2="520" y2="258" stroke="#b45309" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="524" y1="182" x2="684" y2="182" stroke="#b45309" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="30" y="476" text-anchor="start" font-size="14" font-weight="400" fill="#334155">Read across: the dashed line moves UP from IaaS to PaaS to SaaS, so the provider does more and you do less.</text>
+<text x="30" y="498" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">Control (and work for you): On-premises  &gt;  IaaS  &gt;  PaaS  &gt;  SaaS</text>
+<text x="30" y="520" text-anchor="start" font-size="13" font-weight="400" fill="#334155">In SaaS the provider stores and manages the data, but you still OWN it and control who can see it.</text>
+</svg>

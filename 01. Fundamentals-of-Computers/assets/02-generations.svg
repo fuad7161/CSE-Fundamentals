@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Five generations: one new switching part each time</text>
+<rect x="20" y="56" width="162" height="300" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<circle cx="101" cy="86" r="17" fill="#64748b"/><text x="101" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1st</text>
+<rect x="79" y="116" width="44" height="64" rx="22" fill="#ffffff" stroke="#64748b" stroke-width="2"/><polyline points="91,170 91,140 97,132 105,132 111,140 111,170" fill="none" stroke="#d97706" stroke-width="2.5"/><rect x="83" y="180" width="36" height="14" rx="3" fill="#64748b"/><line x1="91" y1="194" x2="91" y2="206" stroke="#334155" stroke-width="2.5"/><line x1="101" y1="194" x2="101" y2="206" stroke="#334155" stroke-width="2.5"/><line x1="111" y1="194" x2="111" y2="206" stroke="#334155" stroke-width="2.5"/>
+<text x="101" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Vacuum tube</text>
+<text x="101" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#64748b">1940–1956</text>
+<text x="101" y="284" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Magnetic drum memory</text>
+<text x="101" y="306" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Machine language</text>
+<text x="101" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. ENIAC, UNIVAC</text>
+<rect x="190" y="56" width="162" height="300" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="271" cy="86" r="17" fill="#2563eb"/><text x="271" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2nd</text>
+<path d="M253,176 L253,146 A18,18 0 0 1 289,146 L289,176 Z" fill="#1e293b"/><line x1="261" y1="176" x2="261" y2="206" stroke="#334155" stroke-width="2.5"/><line x1="271" y1="176" x2="271" y2="206" stroke="#334155" stroke-width="2.5"/><line x1="281" y1="176" x2="281" y2="206" stroke="#334155" stroke-width="2.5"/>
+<text x="271" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Transistor</text>
+<text x="271" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">1956–1963</text>
+<text x="271" y="284" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Magnetic core memory</text>
+<text x="271" y="306" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Assembly, FORTRAN</text>
+<text x="271" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. IBM 1401, 1620</text>
+<rect x="360" y="56" width="162" height="300" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<circle cx="441" cy="86" r="17" fill="#0d9488"/><text x="441" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3rd</text>
+<line x1="413.0" y1="132" x2="413.0" y2="190" stroke="#94a3b8" stroke-width="3"/><line x1="424.2" y1="132" x2="424.2" y2="190" stroke="#94a3b8" stroke-width="3"/><line x1="435.4" y1="132" x2="435.4" y2="190" stroke="#94a3b8" stroke-width="3"/><line x1="446.6" y1="132" x2="446.6" y2="190" stroke="#94a3b8" stroke-width="3"/><line x1="457.8" y1="132" x2="457.8" y2="190" stroke="#94a3b8" stroke-width="3"/><line x1="469.0" y1="132" x2="469.0" y2="190" stroke="#94a3b8" stroke-width="3"/><rect x="405" y="140" width="72" height="42" rx="4" fill="#1e293b"/><circle cx="415" cy="150" r="4" fill="#64748b"/>
+<text x="441" y="238" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Integrated circuit</text>
+<text x="441" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">1964–1971</text>
+<text x="441" y="284" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">SSI / MSI chips</text>
+<text x="441" y="306" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">BASIC, Pascal, OS</text>
+<text x="441" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. IBM System/360</text>
+<rect x="530" y="56" width="162" height="300" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="611" cy="86" r="17" fill="#7c3aed"/><text x="611" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4th</text>
+<line x1="587" y1="118" x2="587" y2="206" stroke="#94a3b8" stroke-width="3"/><line x1="567" y1="138" x2="655" y2="138" stroke="#94a3b8" stroke-width="3"/><line x1="599" y1="118" x2="599" y2="206" stroke="#94a3b8" stroke-width="3"/><line x1="567" y1="150" x2="655" y2="150" stroke="#94a3b8" stroke-width="3"/><line x1="611" y1="118" x2="611" y2="206" stroke="#94a3b8" stroke-width="3"/><line x1="567" y1="162" x2="655" y2="162" stroke="#94a3b8" stroke-width="3"/><line x1="623" y1="118" x2="623" y2="206" stroke="#94a3b8" stroke-width="3"/><line x1="567" y1="174" x2="655" y2="174" stroke="#94a3b8" stroke-width="3"/><line x1="635" y1="118" x2="635" y2="206" stroke="#94a3b8" stroke-width="3"/><line x1="567" y1="186" x2="655" y2="186" stroke="#94a3b8" stroke-width="3"/><rect x="576" y="127" width="70" height="70" rx="5" fill="#1e293b"/><text x="611" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">CPU</text>
+
+<text x="611" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Microprocessor</text>
+<text x="611" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">1971–present</text>
+<text x="611" y="284" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">LSI / VLSI chips</text>
+<text x="611" y="306" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">GUI, PCs, networks</text>
+<text x="611" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. IBM PC, Mac</text>
+<rect x="700" y="56" width="162" height="300" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<circle cx="781" cy="86" r="17" fill="#16a34a"/><text x="781" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5th</text>
+<line x1="745" y1="135" x2="781" y2="124" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="135" x2="781" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="135" x2="781" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="135" x2="781" y2="200" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="162" x2="781" y2="124" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="162" x2="781" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="162" x2="781" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="162" x2="781" y2="200" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="189" x2="781" y2="124" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="189" x2="781" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="189" x2="781" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="745" y1="189" x2="781" y2="200" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="124" x2="817" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="124" x2="817" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="148" x2="817" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="148" x2="817" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="176" x2="817" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="176" x2="817" y2="176" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="200" x2="817" y2="148" stroke="#86efac" stroke-width="1.5"/><line x1="781" y1="200" x2="817" y2="176" stroke="#86efac" stroke-width="1.5"/><circle cx="745" cy="135" r="7" fill="#16a34a"/><circle cx="745" cy="162" r="7" fill="#16a34a"/><circle cx="745" cy="189" r="7" fill="#16a34a"/><circle cx="781" cy="124" r="7" fill="#16a34a"/><circle cx="781" cy="148" r="7" fill="#16a34a"/><circle cx="781" cy="176" r="7" fill="#16a34a"/><circle cx="781" cy="200" r="7" fill="#16a34a"/><circle cx="817" cy="148" r="7" fill="#16a34a"/><circle cx="817" cy="176" r="7" fill="#16a34a"/>
+<text x="781" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">AI and ULSI</text>
+<text x="781" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">Present &amp; beyond</text>
+<text x="781" y="284" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">ULSI chips</text>
+<text x="781" y="306" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Prolog, natural lang.</text>
+<text x="781" y="330" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. AI, robots</text>
+<line x1="40" y1="382" x2="840" y2="382" stroke="#334155" stroke-width="3" marker-end="url(#ah)"/>
+<text x="440.0" y="410" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">each step: smaller · faster · cheaper · less heat and power · more reliable</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 445" width="760" height="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="380" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">ICT = IT + Communication Technology</text>
+<ellipse cx="380" cy="235" rx="355" ry="172" fill="#fef3c7" fill-opacity="0.45" stroke="#d97706" stroke-width="2.5"/>
+<text x="380" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#451a03">ICT</text>
+<circle cx="300" cy="245" r="140" fill="#ede9fe" fill-opacity="0.85" stroke="#7c3aed" stroke-width="2.5"/>
+<circle cx="460" cy="245" r="140" fill="#ccfbf1" fill-opacity="0.7" stroke="#0d9488" stroke-width="2.5"/>
+<text x="230" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#2e1065">IT</text>
+<text x="230" y="200" text-anchor="middle" font-size="13" fill="#334155">store + process</text>
+<text x="232" y="240" text-anchor="middle" font-size="14" fill="#0f172a">Computer, server</text>
+<text x="232" y="262" text-anchor="middle" font-size="14" fill="#0f172a">Software, OS</text>
+<text x="232" y="284" text-anchor="middle" font-size="14" fill="#0f172a">Database</text>
+<text x="232" y="306" text-anchor="middle" font-size="14" fill="#0f172a">Offline Excel file</text>
+<text x="530" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e">Communication</text>
+<text x="530" y="200" text-anchor="middle" font-size="13" fill="#334155">send + receive</text>
+<text x="530" y="240" text-anchor="middle" font-size="14" fill="#0f172a">Phone, mobile</text>
+<text x="530" y="262" text-anchor="middle" font-size="14" fill="#0f172a">Internet, fibre</text>
+<text x="530" y="284" text-anchor="middle" font-size="14" fill="#0f172a">Satellite</text>
+<text x="530" y="306" text-anchor="middle" font-size="14" fill="#0f172a">TV, radio</text>
+<text x="380" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#052e16">Services</text>
+<text x="380" y="248" text-anchor="middle" font-size="13" fill="#0f172a">bKash, Nagad</text>
+<text x="380" y="268" text-anchor="middle" font-size="13" fill="#0f172a">e-passport</text>
+<text x="380" y="288" text-anchor="middle" font-size="13" fill="#0f172a">video call</text>
+<text x="380" y="308" text-anchor="middle" font-size="13" fill="#0f172a">e-learning</text>
+<text x="380" y="428" text-anchor="middle" font-size="14" fill="#334155">IT ⊂ ICT : every IT system is part of ICT, but not the other way round</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="410.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" >Half adder: one XOR + one AND adds two bits</text>
+<rect x="26" y="110" width="44" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="48" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a" >A</text>
+<rect x="26" y="290" width="44" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="48" y="316" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a" >B</text>
+<path d="M70,130 H150 V102 H306" stroke="#0f172a" stroke-width="2.2" fill="none"/>
+<path d="M150,130 V252 H300" stroke="#0f172a" stroke-width="2.2" fill="none"/>
+<circle cx="150" cy="130" r="5" fill="#0f172a"/>
+<path d="M70,310 H230 V126 H306" stroke="#0f172a" stroke-width="2.2" fill="none"/>
+<path d="M230,310 V276 H300" stroke="#0f172a" stroke-width="2.2" fill="none"/>
+<circle cx="230" cy="310" r="5" fill="#0f172a"/>
+<line x1="222" y1="252" x2="238" y2="252" stroke="#ffffff" stroke-width="5"/>
+<path d="M222,252 A8,8 0 0 1 238,252" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M300,90 Q335.2,90 364,114.0 Q335.2,138 300,138 Q317.92,114.0 300,90 Z" fill="#fef3c7" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M291,90 Q308.92,114.0 291,138" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+<path d="M300,240 H340.0 A24.0,24.0 0 0 1 340.0,288 H300 Z" fill="#fef3c7" stroke="#0f172a" stroke-width="2.2"/>
+<text x="330" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706" >XOR</text>
+<text x="330" y="312" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706" >AND</text>
+<line x1="364" y1="114" x2="520" y2="114" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="364" y1="264" x2="520" y2="264" stroke="#0f172a" stroke-width="2.2"/>
+<rect x="520" y="94" width="110" height="40" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="575" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" >Sum = A ⊕ B</text>
+<rect x="520" y="244" width="110" height="40" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="575" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" >Carry = A·B</text>
+<rect x="660" y="110" width="140" height="156" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="680" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b" >A</text>
+<text x="708" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b" >B</text>
+<text x="746" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b" >S</text>
+<text x="782" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b" >C</text>
+<line x1="726" y1="114" x2="726" y2="262" stroke="#64748b"/>
+<text x="680" y="162" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="708" y="162" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="746" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="782" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="680" y="192" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="708" y="192" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="746" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="782" y="192" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="680" y="222" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="708" y="222" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="746" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="782" y="222" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="680" y="252" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="708" y="252" text-anchor="middle" font-size="15" font-weight="400" fill="#334155" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="746" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="782" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#16a34a" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="730.0" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309" >1 + 1 = 10₂</text>
+<text x="730.0" y="308" text-anchor="middle" font-size="13" font-weight="400" fill="#334155" >Sum 0, Carry 1</text>
+<text x="410.0" y="382" text-anchor="middle" font-size="13" font-weight="600" fill="#334155" >Each input wire splits (● dot = joined, hump = wires cross without joining) so A and B reach BOTH gates</text>
+</svg>

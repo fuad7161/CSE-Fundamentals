@@ -7,10 +7,13 @@ Output: site/index.html + site/vendor/mermaid.min.js (open index.html in any bro
 Re-run after editing or adding any .md file.
 Topic order and parts come from scripts/outline.json: add new files there.
 """
+import base64
+import os
 import json
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "scripts" / "site_template.html"
@@ -44,6 +47,20 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+SVG_IMG = re.compile(r"!\[([^\]]*)\]\(([^)\s]+\.svg)\)")
+
+
+def inline_svgs(body: str, path: Path) -> str:
+    """Embed local SVG figures (e.g. ![Figure: ...](assets/x.svg)) as data URIs so the site stays one file."""
+    def repl(m: re.Match) -> str:
+        src = (path.parent / unquote(m.group(2))).resolve()
+        if not src.is_file():
+            raise SystemExit(f"{path.relative_to(ROOT)} links to missing figure {m.group(2)}")
+        data = base64.b64encode(src.read_bytes()).decode("ascii")
+        return f"![{m.group(1)}](data:image/svg+xml;base64,{data})"
+    return SVG_IMG.sub(repl, body)
+
+
 def build_topic(path: Path) -> dict:
     md = path.read_text(encoding="utf-8")
     lines = md.splitlines()
@@ -59,7 +76,9 @@ def build_topic(path: Path) -> dict:
         title = re.sub(r"^\d+\.\s*", "", path.stem).replace("-", " ").replace("_", " ").title()
     body = "\n".join(lines).strip() + "\n"
     m = re.match(r"^(\d+)\.", path.name)
-    words = len(re.findall(r"\w+", body))
+    # Count words in prose only: diagram code is not reading time.
+    words = len(re.findall(r"\w+", re.sub(r"```mermaid.*?```", "", body, flags=re.S)))
+    body = inline_svgs(body, path)
     return {
         "id": m.group(1) if m else slug(path.stem),
         "num": m.group(1) if m else "",
@@ -98,7 +117,9 @@ def main() -> None:
     html = html.replace("/*__MARKED__*/", marked, 1).replace("/*__DATA__*/null", data, 1)
 
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(html, encoding="utf-8")
+    tmp = OUT.with_name(f".index.{os.getpid()}.tmp")
+    tmp.write_text(html, encoding="utf-8")
+    tmp.replace(OUT)  # atomic: a browser never sees a half-written page
     (OUT.parent / "vendor").mkdir(exist_ok=True)
     shutil.copy(ROOT / "scripts" / "vendor" / "mermaid.min.js", OUT.parent / "vendor" / "mermaid.min.js")
     n = sum(len(s["topics"]) for s in subjects)

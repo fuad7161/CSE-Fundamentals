@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" width="880" height="640" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="440.0" y="34" font-size="18" font-weight="700" text-anchor="middle" fill="#0f172a">The Linux directory tree: one tree, one root "/"</text>
+<rect x="30" y="70" width="26.4" height="22" rx="5" fill="#fde68a" stroke="#b45309" stroke-width="1.6"/>
+<text x="43.2" y="86" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">/</text>
+<text x="250" y="86" font-size="13" fill="#334155">root directory: the top of everything</text>
+<rect x="60" y="99" width="43.2" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="81.6" y="115" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">bin</text>
+<text x="250" y="115" font-size="13" fill="#334155">essential user commands (ls, cp, mv)</text>
+<rect x="60" y="128" width="51.6" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="85.8" y="144" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">sbin</text>
+<text x="250" y="144" font-size="13" fill="#334155">admin commands (fdisk, reboot)</text>
+<rect x="60" y="157" width="51.6" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="85.8" y="173" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">boot</text>
+<text x="250" y="173" font-size="13" fill="#334155">kernel image + GRUB bootloader</text>
+<rect x="60" y="186" width="43.2" height="22" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="81.6" y="202" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">dev</text>
+<text x="250" y="202" font-size="13" fill="#334155">device files (/dev/sda, /dev/null)</text>
+<rect x="60" y="215" width="43.2" height="22" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="81.6" y="231" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">etc</text>
+<text x="250" y="231" font-size="13" fill="#334155">configuration files</text>
+<rect x="90" y="244" width="68.4" height="22" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="124.2" y="260" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">passwd</text>
+<text x="250" y="260" font-size="13" fill="#334155">user accounts</text>
+<rect x="90" y="273" width="68.4" height="22" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+<text x="124.2" y="289" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">shadow</text>
+<text x="250" y="289" font-size="13" fill="#334155">password hashes (root only)</text>
+<rect x="60" y="302" width="51.6" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="85.8" y="318" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">home</text>
+<text x="250" y="318" font-size="13" fill="#334155">home folders of normal users</text>
+<rect x="90" y="331" width="60.0" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="120.0" y="347" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">rahim</text>
+<text x="250" y="347" font-size="13" fill="#334155">= ~ when rahim is logged in</text>
+<rect x="120" y="360" width="93.60000000000001" height="22" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="166.8" y="376" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">Documents</text>
+<rect x="120" y="389" width="93.60000000000001" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="166.8" y="405" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">Downloads</text>
+<rect x="60" y="418" width="51.6" height="22" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="85.8" y="434" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">root</text>
+<text x="250" y="434" font-size="13" fill="#334155">home of the root user (not "/")</text>
+<rect x="60" y="447" width="51.6" height="22" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.6"/>
+<text x="85.8" y="463" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">proc</text>
+<text x="250" y="463" font-size="13" fill="#334155">virtual: kernel + process info</text>
+<rect x="60" y="476" width="43.2" height="22" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="81.6" y="492" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">tmp</text>
+<text x="250" y="492" font-size="13" fill="#334155">temporary files (sticky bit 1777)</text>
+<rect x="60" y="505" width="43.2" height="22" rx="5" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="81.6" y="521" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">usr</text>
+<text x="250" y="521" font-size="13" fill="#334155">installed programs, libraries</text>
+<rect x="60" y="534" width="43.2" height="22" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="81.6" y="550" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">var</text>
+<text x="250" y="550" font-size="13" fill="#334155">changing data: logs, mail, spool</text>
+<rect x="90" y="563" width="43.2" height="22" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="111.6" y="579" font-size="14" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">log</text>
+<text x="250" y="579" font-size="13" fill="#334155">log files (/var/log/syslog)</text>
+<path d="M42,92 V110 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V139 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V168 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V197 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V226 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M72,237 V255 H90" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M72,237 V284 H90" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V313 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M72,324 V342 H90" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M102,353 V371 H120" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M102,353 V400 H120" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V429 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V458 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V487 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V516 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M42,92 V545 H60" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M72,556 V574 H90" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="223.60000000000002" y="376" font-size="13" font-weight="700" fill="#16a34a">◀ you are here</text>
+<rect x="30" y="606" width="16" height="16" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="52" y="619" font-size="13" fill="#334155">programs / system</text>
+<rect x="186.4" y="606" width="16" height="16" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="208.4" y="619" font-size="13" fill="#334155">configuration</text>
+<rect x="314.0" y="606" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="336.0" y="619" font-size="13" fill="#334155">user homes</text>
+<rect x="420.0" y="606" width="16" height="16" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="442.0" y="619" font-size="13" fill="#334155">devices / virtual</text>
+<rect x="576.4" y="606" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="598.4" y="619" font-size="13" fill="#334155">changing / temporary</text>
+<rect x="560" y="70" width="300" height="370" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="576" y="98" font-size="15" font-weight="700" fill="#0f172a">Paths from "you are here"</text>
+<text x="576" y="122" font-size="13" fill="#334155">pwd prints:</text>
+<text x="576" y="142" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#16a34a">/home/rahim/Documents</text>
+<circle cx="586" cy="171" r="11" fill="#2563eb"/><text x="586" y="176" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="604" y="176" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">cd ..</text>
+<text x="604" y="195" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">→ /home/rahim</text>
+<circle cx="586" cy="217" r="11" fill="#2563eb"/><text x="586" y="222" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="604" y="222" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">cd ../..</text>
+<text x="604" y="241" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">→ /home</text>
+<circle cx="586" cy="263" r="11" fill="#2563eb"/><text x="586" y="268" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="604" y="268" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">cd ../Downloads</text>
+<text x="604" y="287" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">→ /home/rahim/Downloads</text>
+<circle cx="586" cy="309" r="11" fill="#2563eb"/><text x="586" y="314" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="604" y="314" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">cd ~</text>
+<text x="604" y="333" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">→ /home/rahim</text>
+<circle cx="586" cy="355" r="11" fill="#2563eb"/><text x="586" y="360" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="604" y="360" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#0f172a">cd /etc</text>
+<text x="604" y="379" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">→ /etc  (absolute)</text>
+<text x="576" y="426" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#334155">.. = parent   . = here   ~ = home</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" width="880" height="470" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<text x="440.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Inside the first sector (MBR) and the two disk layouts</text>
+<circle cx="34" cy="72" r="12" fill="#0f172a"/><text x="34" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">1</text>
+<text x="54" y="77" text-anchor="start" font-size="15" font-weight="700" fill="#0f172a">The MBR sector: 512 bytes (not to scale)</text>
+<rect x="30" y="92" width="400" height="60" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="230.0" y="117.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Boot loader code</text>
+<text x="230.0" y="135.9" text-anchor="middle" font-size="14" font-weight="400" fill="#334155">446 bytes (0–445)</text>
+<rect x="430" y="92" width="80" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="470.0" y="118.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Part. 1</text>
+<text x="470.0" y="135.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">16 B</text>
+<rect x="510" y="92" width="80" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="550.0" y="118.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Part. 2</text>
+<text x="550.0" y="135.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">16 B</text>
+<rect x="590" y="92" width="80" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="630.0" y="118.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Part. 3</text>
+<text x="630.0" y="135.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">16 B</text>
+<rect x="670" y="92" width="80" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="710.0" y="118.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Part. 4</text>
+<text x="710.0" y="135.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">16 B</text>
+<rect x="750" y="92" width="110" height="60" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="805.0" y="118.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Signature</text>
+<text x="805.0" y="135.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">0x55AA, 2 B</text>
+<text x="590" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">partition table = 4 × 16 = 64 bytes (446–509)</text>
+<text x="445" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">446 + 64 + 2 = 512 bytes</text>
+<circle cx="34" cy="238" r="12" fill="#0f172a"/><text x="34" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">2</text>
+<text x="54" y="243" text-anchor="start" font-size="15" font-weight="700" fill="#0f172a">MBR disk (legacy BIOS): max 4 primary partitions, max 2 TB</text>
+<rect x="30" y="258" width="70" height="56" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="65.0" y="282.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">MBR</text>
+<text x="65.0" y="299.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">LBA 0</text>
+<rect x="100" y="258" width="182" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="191.0" y="290.55" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Primary partition 1</text>
+<rect x="282" y="258" width="182" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="373.0" y="290.55" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Primary partition 2</text>
+<rect x="464" y="258" width="182" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="555.0" y="290.55" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Primary partition 3</text>
+<rect x="646" y="258" width="182" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="737.0" y="290.55" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Primary partition 4</text>
+<text x="830" y="292" text-anchor="start" font-size="14" font-weight="700" fill="#dc2626">≤ 2 TB</text>
+<circle cx="34" cy="356" r="12" fill="#0f172a"/><text x="34" y="361" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">3</text>
+<text x="54" y="361" text-anchor="start" font-size="15" font-weight="700" fill="#0f172a">GPT disk (UEFI): 128 partitions by default, disks far beyond 2 TB</text>
+<rect x="30" y="376" width="90" height="60" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="75.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Protective</text>
+<text x="75.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">MBR, LBA 0</text>
+<rect x="120" y="376" width="88" height="60" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="164.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">GPT header</text>
+<text x="164.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">LBA 1</text>
+<rect x="208" y="376" width="104" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="260.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Entry table</text>
+<text x="260.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">128 × 128 B</text>
+<rect x="312" y="376" width="96" height="60" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="360.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">ESP</text>
+<text x="360.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">FAT32, .efi</text>
+<rect x="408" y="376" width="140" height="60" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="478.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Partition 2</text>
+<text x="478.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">e.g. Windows C:</text>
+<rect x="548" y="376" width="92" height="60" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="594.0" y="410.55" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Partition …</text>
+<rect x="640" y="376" width="96" height="60" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="688.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Backup</text>
+<text x="688.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">entry table</text>
+<rect x="736" y="376" width="94" height="60" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="783.0" y="402.05" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Backup</text>
+<text x="783.0" y="419.05" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">GPT header</text>
+<text x="440.0" y="462" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">GPT keeps a backup copy of its header and table at the END of the disk, so one bad sector cannot lose the partition list.</text>
+</svg>

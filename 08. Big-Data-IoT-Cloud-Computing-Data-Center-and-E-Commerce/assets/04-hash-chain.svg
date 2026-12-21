@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="440.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Each block stores the hash of the block before it</text>
+<rect x="22" y="56" width="188" height="226" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="22" y="56" width="188" height="30" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="0"/>
+<text x="116.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 0 (genesis)</text>
+<text x="32" y="104" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">HEADER</text>
+<rect x="30" y="112" width="172" height="28" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="38" y="131" text-anchor="start" font-size="13" font-weight="600" fill="#0f172a">Prev hash: 0000…0000</text>
+<text x="38" y="158" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Merkle root: …</text>
+<text x="38" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Timestamp: …</text>
+<text x="38" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Nonce: …</text>
+<text x="32" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">BODY</text>
+<rect x="30" y="230" width="172" height="40" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="116.0" y="255" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Tx: coinbase reward</text>
+<line x1="116.0" y1="282" x2="116.0" y2="296" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="36" y="298" width="160" height="30" rx="15" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="116.0" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">hash = 1a2b…</text>
+<rect x="242" y="56" width="188" height="226" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="242" y="56" width="188" height="30" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="0"/>
+<text x="336.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 1</text>
+<text x="252" y="104" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">HEADER</text>
+<rect x="250" y="112" width="172" height="28" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="258" y="131" text-anchor="start" font-size="13" font-weight="600" fill="#0f172a">Prev hash: 1a2b…</text>
+<text x="258" y="158" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Merkle root: …</text>
+<text x="258" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Timestamp: …</text>
+<text x="258" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Nonce: …</text>
+<text x="252" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">BODY</text>
+<rect x="250" y="230" width="172" height="40" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="336.0" y="255" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Tx: A pays B 5</text>
+<line x1="336.0" y1="282" x2="336.0" y2="296" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="256" y="298" width="160" height="30" rx="15" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="336.0" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">hash = 7c9d…</text>
+<path d="M250,126 L226.0,126 L226.0,313 L198,313" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="462" y="56" width="188" height="226" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="462" y="56" width="188" height="30" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="0"/>
+<text x="556.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 2</text>
+<text x="472" y="104" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">HEADER</text>
+<rect x="470" y="112" width="172" height="28" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="478" y="131" text-anchor="start" font-size="13" font-weight="600" fill="#0f172a">Prev hash: 7c9d…</text>
+<text x="478" y="158" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Merkle root: …</text>
+<text x="478" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Timestamp: …</text>
+<text x="478" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Nonce: …</text>
+<text x="472" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">BODY</text>
+<rect x="470" y="230" width="172" height="40" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="556.0" y="255" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Tx: B pays C 2</text>
+<line x1="556.0" y1="282" x2="556.0" y2="296" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="476" y="298" width="160" height="30" rx="15" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="556.0" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">hash = 3e4f…</text>
+<path d="M470,126 L446.0,126 L446.0,313 L418,313" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="682" y="56" width="188" height="226" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="682" y="56" width="188" height="30" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="0"/>
+<text x="776.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 3</text>
+<text x="692" y="104" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">HEADER</text>
+<rect x="690" y="112" width="172" height="28" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="698" y="131" text-anchor="start" font-size="13" font-weight="600" fill="#0f172a">Prev hash: 3e4f…</text>
+<text x="698" y="158" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Merkle root: …</text>
+<text x="698" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Timestamp: …</text>
+<text x="698" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#334155">Nonce: …</text>
+<text x="692" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#64748b">BODY</text>
+<rect x="690" y="230" width="172" height="40" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="776.0" y="255" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Tx: C pays D 1</text>
+<line x1="776.0" y1="282" x2="776.0" y2="296" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="696" y="298" width="160" height="30" rx="15" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="776.0" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">hash = 9a0b…</text>
+<path d="M690,126 L666.0,126 L666.0,313 L638,313" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="440.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#334155">The amber field of every block must equal the teal hash of the block to its left. That match is the “chain”.</text>
+<rect x="12" y="370" width="856" height="170" rx="10" fill="#fff7f7" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="394" text-anchor="start" font-size="15" font-weight="700" fill="#7f1d1d">What if someone changes Block 1 from “A pays B 5” to “A pays B 50”?</text>
+<rect x="22" y="410" width="188" height="86" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="116.0" y="434" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 0</text>
+<text x="116.0" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">hash 1a2b…</text>
+<text x="116.0" y="480" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">unchanged</text>
+<rect x="242" y="410" width="188" height="86" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="336.0" y="434" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 1 (edited)</text>
+<text x="336.0" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">new hash e5f1…</text>
+<text x="336.0" y="480" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">avalanche effect</text>
+<line x1="212" y1="453" x2="238" y2="453" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ahr)"/>
+<rect x="462" y="410" width="188" height="86" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="556.0" y="434" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 2</text>
+<text x="556.0" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">stores prev 7c9d…</text>
+<text x="556.0" y="480" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">no match → INVALID</text>
+<line x1="432" y1="453" x2="458" y2="453" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ahr)"/>
+<rect x="682" y="410" width="188" height="86" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="776.0" y="434" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Block 3</text>
+<text x="776.0" y="458" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">built on a bad block</text>
+<text x="776.0" y="480" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">→ INVALID</text>
+<line x1="652" y1="453" x2="678" y2="453" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ahr)"/>
+<text x="30" y="528" text-anchor="start" font-size="13" font-weight="400" fill="#334155">To hide the edit, the attacker must redo Proof of Work for Block 1 and EVERY later block, faster than the honest network.</text>
+</svg>

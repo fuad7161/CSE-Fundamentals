@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">From a football to an atom: each tick is 10× smaller</text>
+<rect x="578" y="60" width="148" height="208" fill="#dcfce7" stroke="#16a34a" stroke-width="2" rx="6"/>
+<text x="652.0" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#052e16">NANOSCALE</text>
+<text x="652.0" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#052e16">1–100 nm</text>
+<line x1="60" y1="260" x2="800" y2="260" stroke="#334155" stroke-width="2.5"/>
+<line x1="60" y1="254" x2="60" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="60" y="284" text-anchor="middle" font-size="13" fill="#0f172a">1 m</text>
+<line x1="134" y1="254" x2="134" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="134" y="284" text-anchor="middle" font-size="13" fill="#0f172a">10 cm</text>
+<line x1="208" y1="254" x2="208" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="208" y="284" text-anchor="middle" font-size="13" fill="#0f172a">1 cm</text>
+<line x1="282" y1="254" x2="282" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="282" y="284" text-anchor="middle" font-size="13" fill="#0f172a">1 mm</text>
+<line x1="356" y1="254" x2="356" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="356" y="284" text-anchor="middle" font-size="13" fill="#0f172a">100 µm</text>
+<line x1="430" y1="254" x2="430" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="430" y="284" text-anchor="middle" font-size="13" fill="#0f172a">10 µm</text>
+<line x1="504" y1="254" x2="504" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="504" y="284" text-anchor="middle" font-size="13" fill="#0f172a">1 µm</text>
+<line x1="578" y1="254" x2="578" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="578" y="284" text-anchor="middle" font-size="13" fill="#0f172a">100 nm</text>
+<line x1="652" y1="254" x2="652" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="652" y="284" text-anchor="middle" font-size="13" fill="#0f172a">10 nm</text>
+<line x1="726" y1="254" x2="726" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="726" y="284" text-anchor="middle" font-size="13" fill="#0f172a">1 nm</text>
+<line x1="800" y1="254" x2="800" y2="266" stroke="#334155" stroke-width="2"/>
+<text x="800" y="284" text-anchor="middle" font-size="13" fill="#0f172a">0.1 nm</text>
+<text x="282" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">10⁻³ m</text>
+<text x="504" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">10⁻⁶ m</text>
+<text x="726" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">10⁻⁹ m</text>
+<line x1="108.7" y1="152" x2="108.7" y2="252" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="108.7" cy="260" r="6" fill="#2563eb"/>
+<text x="108.7" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Football</text>
+<text x="108.7" y="147" text-anchor="middle" font-size="13" fill="#334155">≈ 0.2 m</text>
+<line x1="282.0" y1="207" x2="282.0" y2="252" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="282.0" cy="260" r="6" fill="#2563eb"/>
+<text x="282.0" y="185" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Ant</text>
+<text x="282.0" y="202" text-anchor="middle" font-size="13" fill="#334155">≈ 1 mm</text>
+<line x1="363.2" y1="152" x2="363.2" y2="252" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="363.2" cy="260" r="6" fill="#2563eb"/>
+<text x="363.2" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Hair width</text>
+<text x="363.2" y="147" text-anchor="middle" font-size="13" fill="#334155">≈ 80,000 nm</text>
+<line x1="441.5" y1="207" x2="441.5" y2="252" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="441.5" cy="260" r="6" fill="#dc2626"/>
+<text x="441.5" y="185" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Red blood cell</text>
+<text x="441.5" y="202" text-anchor="middle" font-size="13" fill="#334155">≈ 7,000 nm</text>
+<line x1="578.0" y1="152" x2="578.0" y2="252" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="578.0" cy="260" r="6" fill="#7c3aed"/>
+<text x="570" y="130" text-anchor="end" font-size="14" font-weight="700" fill="#0f172a">Virus</text>
+<text x="570" y="147" text-anchor="end" font-size="13" fill="#334155">≈ 100 nm</text>
+<line x1="703.7" y1="152" x2="703.7" y2="252" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="703.7" cy="260" r="6" fill="#0d9488"/>
+<text x="703.7" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">DNA width</text>
+<text x="703.7" y="147" text-anchor="middle" font-size="13" fill="#334155">≈ 2 nm</text>
+<line x1="777.7" y1="207" x2="777.7" y2="252" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="777.7" cy="260" r="6" fill="#334155"/>
+<text x="777.7" y="185" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Atom</text>
+<text x="777.7" y="202" text-anchor="middle" font-size="13" fill="#334155">0.1–0.3 nm</text>
+</svg>

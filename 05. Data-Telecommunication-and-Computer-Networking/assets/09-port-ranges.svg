@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="430.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">All 65,536 port numbers, drawn to scale</text>
+<rect x="50.0" y="110" width="11.875" height="56" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="61.875" y="110" width="558.125" height="56" rx="2" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="620.0" y="110" width="190.0" height="56" rx="2" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="340.9375" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Registered (user) · 1024 – 49151</text>
+<text x="340.9375" y="155" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">48,128 ports · MySQL 3306, RDP 3389</text>
+<text x="715.0" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Dynamic (ephemeral)</text>
+<text x="715.0" y="155" text-anchor="middle" font-size="13.5" font-weight="400" fill="#334155">49152 – 65535 · 16,384</text>
+<path d="M55.9375,110 L55.9375,76 L90,76" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#ah)"/>
+<text x="96" y="81" text-anchor="start" font-size="13.5" font-weight="700" fill="#166534">Well-known (system) · 0 – 1023 · only 1,024 ports: HTTP 80, HTTPS 443, DNS 53, SSH 22 …</text>
+<line x1="50.0" y1="166" x2="50.0" y2="174" stroke="#334155" stroke-width="1.5"/>
+<line x1="61.875" y1="166" x2="61.875" y2="174" stroke="#334155" stroke-width="1.5"/>
+<line x1="620.0" y1="166" x2="620.0" y2="174" stroke="#334155" stroke-width="1.5"/>
+<line x1="809.9884033203125" y1="166" x2="809.9884033203125" y2="174" stroke="#334155" stroke-width="1.5"/>
+<text x="50.0" y="190" text-anchor="start" font-size="13.5" font-weight="600" fill="#334155">0</text>
+<text x="67.875" y="190" text-anchor="start" font-size="13.5" font-weight="600" fill="#334155">1024</text>
+<text x="620.0" y="190" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">49152</text>
+<text x="810.0" y="190" text-anchor="end" font-size="13.5" font-weight="600" fill="#334155">65535</text>
+<text x="430.0" y="232" text-anchor="middle" font-size="13.5" font-weight="400" fill="#475569">Servers listen on the tiny green slice; your browser borrows a temporary amber port for each connection.</text>
+</svg>

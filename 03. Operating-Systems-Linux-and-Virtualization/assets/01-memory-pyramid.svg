@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="430.0" y="36" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Memory hierarchy: fast and small at the top, slow and big at the bottom</text>
+<polygon points="370.0,64.0 490.0,64.0 526.7,128.3 333.3,128.3" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="430" y="94.16666666666666" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Registers</text>
+<text x="430" y="112.16666666666666" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">inside the CPU</text>
+<text x="718.0" y="101.16666666666666" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<polygon points="333.3,132.3 526.7,132.3 563.3,196.7 296.7,196.7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="430" y="162.49999999999997" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Cache (L1 / L2 / L3)</text>
+<text x="430" y="180.49999999999997" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">SRAM on the CPU chip</text>
+<text x="718.0" y="169.49999999999997" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<polygon points="296.7,200.7 563.3,200.7 600.0,265.0 260.0,265.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="430" y="230.83333333333331" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Main memory (RAM)</text>
+<text x="430" y="248.83333333333331" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">DRAM</text>
+<text x="718.0" y="237.83333333333331" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<polygon points="260.0,269.0 600.0,269.0 636.7,333.3 223.3,333.3" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="430" y="299.16666666666663" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">SSD</text>
+<text x="430" y="317.16666666666663" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">flash storage</text>
+<text x="718.0" y="306.16666666666663" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<polygon points="223.3,337.3 636.7,337.3 673.3,401.7 186.7,401.7" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="430" y="367.5" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Hard disk (HDD)</text>
+<text x="430" y="385.5" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">spinning platters</text>
+<text x="718.0" y="374.5" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<polygon points="186.7,405.7 673.3,405.7 710.0,470.0 150.0,470.0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="430" y="435.83333333333326" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Optical disk / tape</text>
+<text x="430" y="453.83333333333326" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">backup, archive</text>
+<text x="718.0" y="442.83333333333326" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<text x="790" y="58" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Access time / size</text>
+<text x="790" y="94.16666666666666" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">&lt; 1 ns</text>
+<text x="790" y="112.16666666666666" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">bytes</text>
+<text x="790" y="162.49999999999997" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">1 – 10 ns</text>
+<text x="790" y="180.49999999999997" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">KB – MB</text>
+<text x="790" y="230.83333333333331" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">≈ 100 ns</text>
+<text x="790" y="248.83333333333331" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">GB</text>
+<text x="790" y="299.1666666666667" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">≈ 0.1 ms</text>
+<text x="790" y="317.1666666666667" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">100s of GB – TB</text>
+<text x="790" y="367.5" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">≈ 5 – 10 ms</text>
+<text x="790" y="385.5" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">TB</text>
+<text x="790" y="435.8333333333333" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">seconds</text>
+<text x="790" y="453.8333333333333" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">many TB</text>
+<line x1="40" y1="470" x2="40" y2="76" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<text x="30" y="273" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle" transform="rotate(-90 30 273)">Faster, costlier per byte</text>
+<line x1="78" y1="76" x2="78" y2="470" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<text x="68" y="273" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" transform="rotate(-90 68 273)">Bigger, cheaper per byte</text>
+<path d="M 718 68 L 726 68 L 726 265.0 L 718 265.0" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M 718 273.0 L 726 273.0 L 726 470 L 718 470" fill="none" stroke="#16a34a" stroke-width="2"/>
+<text x="560" y="500" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start"></text>
+<text x="430.0" y="504" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">Red bracket (top 3) = volatile: data lost without power.   Green bracket (bottom 3) = non-volatile.</text>
+</svg>

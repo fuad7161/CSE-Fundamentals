@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<text x="430.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Block diagram of a computer</text>
+<rect x="240" y="62" width="380" height="210" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="430" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">CPU (Central Processing Unit)</text>
+<rect x="270" y="98" width="320" height="56" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="430" y="122" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Control Unit (CU)</text>
+<text x="430" y="143" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">the manager: directs every unit</text>
+<rect x="262" y="186" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="337" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">ALU</text>
+<text x="337" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">+ − × ÷</text>
+<text x="337" y="249" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">AND OR NOT, compare</text>
+<rect x="458" y="186" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="533" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Registers</text>
+<text x="533" y="232" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">tiny, fastest storage</text>
+<text x="533" y="249" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">PC IR MAR MDR ACC</text>
+<rect x="240" y="330" width="380" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="430" y="358" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Primary memory (RAM / ROM)</text>
+<text x="430" y="380" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">holds the program and data in use now</text>
+<rect x="30" y="186" width="160" height="84" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="110" y="214" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Input unit</text>
+<text x="110" y="236" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">keyboard, mouse,</text>
+<text x="110" y="254" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">scanner, mic</text>
+<rect x="672" y="186" width="160" height="84" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="752" y="214" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Output unit</text>
+<text x="752" y="236" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">monitor, printer,</text>
+<text x="752" y="254" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">speaker</text>
+<rect x="672" y="330" width="160" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="752" y="358" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Secondary storage</text>
+<text x="752" y="380" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">HDD, SSD, pen drive</text>
+<path d="M110,272 L110,365 L236,365" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M337,327 L337,260" fill="none" stroke="#334155" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M415,206 L455,206" fill="none" stroke="#334155" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M622,345 L646,345 L646,228 L668,228" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M624,380 L668,380" fill="none" stroke="#334155" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<path d="M268,118 L80,118 L80,182" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ahp)"/>
+<path d="M592,118 L782,118 L782,182" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ahp)"/>
+<path d="M300,156 L300,182" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ahp)"/>
+<path d="M435,156 L435,326" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ahp)"/>
+<circle cx="150" cy="350" r="12" fill="#0f172a"/><text x="150" y="355" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<circle cx="318" cy="300" r="12" fill="#0f172a"/><text x="318" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<circle cx="646" cy="300" r="12" fill="#0f172a"/><text x="646" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<circle cx="646" cy="405" r="12" fill="#0f172a"/><text x="646" y="410" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<line x1="200" y1="440" x2="250" y2="440" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/><text x="258" y="445" text-anchor="start" font-size="14" font-weight="400" fill="#0f172a">data flow</text>
+<line x1="380" y1="440" x2="430" y2="440" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ahp)"/><text x="438" y="445" text-anchor="start" font-size="14" font-weight="400" fill="#0f172a">control signal from the CU</text>
+</svg>

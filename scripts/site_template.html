@@ -75,7 +75,7 @@ kbd { font: 11px var(--mono); padding: 2px 6px; border: 1px solid var(--border);
 .seg span { display: block; height: 100%; transition: width .4s; }
 .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 28px; }
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 28px; }
 .stat { padding: 16px 18px; }
 .stat .v { font-size: 24px; font-weight: 700; letter-spacing: -.02em; }
 .stat .l { font-size: 13px; color: var(--muted); }
@@ -159,7 +159,8 @@ kbd { font: 11px var(--mono); padding: 2px 6px; border: 1px solid var(--border);
 .title-row h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.025em; margin: 6px 0 10px; }
 .title-row .s { color: var(--muted); font-size: 13px; display: flex; gap: 14px; flex-wrap: wrap; padding-bottom: 22px; border-bottom: 1px solid var(--border); }
 
-.article { font-size: 16.5px; line-height: 1.75; max-width: 760px; }
+.article { font-size: 16.5px; line-height: 1.75; max-width: 820px; }
+.title-row .s .grow { flex: 1; }
 .article h2 { font-size: 23px; letter-spacing: -.015em; margin: 40px 0 12px; line-height: 1.25; padding-top: 4px; }
 .article h3 { font-size: 18.5px; margin: 30px 0 8px; line-height: 1.3; }
 .article h4 { font-size: 16px; margin: 22px 0 6px; }
@@ -191,8 +192,54 @@ kbd { font: 11px var(--mono); padding: 2px 6px; border: 1px solid var(--border);
 .article details summary::before { content: "▸"; color: var(--accent); transition: transform .15s; }
 .article details[open] summary::before { transform: rotate(90deg); }
 .article details[open] { padding-bottom: 6px; background: var(--accent-soft); }
-.mermaid-box { margin: 20px 0; padding: 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); overflow-x: auto; text-align: center; }
-.mermaid-box pre { text-align: left; }
+/* Figures: every diagram (Mermaid or SVG picture) is a numbered card that can be opened full screen. */
+.fig { margin: 26px 0; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
+.fig-head { display: flex; align-items: center; gap: 10px; padding: 9px 10px 9px 16px; border-bottom: 1px solid var(--border);
+  background: linear-gradient(90deg, var(--accent-soft), transparent 70%); font-size: 13px; }
+.fig-num { font: 700 11.5px var(--mono); text-transform: uppercase; letter-spacing: .07em; color: var(--accent); white-space: nowrap; }
+.fig-title { color: var(--muted); flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fig-zoom { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; height: 28px; padding: 0 10px; font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.fig-zoom:hover { color: var(--text); border-color: var(--accent); }
+.fig-body { padding: 20px 16px; overflow-x: auto; text-align: center; cursor: zoom-in; }
+.fig-body .mermaid svg { max-width: 100%; max-height: 720px; height: auto; }
+/* Timelines get wide fast: keep them at natural size and scroll sideways instead of shrinking the text. */
+.fig-body .mermaid svg[aria-roledescription="timeline"] { max-width: none !important; max-height: none; }
+.fig-body:has(svg[aria-roledescription="timeline"]) { text-align: left; }
+.fig-body img { max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 10px; }
+.fig-body pre { text-align: left; cursor: auto; }
+.fig-cap { padding: 11px 18px 13px; border-top: 1px dashed var(--border); font-size: 14px; line-height: 1.55; color: var(--muted); }
+.fig-cap p { margin: 0; }
+.fig-cap em { font-style: normal; }
+.article p > img { max-width: 100%; }
+
+/* Full-screen figure viewer */
+.lb { position: fixed; inset: 0; z-index: 60; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); display: none; }
+.lb.open { display: block; }
+.lb-stage { position: absolute; inset: 56px 0 0 0; overflow: hidden; cursor: grab; touch-action: none; }
+.lb-stage.drag { cursor: grabbing; }
+.lb-inner { position: absolute; left: 0; top: 0; transform-origin: 0 0; padding: 24px; background: var(--surface); border-radius: 14px; box-shadow: 0 10px 50px rgba(0,0,0,.2); }
+.lb-inner svg, .lb-inner img { display: block; max-width: none !important; }
+.lb-bar { position: absolute; top: 0; left: 0; right: 0; height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 16px; border-bottom: 1px solid var(--border); background: var(--surface); }
+.lb-bar .t { flex: 1; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-bar .hint { font-size: 12.5px; color: var(--muted); margin-right: 8px; }
+
+/* Teacher callouts: a blockquote that starts with a bold label gets its own colour and icon. */
+.article blockquote.co { --c: var(--accent); border-left-color: var(--c); background: color-mix(in srgb, var(--c) 9%, var(--surface)); padding: 12px 18px 12px 18px; }
+.article blockquote.co .co-label { display: flex; align-items: center; gap: 8px; font: 700 12px var(--font); text-transform: uppercase; letter-spacing: .07em; color: var(--c); margin-bottom: 4px; }
+.article blockquote.co-analogy { --c: #8b5cf6; }
+.article blockquote.co-exam { --c: #d97706; }
+.article blockquote.co-warn { --c: #dc2626; }
+.article blockquote.co-read { --c: #059669; }
+.article blockquote.co-note { --c: var(--accent); }
+.article blockquote.co-mnemonic { --c: #db2777; }
+
+/* Diagram-only revision mode */
+.view-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.view-toggle button { border: 0; background: none; height: 32px; padding: 0 12px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.view-toggle button.on { background: var(--text); color: var(--bg); }
+.article.figs-only > :not(h2):not(h3):not(.fig) { display: none; }
+.article.figs-only .fig { margin: 14px 0 22px; }
+.article.figs-only h3 { font-size: 15px; color: var(--muted); margin-top: 18px; }
 
 .mark-box { margin-top: 48px; padding: 20px; max-width: 760px; }
 .mark-box .q { font-weight: 650; margin-bottom: 12px; }
@@ -243,6 +290,12 @@ kbd { font: 11px var(--mono); padding: 2px 6px; border: 1px solid var(--border);
   </div>
 </header>
 <div id="app"></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Figure viewer">
+  <div class="lb-bar"><span class="t" id="lbTitle"></span><span class="hint">Scroll to zoom · drag to move</span>
+    <button class="fig-zoom" data-z="out" aria-label="Zoom out">−</button><button class="fig-zoom" data-z="fit">Fit</button><button class="fig-zoom" data-z="in" aria-label="Zoom in">+</button>
+    <button class="fig-zoom" data-z="close">Close ✕</button></div>
+  <div class="lb-stage" id="lbStage"><div class="lb-inner" id="lbInner"></div></div>
+</div>
 
 <script>/*__MARKED__*/</script>
 <script>
@@ -266,7 +319,9 @@ const allTopics = [];
 subjects.forEach(s => s.topics.forEach((t, i) => {
   t.key = s.id + '/' + t.id; t.subject = s; t.index = i;
   t.mins = Math.max(1, Math.round(t.words / 200));
-  t.lower = (t.title + '\n' + t.md).toLowerCase();
+  t.figs = (t.md.match(/```mermaid|!\[[^\]]*\]\(data:image\/svg/g) || []).length;
+  t.plain = t.md.replace(/\(data:[^)]*\)/g, '()');
+  t.lower = (t.title + '\n' + t.plain).toLowerCase();
   allTopics.push(t);
 }));
 const byKey = Object.fromEntries(allTopics.map(t => [t.key, t]));
@@ -342,6 +397,7 @@ function home() {
     </section>
     <div class="stats">
       <div class="card stat"><div class="v">${allTopics.length}</div><div class="l">Topics</div></div>
+      <div class="card stat"><div class="v">${allTopics.reduce((a, t) => a + t.figs, 0)}</div><div class="l">Diagrams</div></div>
       <div class="card stat"><div class="v">${fmtMins(totalMins)}</div><div class="l">Total reading time</div></div>
       <div class="card stat"><div class="v">${fmtMins(left)}</div><div class="l">Left to read</div></div>
       <div class="card stat"><div class="v" style="color:var(--weak)">${c.weak + c.review}</div><div class="l">To revise</div></div>
@@ -397,7 +453,8 @@ function topicView(t) {
     <main class="main">
       <div class="crumbs"><a href="#/">Home</a><span>/</span><a href="#/s/${s.id}">${esc(s.name)}</a></div>
       <div class="title-row"><div class="eyebrow" style="color:var(--accent)">${esc(t.part)}</div><h1>${esc(t.title)}</h1>
-        <div class="s"><span>📖 ${t.mins} min read</span><span>Topic ${t.index + 1} of ${s.topics.length}</span><span title="Source file">📄 ${esc(t.file)}</span></div></div>
+        <div class="s"><span>📖 ${t.mins} min read</span>${t.figs ? `<span>🖼️ ${t.figs} diagram${t.figs > 1 ? 's' : ''}</span>` : ''}<span>Topic ${t.index + 1} of ${s.topics.length}</span><span title="Source file">📄 ${esc(t.file)}</span><span class="grow"></span>
+          <span class="view-toggle" id="viewToggle"><button data-v="full" class="on">Full lesson</button><button data-v="figs">Diagrams only</button></span></div></div>
       <article class="article" id="article">${html}</article>
       <div class="card mark-box"><div class="q">How well do you know this topic?</div>
         <div class="mark-btns">${Object.entries(STATUS).map(([k, v]) =>
@@ -428,14 +485,51 @@ function enhance(t) {
   art.querySelectorAll('summary').forEach(s => {
     s.innerHTML = s.innerHTML.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   });
-  // Code: copy button; mermaid blocks become diagrams.
-  let hasMermaid = false;
-  art.querySelectorAll('pre > code').forEach(code => {
+  // Teacher callouts: > **Analogy:** ..., > **Exam tip:** ..., > **Common mistake:** ...
+  art.querySelectorAll('blockquote').forEach(bq => {
+    const first = bq.querySelector('p > strong:first-child');
+    if (!first || first.parentElement !== bq.firstElementChild) return;
+    const label = first.textContent.replace(/[:.\s]+$/, '');
+    const kind = calloutKind(label);
+    if (!kind) return;
+    bq.classList.add('co', 'co-' + kind[0]);
+    first.remove();
+    const p = bq.firstElementChild; p.innerHTML = p.innerHTML.replace(/^\s*[:.—-]?\s*/, '');
+    bq.insertAdjacentHTML('afterbegin', `<div class="co-label">${kind[1]} ${esc(label)}</div>`);
+  });
+  // Code: copy button; mermaid blocks and SVG pictures become numbered figure cards.
+  let hasMermaid = false, figN = 0;
+  const makeFig = (node, anchorEl, title) => {
+    const fig = document.createElement('figure'); fig.className = 'fig'; figN++;
+    // A paragraph right after the diagram that is only *Figure: ...* (italic) becomes its caption.
+    let next = anchorEl.nextElementSibling, cap = '';
+    if (next && next.tagName === 'P' && next.children.length === 1 && next.firstElementChild.tagName === 'EM'
+        && next.textContent.trim() === next.firstElementChild.textContent.trim()) {
+      cap = next.innerHTML; next.remove();
+    }
+    const capText = cap.replace(/<[^>]+>/g, '').replace(/^\s*(Figure|Fig\.?)\s*[:.\-—]?\s*/i, '');
+    const name = title || capText.split(/[.—:]/)[0];
+    fig.innerHTML = `<div class="fig-head"><span class="fig-num">Figure ${figN}</span><span class="fig-title">${esc(name)}</span>
+      <button class="fig-zoom" title="Open full screen">⤢ Enlarge</button></div><div class="fig-body"></div>`
+      + (cap ? `<figcaption class="fig-cap"><p>${cap.replace(/^(<em>)\s*(Figure|Fig\.?)\s*[:.\-—]?\s*/i, '$1')}</p></figcaption>` : '');
+    fig.querySelector('.fig-body').appendChild(node);
+    anchorEl.replaceWith(fig);
+    const open = () => openLightbox(fig, `Figure ${fig.querySelector('.fig-num').textContent.split(' ')[1]} · ${name}`);
+    fig.querySelector('.fig-zoom').onclick = open;
+    fig.querySelector('.fig-body').onclick = e => { if (!e.target.closest('pre')) open(); };
+  };
+  art.querySelectorAll('pre > code, p > img').forEach(code => {
+    if (code.tagName === 'IMG') {
+      const p = code.parentElement;
+      if (p.children.length !== 1 || p.textContent.trim()) return;
+      const alt = code.getAttribute('alt') || '';
+      makeFig(code, p, alt.replace(/^\s*(Figure|Fig\.?)\s*[:.\-—]?\s*/i, ''));
+      return;
+    }
     if (code.classList.contains('language-mermaid')) {
       hasMermaid = true;
-      const box = document.createElement('div'); box.className = 'mermaid-box';
       const m = document.createElement('div'); m.className = 'mermaid'; m.textContent = code.textContent;
-      box.appendChild(m); code.parentElement.replaceWith(box);
+      makeFig(m, code.parentElement, '');
       return;
     }
     const b = document.createElement('button'); b.className = 'copy'; b.textContent = 'Copy';
@@ -443,6 +537,12 @@ function enhance(t) {
     code.parentElement.appendChild(b);
   });
   if (hasMermaid) renderMermaid();
+  // Full lesson / diagrams only.
+  const vt = $('#viewToggle');
+  if (!figN) vt.style.display = 'none';
+  const setView = v => { art.classList.toggle('figs-only', v === 'figs'); vt.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); store.set('view', v); };
+  vt.querySelectorAll('button').forEach(b => b.onclick = () => setView(b.dataset.v));
+  setView(figN ? store.get('view', 'full') : 'full');
   // Heading anchors + table of contents.
   const used = {};
   const heads = [...art.querySelectorAll('h2, h3')];
@@ -469,6 +569,55 @@ function enhance(t) {
   if (anchor && document.getElementById(anchor)) document.getElementById(anchor).scrollIntoView();
 }
 
+function calloutKind(label) {
+  const l = label.toLowerCase();
+  if (/analogy|think of it|real[- ]life|imagine|in everyday|story/.test(l)) return ['analogy', '💡'];
+  if (/mnemonic|memory trick|remember it/.test(l)) return ['mnemonic', '🧠'];
+  if (/exam|remember|key fact|must know|shortcut|formula/.test(l)) return ['exam', '🎯'];
+  if (/mistake|warning|careful|trap|pitfall|don.t confuse|confus/.test(l)) return ['warn', '⚠️'];
+  if (/how to read|read the|reading|walk[- ]?through|step by step|trace/.test(l)) return ['read', '🧭'];
+  if (/note|key idea|definition|important|in short|summary|tip|why/.test(l)) return ['note', '📌'];
+  return null;
+}
+
+// ---------- full-screen figure viewer ----------
+const lb = { el: $('#lb'), stage: $('#lbStage'), inner: $('#lbInner'), s: 1, x: 0, y: 0 };
+function lbApply() { lb.inner.style.transform = `translate(${lb.x}px, ${lb.y}px) scale(${lb.s})`; }
+function lbFit() {
+  const r = lb.stage.getBoundingClientRect(), w = lb.inner.offsetWidth, h = lb.inner.offsetHeight;
+  lb.s = Math.min((r.width - 40) / w, (r.height - 40) / h, 3);
+  lb.x = (r.width - w * lb.s) / 2; lb.y = Math.max(20, (r.height - h * lb.s) / 2); lbApply();
+}
+function lbZoom(f, cx, cy) {
+  const r = lb.stage.getBoundingClientRect();
+  if (cx === undefined) { cx = r.width / 2; cy = r.height / 2; }
+  const ns = Math.min(8, Math.max(.2, lb.s * f));
+  lb.x = cx - (cx - lb.x) * ns / lb.s; lb.y = cy - (cy - lb.y) * ns / lb.s; lb.s = ns; lbApply();
+}
+function openLightbox(fig, title) {
+  const src = fig.querySelector('.fig-body svg, .fig-body img');
+  if (!src) return;
+  const clone = src.cloneNode(true);
+  // Show the figure at its natural size; the viewer scales it to fit.
+  const vb = src.tagName === 'svg' && src.viewBox && src.viewBox.baseVal;
+  if (vb && vb.width) { clone.setAttribute('width', vb.width); clone.setAttribute('height', vb.height); clone.style.maxWidth = 'none'; }
+  if (clone.tagName === 'IMG') { clone.style.width = Math.max(src.naturalWidth, 900) + 'px'; clone.style.height = 'auto'; }
+  lb.inner.replaceChildren(clone);
+  $('#lbTitle').textContent = title;
+  lb.el.classList.add('open'); document.body.style.overflow = 'hidden';
+  requestAnimationFrame(lbFit);
+}
+function closeLightbox() { lb.el.classList.remove('open'); document.body.style.overflow = ''; lb.inner.replaceChildren(); }
+lb.el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => ({ in: () => lbZoom(1.25), out: () => lbZoom(.8), fit: lbFit, close: closeLightbox })[b.dataset.z]());
+lb.stage.addEventListener('wheel', e => { e.preventDefault(); const r = lb.stage.getBoundingClientRect(); lbZoom(e.deltaY < 0 ? 1.12 : .89, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+lb.stage.addEventListener('pointerdown', e => {
+  const sx = e.clientX - lb.x, sy = e.clientY - lb.y; lb.stage.classList.add('drag'); lb.stage.setPointerCapture(e.pointerId);
+  const mv = ev => { lb.x = ev.clientX - sx; lb.y = ev.clientY - sy; lbApply(); };
+  const up = () => { lb.stage.classList.remove('drag'); lb.stage.removeEventListener('pointermove', mv); lb.stage.removeEventListener('pointerup', up); };
+  lb.stage.addEventListener('pointermove', mv); lb.stage.addEventListener('pointerup', up);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.el.classList.contains('open')) closeLightbox(); });
+
 let mermaidLib = null;
 async function renderMermaid() {
   try {
@@ -477,8 +626,45 @@ async function renderMermaid() {
         .catch(() => import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs').then(m => { window.mermaid = m.default; }));
       mermaidLib = window.mermaid;
     }
-    mermaidLib.initialize({ startOnLoad: false, theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default', securityLevel: 'strict' });
-    await mermaidLib.run({ querySelector: '.mermaid' });
+    const dark = document.documentElement.dataset.theme === 'dark';
+    const font = getComputedStyle(document.body).fontFamily;
+    mermaidLib.initialize({
+      startOnLoad: false, securityLevel: 'strict', theme: 'base',
+      flowchart: { curve: 'basis', padding: 12, nodeSpacing: 34, rankSpacing: 42, htmlLabels: true },
+      sequence: { mirrorActors: false, messageMargin: 38, boxMargin: 8, noteMargin: 12, actorMargin: 60 },
+      themeVariables: dark ? {
+        darkMode: true, fontFamily: font, fontSize: '15px', background: '#1b1b1b',
+        primaryColor: '#1e3a5f', primaryTextColor: '#e8eef7', primaryBorderColor: '#5b8fd6',
+        secondaryColor: '#2a2440', tertiaryColor: '#232323', lineColor: '#9aa4b2', textColor: '#e6e6e3',
+        clusterBkg: '#202326', clusterBorder: '#3b4048', edgeLabelBackground: '#26292e', titleColor: '#ececea',
+        actorBkg: '#1e3a5f', actorBorder: '#5b8fd6', actorTextColor: '#e8eef7', signalColor: '#c9d1dc', signalTextColor: '#e6e6e3',
+        noteBkgColor: '#3d3416', noteTextColor: '#f4e7b8', noteBorderColor: '#a8892e', labelBoxBkgColor: '#1e3a5f',
+        activationBkgColor: '#2b4a73', sequenceNumberColor: '#111',
+        cScale0: '#1e3a5f', cScale1: '#3b2a63', cScale2: '#134e48', cScale3: '#5a4310', cScale4: '#1c4a2c', cScale5: '#5b2323', cScale6: '#2e3470', cScale7: '#5a2443', cScale8: '#164e5c', cScale9: '#4f2160', cScale10: '#3a4a15', cScale11: '#5a3412', cScaleLabel0: '#eef2f7', cScaleLabel1: '#eef2f7', cScaleLabel2: '#eef2f7', cScaleLabel3: '#eef2f7', cScaleLabel4: '#eef2f7', cScaleLabel5: '#eef2f7', cScaleLabel6: '#eef2f7', cScaleLabel7: '#eef2f7', cScaleLabel8: '#eef2f7', cScaleLabel9: '#eef2f7', cScaleLabel10: '#eef2f7', cScaleLabel11: '#eef2f7',
+        xyChart: { backgroundColor: '#1b1b1b', plotColorPalette: '#60a5fa, #fbbf24, #4ade80, #a78bfa, #f87171, #2dd4bf', titleColor: '#ececea', xAxisLabelColor: '#c9d1dc', yAxisLabelColor: '#c9d1dc', xAxisTitleColor: '#ececea', yAxisTitleColor: '#ececea', xAxisLineColor: '#5b6470', yAxisLineColor: '#5b6470', xAxisTickColor: '#5b6470', yAxisTickColor: '#5b6470' },
+        pie1: '#93c5fd', pie2: '#c4b5fd', pie3: '#5eead4', pie4: '#fcd34d', pie5: '#86efac', pie6: '#fca5a5', pie7: '#cbd5e1', pie8: '#f9a8d4', pieStrokeColor: '#1b1b1b', pieOuterStrokeColor: '#3b4048', pieSectionTextColor: '#0f172a', pieTitleTextSize: '18px',
+      } : {
+        fontFamily: font, fontSize: '15px', background: '#ffffff',
+        primaryColor: '#e8f0fe', primaryTextColor: '#0f172a', primaryBorderColor: '#4f7fd9',
+        secondaryColor: '#f3e8ff', tertiaryColor: '#f8fafc', lineColor: '#64748b', textColor: '#1e293b',
+        clusterBkg: '#f8fafc', clusterBorder: '#cbd5e1', edgeLabelBackground: '#ffffff', titleColor: '#0f172a',
+        actorBkg: '#e8f0fe', actorBorder: '#4f7fd9', actorTextColor: '#0f172a', signalColor: '#334155', signalTextColor: '#1e293b',
+        noteBkgColor: '#fff7d6', noteTextColor: '#5b4300', noteBorderColor: '#e0b42f', labelBoxBkgColor: '#e8f0fe',
+        activationBkgColor: '#dbe7fd', sequenceNumberColor: '#ffffff',
+        cScale0: '#dbeafe', cScale1: '#ede9fe', cScale2: '#ccfbf1', cScale3: '#fef3c7', cScale4: '#dcfce7', cScale5: '#fee2e2', cScale6: '#e0e7ff', cScale7: '#fce7f3', cScale8: '#cffafe', cScale9: '#fae8ff', cScale10: '#ecfccb', cScale11: '#ffedd5', cScaleLabel0: '#0f172a', cScaleLabel1: '#0f172a', cScaleLabel2: '#0f172a', cScaleLabel3: '#0f172a', cScaleLabel4: '#0f172a', cScaleLabel5: '#0f172a', cScaleLabel6: '#0f172a', cScaleLabel7: '#0f172a', cScaleLabel8: '#0f172a', cScaleLabel9: '#0f172a', cScaleLabel10: '#0f172a', cScaleLabel11: '#0f172a',
+        xyChart: { plotColorPalette: '#2563eb, #d97706, #16a34a, #7c3aed, #dc2626, #0d9488', titleColor: '#0f172a', xAxisLabelColor: '#334155', yAxisLabelColor: '#334155', xAxisTitleColor: '#0f172a', yAxisTitleColor: '#0f172a', xAxisLineColor: '#94a3b8', yAxisLineColor: '#94a3b8', xAxisTickColor: '#94a3b8', yAxisTickColor: '#94a3b8' },
+        pie1: '#93c5fd', pie2: '#c4b5fd', pie3: '#5eead4', pie4: '#fcd34d', pie5: '#86efac', pie6: '#fca5a5', pie7: '#cbd5e1', pie8: '#f9a8d4', pieStrokeColor: '#ffffff', pieOuterStrokeColor: '#cbd5e1', pieSectionTextColor: '#0f172a', pieTitleTextSize: '18px',
+      },
+    });
+    // Diagrams inside closed <details> (quiz answers) would be laid out at zero size: open them while rendering.
+    const closed = [...document.querySelectorAll('#article details:not([open])')].filter(d => d.querySelector('.mermaid'));
+    closed.forEach(d => d.open = true);
+    try { await mermaidLib.run({ querySelector: '.mermaid' }); } finally { closed.forEach(d => d.open = false); }
+    // Wide timelines shrink to tiny text: let them be up to 35% wider than the card (it scrolls sideways).
+    document.querySelectorAll('.fig-body svg[aria-roledescription="timeline"]').forEach(svg => {
+      const vb = svg.viewBox.baseVal, box = svg.closest('.fig-body').clientWidth - 32;
+      if (vb && vb.width > box) { svg.style.width = Math.round(Math.min(vb.width, box * 1.35)) + 'px'; svg.style.height = 'auto'; }
+    });
   } catch (e) {
     document.querySelectorAll('.mermaid').forEach(m => { m.outerHTML = `<pre><code>${esc(m.textContent)}</code></pre><div style="font-size:13px;color:var(--muted)">Diagram could not be rendered.</div>`; });
   }
@@ -516,7 +702,7 @@ function search(term) {
   }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 12);
 }
 function snippet(t, w) {
-  const plain = t.md.replace(/[#*`|>_-]+/g, ' ').replace(/\s+/g, ' ');
+  const plain = t.plain.replace(/[#*`|>_-]+/g, ' ').replace(/\s+/g, ' ');
   const i = plain.toLowerCase().indexOf(w);
   if (i < 0) return esc(plain.slice(0, 110)) + '…';
   const start = Math.max(0, i - 50);
@@ -557,7 +743,7 @@ document.addEventListener('keydown', e => {
 $('#themeBtn').onclick = () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = t; localStorage.setItem('cse:theme', t);
-  if (document.querySelector('.mermaid-box')) route();
+  if (document.querySelector('.fig .mermaid')) route();
 };
 $('#sideToggle').onclick = () => document.body.classList.toggle('side-open');
 

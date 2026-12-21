@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 468" width="860" height="468" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="430.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Multiplexing: cut, mix, sort back</text>
+<circle cx="40" cy="80" r="13" fill="#7c3aed"/><text x="40" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="62" y="85" font-size="15" font-weight="700" fill="#0f172a">Server cuts each response into frames</text>
+<text x="60" y="120" font-size="13" fill="#334155">style.css (stream 1)</text>
+<rect x="60" y="128" width="74" height="34" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="97.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s1 · 1</text>
+<rect x="140" y="128" width="74" height="34" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="177.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s1 · 2</text>
+<text x="260" y="120" font-size="13" fill="#334155">app.js (stream 3)</text>
+<rect x="260" y="128" width="74" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="297.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 1</text>
+<rect x="340" y="128" width="74" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="377.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 2</text>
+<rect x="420" y="128" width="74" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="457.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 3</text>
+<text x="540" y="120" font-size="13" fill="#334155">logo.png (stream 5)</text>
+<rect x="540" y="128" width="74" height="34" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="577.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s5 · 1</text>
+<rect x="620" y="128" width="74" height="34" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="657.0" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s5 · 2</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<line x1="430.0" y1="172" x2="430.0" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="40" cy="222" r="13" fill="#7c3aed"/><text x="40" y="227" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="62" y="227" font-size="15" font-weight="700" fill="#0f172a">Frames take turns on ONE TCP connection</text>
+<rect x="50" y="240" width="760" height="56" rx="28" fill="#ccfbf1" stroke="#0d9488" stroke-width="2.5"/>
+<rect x="96" y="251" width="86" height="34" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="139.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s1 · 1</text>
+<rect x="192" y="251" width="86" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="235.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 1</text>
+<rect x="288" y="251" width="86" height="34" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="331.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s5 · 1</text>
+<rect x="384" y="251" width="86" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="427.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 2</text>
+<rect x="480" y="251" width="86" height="34" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="523.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s1 · 2</text>
+<rect x="576" y="251" width="86" height="34" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="619.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s5 · 2</text>
+<rect x="672" y="251" width="86" height="34" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="715.0" y="273" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">s3 · 3</text>
+<line x1="430.0" y1="304" x2="430.0" y2="332" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="40" cy="354" r="13" fill="#7c3aed"/><text x="40" y="359" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="62" y="359" font-size="15" font-weight="700" fill="#0f172a">Browser sorts frames by stream ID and rebuilds each file</text>
+<rect x="60" y="374" width="154" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="137.0" y="399" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">style.css ✓</text>
+<rect x="260" y="374" width="234" height="40" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="377.0" y="399" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">app.js ✓</text>
+<rect x="540" y="374" width="154" height="40" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<text x="617.0" y="399" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">logo.png ✓</text>
+<text x="430.0" y="446" text-anchor="middle" font-size="13.5" fill="#475569">"s3 · 2" = stream 3, frame 2. The stream ID in every frame header is what makes the sorting possible.</text>
+</svg>

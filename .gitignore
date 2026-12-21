@@ -1,1 +1,4 @@
 .skill
+scripts/node_modules/
+scripts/package-lock.json
+site/.index.*.tmp

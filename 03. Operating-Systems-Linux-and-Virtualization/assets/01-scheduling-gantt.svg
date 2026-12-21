@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="450.0" y="34" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Six schedules of the same 4 processes (P1 8 ms, P2 4, P3 9, P4 5)</text>
+<text x="835" y="62" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Avg WT</text>
+<text x="140" y="97.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">FCFS</text>
+<rect x="150.0" y="70" width="193.8" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="246.9230769230769" y="97.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="343.8" y="70" width="96.9" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="392.30769230769226" y="97.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<rect x="440.8" y="70" width="218.1" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="549.8076923076924" y="97.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<rect x="658.8" y="70" width="121.2" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="719.4230769230769" y="97.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<text x="835" y="97.0" font-size="14" font-weight="500" fill="#0f172a" text-anchor="middle">8.75</text>
+<text x="140" y="163.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">SJF</text>
+<rect x="150.0" y="136" width="193.8" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="246.9230769230769" y="163.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="343.8" y="136" width="96.9" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="392.30769230769226" y="163.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<rect x="440.8" y="136" width="121.2" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="501.3461538461538" y="163.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="561.9" y="136" width="218.1" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="670.9615384615385" y="163.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<text x="835" y="163.0" font-size="14" font-weight="500" fill="#0f172a" text-anchor="middle">7.75</text>
+<text x="140" y="229.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">SRTF</text>
+<rect x="150.0" y="202" width="24.2" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="162.1153846153846" y="229.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="174.2" y="202" width="96.9" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="222.69230769230768" y="229.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<rect x="271.2" y="202" width="121.2" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="331.7307692307692" y="229.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="392.3" y="202" width="169.6" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="477.1153846153846" y="229.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="561.9" y="202" width="218.1" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="670.9615384615385" y="229.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<text x="835" y="229.0" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle">6.50 ★</text>
+<text x="140" y="295.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">Priority (NP)</text>
+<rect x="150.0" y="268" width="193.8" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="246.9230769230769" y="295.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="343.8" y="268" width="218.1" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="452.88461538461536" y="295.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<rect x="561.9" y="268" width="121.2" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="622.5" y="295.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="683.1" y="268" width="96.9" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="731.5384615384615" y="295.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<text x="835" y="295.0" font-size="14" font-weight="500" fill="#0f172a" text-anchor="middle">10.25</text>
+<text x="140" y="361.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">Priority (P)</text>
+<rect x="150.0" y="334" width="48.5" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="174.23076923076923" y="361.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="198.5" y="334" width="218.1" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="307.5" y="361.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<rect x="416.5" y="334" width="121.2" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="477.1153846153846" y="361.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="537.7" y="334" width="145.4" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="610.3846153846154" y="361.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="683.1" y="334" width="96.9" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="731.5384615384615" y="361.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<text x="835" y="361.0" font-size="14" font-weight="500" fill="#0f172a" text-anchor="middle">10.75</text>
+<text x="140" y="427.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">RR (q = 3)</text>
+<rect x="150.0" y="400" width="72.7" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="186.34615384615384" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="222.7" y="400" width="72.7" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="259.03846153846155" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<rect x="295.4" y="400" width="72.7" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="331.7307692307692" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<rect x="368.1" y="400" width="72.7" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="404.4230769230769" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="440.8" y="400" width="72.7" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="477.1153846153846" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="513.5" y="400" width="24.2" height="44" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="525.5769230769231" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P2</text>
+<rect x="537.7" y="400" width="72.7" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="574.0384615384615" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<rect x="610.4" y="400" width="48.5" height="44" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="634.6153846153845" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P4</text>
+<rect x="658.8" y="400" width="48.5" height="44" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="683.0769230769231" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P1</text>
+<rect x="707.3" y="400" width="72.7" height="44" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="743.6538461538462" y="427.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">P3</text>
+<text x="835" y="427.0" font-size="14" font-weight="500" fill="#0f172a" text-anchor="middle">13.50</text>
+<line x1="150" y1="452" x2="780" y2="452" stroke="#64748b" stroke-width="1.5"/>
+<line x1="150.0" y1="452" x2="150.0" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="150.0" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">0</text>
+<line x1="198.46153846153845" y1="452" x2="198.46153846153845" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="198.46153846153845" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">2</text>
+<line x1="246.9230769230769" y1="452" x2="246.9230769230769" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="246.9230769230769" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">4</text>
+<line x1="295.38461538461536" y1="452" x2="295.38461538461536" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="295.38461538461536" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">6</text>
+<line x1="343.8461538461538" y1="452" x2="343.8461538461538" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="343.8461538461538" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">8</text>
+<line x1="392.30769230769226" y1="452" x2="392.30769230769226" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="392.30769230769226" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">10</text>
+<line x1="440.7692307692308" y1="452" x2="440.7692307692308" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="440.7692307692308" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">12</text>
+<line x1="489.2307692307692" y1="452" x2="489.2307692307692" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="489.2307692307692" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">14</text>
+<line x1="537.6923076923076" y1="452" x2="537.6923076923076" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="537.6923076923076" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">16</text>
+<line x1="586.1538461538462" y1="452" x2="586.1538461538462" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="586.1538461538462" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">18</text>
+<line x1="634.6153846153845" y1="452" x2="634.6153846153845" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="634.6153846153845" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">20</text>
+<line x1="683.0769230769231" y1="452" x2="683.0769230769231" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="683.0769230769231" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">22</text>
+<line x1="731.5384615384615" y1="452" x2="731.5384615384615" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="731.5384615384615" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">24</text>
+<line x1="780.0" y1="452" x2="780.0" y2="458" stroke="#64748b" stroke-width="1.5"/>
+<text x="780.0" y="474" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">26</text>
+<text x="465.0" y="494" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">time (ms)</text>
+<rect x="150" y="516" width="18" height="18" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="176" y="530" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">P1</text>
+<rect x="230" y="516" width="18" height="18" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="256" y="530" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">P2</text>
+<rect x="310" y="516" width="18" height="18" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="336" y="530" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">P3</text>
+<rect x="390" y="516" width="18" height="18" rx="3" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="416" y="530" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">P4</text>
+<text x="500" y="530" font-size="13" font-weight="600" fill="#16a34a" text-anchor="start">★ = lowest average waiting time</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="450.0" y="34" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Three ways to place a file's blocks on disk (16 blocks, numbered 0–15)</text>
+<circle cx="30" cy="74" r="11" fill="#2563eb"/><text x="30" y="79" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="48" y="79" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Contiguous</text>
+<text x="160" y="79" font-size="13" font-weight="600" fill="#334155" text-anchor="start">Directory: file A, start 3, length 4</text>
+<rect x="110" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="133.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">0</text>
+<rect x="158" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="181.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">1</text>
+<rect x="206" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="229.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">2</text>
+<rect x="254" y="96" width="46" height="44" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="277.0" y="123.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+<rect x="302" y="96" width="46" height="44" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="325.0" y="123.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="350" y="96" width="46" height="44" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="373.0" y="123.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="398" y="96" width="46" height="44" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="421.0" y="123.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">6</text>
+<rect x="446" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="469.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">7</text>
+<rect x="494" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="517.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">8</text>
+<rect x="542" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="565.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">9</text>
+<rect x="590" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="613.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">10</text>
+<rect x="638" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="661.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">11</text>
+<rect x="686" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="709.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">12</text>
+<rect x="734" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="757.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">13</text>
+<rect x="782" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="805.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">14</text>
+<rect x="830" y="96" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="853.0" y="123.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">15</text>
+<text x="110" y="166" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Blocks 3, 4, 5, 6 side by side: fast to read, but the file cannot grow if block 7 is taken (external fragmentation).</text>
+<circle cx="30" cy="200" r="11" fill="#0d9488"/><text x="30" y="205" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="48" y="205" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Linked</text>
+<text x="130" y="205" font-size="13" font-weight="600" fill="#334155" text-anchor="start">Directory: file B, start 9, end 5</text>
+<rect x="110" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="133.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">0</text>
+<rect x="158" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="181.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">1</text>
+<rect x="206" y="330" width="46" height="44" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="229.0" y="357.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="254" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="277.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">3</text>
+<rect x="302" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="325.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">4</text>
+<rect x="350" y="330" width="46" height="44" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="373.0" y="357.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="398" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="421.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">6</text>
+<rect x="446" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="469.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">7</text>
+<rect x="494" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="517.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">8</text>
+<rect x="542" y="330" width="46" height="44" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="565.0" y="357.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">9</text>
+<rect x="590" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="613.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">10</text>
+<rect x="638" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="661.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">11</text>
+<rect x="686" y="330" width="46" height="44" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="709.0" y="357.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">12</text>
+<rect x="734" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="757.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">13</text>
+<rect x="782" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="805.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">14</text>
+<rect x="830" y="330" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="853.0" y="357.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">15</text>
+<path d="M 565.0 328 Q 397.0 288.0 229.0 326" fill="none" stroke="#0d9488" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="481.0" cy="312.9" r="11" fill="#0d9488"/><text x="481.0" y="317.9" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<path d="M 229.0 328 Q 469.0 224.0 709.0 326" fill="none" stroke="#0d9488" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="349.0" cy="288.9" r="11" fill="#0d9488"/><text x="349.0" y="293.9" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<path d="M 709.0 328 Q 541.0 160.0 373.0 326" fill="none" stroke="#0d9488" stroke-width="2.5" marker-end="url(#ah)"/>
+<circle cx="625.0" cy="264.9" r="11" fill="#0d9488"/><text x="625.0" y="269.9" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="565.0" y="392" font-size="12" font-weight="700" fill="#0d9488" text-anchor="middle">next 2</text>
+<text x="229.0" y="392" font-size="12" font-weight="700" fill="#0d9488" text-anchor="middle">next 12</text>
+<text x="709.0" y="392" font-size="12" font-weight="700" fill="#0d9488" text-anchor="middle">next 5</text>
+<text x="373.0" y="392" font-size="12" font-weight="700" fill="#0d9488" text-anchor="middle">next −1</text>
+<text x="110" y="418" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Start at 9 and follow 1 → 2 → 3. Easy to grow, but reaching the 4th block of the file means following 3 pointers.</text>
+<circle cx="30" cy="456" r="11" fill="#7c3aed"/><text x="30" y="461" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="48" y="461" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Indexed</text>
+<text x="140" y="461" font-size="13" font-weight="600" fill="#334155" text-anchor="start">Directory: file C, index block 7</text>
+<rect x="110" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="133.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">0</text>
+<rect x="158" y="478" width="46" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="181.0" y="505.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="206" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="229.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">2</text>
+<rect x="254" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="277.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">3</text>
+<rect x="302" y="478" width="46" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="325.0" y="505.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="350" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="373.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">5</text>
+<rect x="398" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="421.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">6</text>
+<rect x="446" y="478" width="46" height="44" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="469.0" y="505.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">7</text>
+<rect x="494" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="517.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">8</text>
+<rect x="542" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="565.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">9</text>
+<rect x="590" y="478" width="46" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="613.0" y="505.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="638" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="661.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">11</text>
+<rect x="686" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="709.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">12</text>
+<rect x="734" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="757.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">13</text>
+<rect x="782" y="478" width="46" height="44" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="805.0" y="505.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">14</text>
+<rect x="830" y="478" width="46" height="44" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="853.0" y="505.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">15</text>
+<line x1="469.0" y1="524" x2="469.0" y2="550" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M 399.0 572 Q 181.0 572 181.0 526" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 539.0 572 Q 613.0 572 613.0 526" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 539.0 572 Q 805.0 572 805.0 526" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 399.0 572 Q 325.0 572 325.0 526" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="399.0" y="552" width="140" height="40" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="469.0" y="578" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">index: 1, 10, 14, 4</text>
+<text x="110" y="624" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Block 7 holds only pointers: jump straight to any block (fast random access), at the cost of one extra block.</text>
+<text x="110" y="644" font-size="13" font-weight="400" fill="#334155" text-anchor="start">(Unix inodes work this way.)</text>
+</svg>

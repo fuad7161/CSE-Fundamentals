@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="410.0" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" >One byte = 8 bits = 2 nibbles: (10101101)₂ = 173 = AD₁₆</text>
+<text x="28" y="88" text-anchor="start" font-size="13" font-weight="700" fill="#64748b" >2ⁿ</text>
+<text x="28" y="116" text-anchor="start" font-size="13" font-weight="700" fill="#64748b" >Weight</text>
+<text x="28" y="185" text-anchor="start" font-size="13" font-weight="700" fill="#64748b" >Bit</text>
+<text x="28" y="248" text-anchor="start" font-size="13" font-weight="700" fill="#64748b" >Adds</text>
+<text x="110.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2⁷</text>
+<text x="110.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >128</text>
+<rect x="70" y="140" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="110.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a" >1</text>
+<text x="110.0" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >128</text>
+<text x="153.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="196.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2⁶</text>
+<text x="196.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >64</text>
+<rect x="156" y="140" width="80" height="64" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="196.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#64748b" >0</text>
+<text x="196.0" y="248" text-anchor="middle" font-size="16" font-weight="400" fill="#94a3b8" >0</text>
+<text x="239.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="282.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2⁵</text>
+<text x="282.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >32</text>
+<rect x="242" y="140" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="282.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a" >1</text>
+<text x="282.0" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >32</text>
+<text x="325.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="368.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2⁴</text>
+<text x="368.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >16</text>
+<rect x="328" y="140" width="80" height="64" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="368.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#64748b" >0</text>
+<text x="368.0" y="248" text-anchor="middle" font-size="16" font-weight="400" fill="#94a3b8" >0</text>
+<text x="411.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="454.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2³</text>
+<text x="454.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >8</text>
+<rect x="414" y="140" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="454.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a" >1</text>
+<text x="454.0" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >8</text>
+<text x="497.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="540.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2²</text>
+<text x="540.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >4</text>
+<rect x="500" y="140" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="540.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a" >1</text>
+<text x="540.0" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >4</text>
+<text x="583.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="626.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2¹</text>
+<text x="626.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >2</text>
+<rect x="586" y="140" width="80" height="64" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="626.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#64748b" >0</text>
+<text x="626.0" y="248" text-anchor="middle" font-size="16" font-weight="400" fill="#94a3b8" >0</text>
+<text x="669.0" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#64748b" >+</text>
+<text x="712.0" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#334155" >2⁰</text>
+<text x="712.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb" >1</text>
+<rect x="672" y="140" width="80" height="64" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="712.0" y="184" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a" >1</text>
+<text x="712.0" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >1</text>
+<text x="110.0" y="72" text-anchor="middle" font-size="1" font-weight="400" fill="#0f172a" ></text>
+<text x="110.0" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626" >MSB</text>
+<text x="712.0" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626" >LSB</text>
+<text x="410.0" y="274" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >= 128 + 32 + 8 + 4 + 1 = 173</text>
+<path d="M70,300 v10 H408 v-10" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<rect x="119.0" y="322" width="240" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="239.0" y="345" text-anchor="middle" font-size="14" font-weight="600" fill="#2e1065" >high nibble 1010</text>
+<text x="239.0" y="368" text-anchor="middle" font-size="15" font-weight="700" fill="#2e1065" >= hex digit A</text>
+<path d="M414,300 v10 H752 v-10" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<rect x="463.0" y="322" width="240" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="583.0" y="345" text-anchor="middle" font-size="14" font-weight="600" fill="#2e1065" >low nibble 1101</text>
+<text x="583.0" y="368" text-anchor="middle" font-size="15" font-weight="700" fill="#2e1065" >= hex digit D</text>
+<text x="410.0" y="416" text-anchor="middle" font-size="14" font-weight="600" fill="#334155" >4 bits = 1 nibble = 1 hex digit  ·  8 bits = 1 byte = 2 hex digits</text>
+</svg>

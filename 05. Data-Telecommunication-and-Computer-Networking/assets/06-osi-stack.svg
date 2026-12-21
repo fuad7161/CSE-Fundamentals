@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 626" width="880" height="626" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="440.0" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">The OSI model: 7 layers, top = closest to the user</text>
+<text x="128" y="78" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1">LAYER &amp; ITS JOB</text><text x="567" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1">PDU</text><text x="650" y="78" font-size="13" font-weight="700" fill="#64748b" letter-spacing="1">EXAMPLES · DEVICE</text>
+<rect x="80" y="92" width="430" height="62" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="108" cy="123.0" r="17" fill="#7c3aed"/><text x="108" y="129.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">7</text>
+<text x="136" y="118" font-size="17" font-weight="700" fill="#0f172a">Application</text>
+<text x="136" y="139" font-size="13.5" fill="#334155">Network services for user apps</text>
+<rect x="522" y="107" width="90" height="32" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="567" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Data</text>
+<text x="650" y="128" font-size="14" fill="#334155">HTTP, FTP, SMTP, DNS</text>
+<rect x="80" y="162" width="430" height="62" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="108" cy="193.0" r="17" fill="#7c3aed"/><text x="108" y="199.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">6</text>
+<text x="136" y="188" font-size="17" font-weight="700" fill="#0f172a">Presentation</text>
+<text x="136" y="209" font-size="13.5" fill="#334155">Translate · encrypt · compress</text>
+<rect x="522" y="177" width="90" height="32" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="567" y="198" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Data</text>
+<text x="650" y="198" font-size="14" fill="#334155">TLS, JPEG, ASCII, UTF-8</text>
+<rect x="80" y="232" width="430" height="62" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="108" cy="263.0" r="17" fill="#7c3aed"/><text x="108" y="269.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">5</text>
+<text x="136" y="258" font-size="17" font-weight="700" fill="#0f172a">Session</text>
+<text x="136" y="279" font-size="13.5" fill="#334155">Open, manage, close sessions; checkpoints</text>
+<rect x="522" y="247" width="90" height="32" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/><text x="567" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Data</text>
+<text x="650" y="268" font-size="14" fill="#334155">NetBIOS, RPC</text>
+<rect x="80" y="302" width="430" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<circle cx="108" cy="333.0" r="17" fill="#d97706"/><text x="108" y="339.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">4</text>
+<text x="136" y="328" font-size="17" font-weight="700" fill="#0f172a">Transport</text>
+<text x="136" y="349" font-size="13.5" fill="#334155">Process-to-process delivery, ports</text>
+<rect x="522" y="317" width="90" height="32" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="2"/><text x="567" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Segment</text>
+<text x="650" y="338" font-size="14" fill="#334155">TCP, UDP · firewall</text>
+<rect x="80" y="372" width="430" height="62" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="108" cy="403.0" r="17" fill="#2563eb"/><text x="108" y="409.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+<text x="136" y="398" font-size="17" font-weight="700" fill="#0f172a">Network</text>
+<text x="136" y="419" font-size="13.5" fill="#334155">Logical (IP) addressing, routing</text>
+<rect x="522" y="387" width="90" height="32" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><text x="567" y="408" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Packet</text>
+<text x="650" y="408" font-size="14" fill="#334155">IP, ICMP · router</text>
+<rect x="80" y="442" width="430" height="62" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<circle cx="108" cy="473.0" r="17" fill="#0d9488"/><text x="108" y="479.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+<text x="136" y="468" font-size="17" font-weight="700" fill="#0f172a">Data Link</text>
+<text x="136" y="489" font-size="13.5" fill="#334155">Framing, MAC address, error check</text>
+<rect x="522" y="457" width="90" height="32" rx="16" fill="#ffffff" stroke="#0d9488" stroke-width="2"/><text x="567" y="478" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Frame</text>
+<text x="650" y="478" font-size="14" fill="#334155">Ethernet, Wi-Fi · switch</text>
+<rect x="80" y="512" width="430" height="62" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<circle cx="108" cy="543.0" r="17" fill="#64748b"/><text x="108" y="549.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<text x="136" y="538" font-size="17" font-weight="700" fill="#0f172a">Physical</text>
+<text x="136" y="559" font-size="13.5" fill="#334155">Raw bits as signals on the medium</text>
+<rect x="522" y="527" width="90" height="32" rx="16" fill="#ffffff" stroke="#64748b" stroke-width="2"/><text x="567" y="548" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Bits</text>
+<text x="650" y="548" font-size="14" fill="#334155">Cable, RJ-45 · hub</text>
+<path d="M58,96 h-12 v264 h12" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="30" y="228.0" transform="rotate(-90 30 228.0)" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7c3aed">HOST LAYERS (in your computer)</text>
+<path d="M58,376 h-12 v194 h12" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<text x="30" y="473.0" transform="rotate(-90 30 473.0)" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">MEDIA LAYERS (move the data)</text>
+<text x="440.0" y="612" text-anchor="middle" font-size="13.5" fill="#475569">Mnemonic 7 → 1: <tspan font-weight="700">A</tspan>ll <tspan font-weight="700">P</tspan>eople <tspan font-weight="700">S</tspan>eem <tspan font-weight="700">T</tspan>o <tspan font-weight="700">N</tspan>eed <tspan font-weight="700">D</tspan>ata <tspan font-weight="700">P</tspan>rocessing</text>
+</svg>

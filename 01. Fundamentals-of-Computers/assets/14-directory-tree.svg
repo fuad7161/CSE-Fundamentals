@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker></defs>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">A directory tree, with an absolute and a relative path</text>
+<line x1="440" y1="99.0" x2="250" y2="151.0" stroke="#16a34a" stroke-width="5"/>
+<line x1="440" y1="99.0" x2="520" y2="151.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="440" y1="99.0" x2="720" y2="151.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="250" y1="189.0" x2="250" y2="236.0" stroke="#16a34a" stroke-width="5"/>
+<line x1="250" y1="274.0" x2="140" y2="321.0" stroke="#16a34a" stroke-width="5"/>
+<line x1="250" y1="274.0" x2="380" y2="321.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="140" y1="359.0" x2="70" y2="406.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="140" y1="359.0" x2="210" y2="406.0" stroke="#16a34a" stroke-width="5"/>
+<line x1="380" y1="359.0" x2="380" y2="406.0" stroke="#94a3b8" stroke-width="2"/>
+<line x1="520" y1="189.0" x2="520" y2="236.0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="385.0" y="61.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="440.0" y="84.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">/  (root)</text>
+<rect x="195.0" y="151.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="250.0" y="174.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">home/</text>
+<rect x="465.0" y="151.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="520.0" y="174.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">etc/</text>
+<rect x="665.0" y="151.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="720.0" y="174.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">bin/</text>
+<rect x="195.0" y="236.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="250.0" y="259.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">rahim/</text>
+<rect x="85.0" y="321.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="140.0" y="344.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">docs/</text>
+<rect x="325.0" y="321.0" width="110" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="380.0" y="344.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">pics/</text>
+<rect x="15.0" y="406.0" width="110" height="38" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="70.0" y="429.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">cv.pdf</text>
+<rect x="155.0" y="406.0" width="110" height="38" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="210" y="430" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">notes.txt</text>
+<rect x="325.0" y="406.0" width="110" height="38" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="380.0" y="429.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">photo.jpg</text>
+<rect x="465.0" y="236.0" width="110" height="38" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="520.0" y="259.9" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">hosts</text>
+<path d="M 360 320 C 330 280, 290 280, 268 276" fill="none" stroke="#d97706" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#aha)"/>
+<text x="345" y="290" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">..</text>
+<path d="M 226 276 C 190 290, 160 300, 150 318" fill="none" stroke="#d97706" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#aha)"/>
+<path d="M 112 360 C 95 380, 80 390, 74 404" fill="none" stroke="#d97706" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#aha)"/>
+<text x="450" y="345" text-anchor="start" font-size="13" font-weight="700" fill="#b45309">you are here</text>
+<rect x="600" y="300" width="262" height="158" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<line x1="616" y1="328" x2="656" y2="328" stroke="#16a34a" stroke-width="5"/>
+<text x="666" y="324" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a">Absolute path (from root):</text>
+<text x="666" y="342" text-anchor="start" font-size="13" font-weight="400" fill="#166534">/home/rahim/docs/notes.txt</text>
+<line x1="616" y1="378" x2="656" y2="378" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="666" y="374" text-anchor="start" font-size="13" font-weight="700" fill="#0f172a">Relative path (from pics):</text>
+<text x="666" y="392" text-anchor="start" font-size="13" font-weight="400" fill="#92400e">../docs/cv.pdf</text>
+<rect x="616" y="412" width="30" height="18" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="654" y="426" text-anchor="start" font-size="13" font-weight="400" fill="#334155">folder</text>
+<rect x="720" y="412" width="30" height="18" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="758" y="426" text-anchor="start" font-size="13" font-weight="400" fill="#334155">file</text>
+</svg>

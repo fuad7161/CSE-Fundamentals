@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<text x="430" y="32" font-size="18" text-anchor="middle" font-weight="700" fill="#0f172a">Sending the byte 1 0 1 1 0 0 1 0</text>
+<text x="40" y="64" font-size="15" text-anchor="start" font-weight="700" fill="#0d9488">Serial: 1 wire, one bit after another</text>
+<rect x="30" y="78" width="100" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="80" y="111" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Sender</text>
+<rect x="730" y="78" width="100" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="780" y="111" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Receiver</text>
+<line x1="130" y1="106" x2="726" y2="106" stroke="#0d9488" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="220" y="90" width="36" height="32" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="238" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<text x="238" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b0</text>
+<rect x="276" y="90" width="36" height="32" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="294" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<text x="294" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b1</text>
+<rect x="332" y="90" width="36" height="32" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="350" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<text x="350" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b2</text>
+<rect x="388" y="90" width="36" height="32" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="406" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<text x="406" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b3</text>
+<rect x="444" y="90" width="36" height="32" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="462" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<text x="462" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b4</text>
+<rect x="500" y="90" width="36" height="32" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="518" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<text x="518" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b5</text>
+<rect x="556" y="90" width="36" height="32" rx="5" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="574" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<text x="574" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b6</text>
+<rect x="612" y="90" width="36" height="32" rx="5" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="630" y="112" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<text x="630" y="148" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">b7</text>
+<text x="430" y="172" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">8 bits → 8 clock ticks · few wires, long cable, no skew</text>
+<text x="40" y="206" font-size="15" text-anchor="start" font-weight="700" fill="#7c3aed">Parallel: 8 wires, all bits at the same tick</text>
+<rect x="30" y="214" width="120" height="205" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="72" y="321.5" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Sender</text>
+<rect x="730" y="214" width="100" height="205" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="780" y="321.5" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Receiver</text>
+<line x1="150" y1="222" x2="726" y2="222" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="227" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b7</text>
+<rect x="600" y="212" width="30" height="20" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="227" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<line x1="150" y1="249" x2="726" y2="249" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="254" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b6</text>
+<rect x="600" y="239" width="30" height="20" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="254" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<line x1="150" y1="276" x2="726" y2="276" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="281" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b5</text>
+<rect x="600" y="266" width="30" height="20" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="281" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<line x1="150" y1="303" x2="726" y2="303" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="308" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b4</text>
+<rect x="600" y="293" width="30" height="20" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="308" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<line x1="150" y1="330" x2="726" y2="330" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="335" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b3</text>
+<rect x="600" y="320" width="30" height="20" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="335" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<line x1="150" y1="357" x2="726" y2="357" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="362" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b2</text>
+<rect x="500" y="347" width="30" height="20" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="515" y="362" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<line x1="150" y1="384" x2="726" y2="384" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="389" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b1</text>
+<rect x="600" y="374" width="30" height="20" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="389" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">1</text>
+<line x1="150" y1="411" x2="726" y2="411" stroke="#7c3aed" stroke-width="2" marker-end="url(#ah)"/>
+<text x="142" y="416" font-size="13" text-anchor="end" font-weight="600" fill="#334155">b0</text>
+<rect x="600" y="401" width="30" height="20" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="615" y="416" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">0</text>
+<line x1="645" y1="208" x2="645" y2="423" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="560" y="441" font-size="13" text-anchor="middle" font-weight="700" fill="#dc2626">b2 arrives late = skew</text>
+<text x="430" y="462" font-size="13" text-anchor="middle" font-weight="600" fill="#334155">8 bits → 1 clock tick · fast over 1–2 m, but skew and crosstalk on long cables</text>
+</svg>

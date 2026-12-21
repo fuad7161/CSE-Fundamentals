@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="360.0" y="32.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">4:1 multiplexer: the select lines choose ONE input</text>
+<path d="M280,70 L410,115 L410,255 L280,300 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="338.0" y="128.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a8a">4:1</text>
+<text x="338.0" y="148.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a8a">MUX</text>
+<line x1="130.0" y1="110.0" x2="280.0" y2="110.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="122.0" y="115.0" text-anchor="end" font-size="15" font-weight="700" fill="#64748b">I0</text>
+<text x="170.0" y="103.0" text-anchor="start" font-size="13" font-weight="600" fill="#94a3b8">code 00</text>
+<line x1="130.0" y1="155.0" x2="280.0" y2="155.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="122.0" y="160.0" text-anchor="end" font-size="15" font-weight="700" fill="#64748b">I1</text>
+<text x="170.0" y="148.0" text-anchor="start" font-size="13" font-weight="600" fill="#94a3b8">code 01</text>
+<line x1="130.0" y1="215.0" x2="280.0" y2="215.0" stroke="#16a34a" stroke-width="3"/>
+<text x="122.0" y="220.0" text-anchor="end" font-size="15" font-weight="700" fill="#166534">I2</text>
+<text x="170.0" y="208.0" text-anchor="start" font-size="13" font-weight="600" fill="#166534">code 10</text>
+<line x1="130.0" y1="260.0" x2="280.0" y2="260.0" stroke="#94a3b8" stroke-width="2"/>
+<text x="122.0" y="265.0" text-anchor="end" font-size="15" font-weight="700" fill="#64748b">I3</text>
+<text x="170.0" y="253.0" text-anchor="start" font-size="13" font-weight="600" fill="#94a3b8">code 11</text>
+<path d="M280,215 C340,215 350,185 410,185" fill="none" stroke="#16a34a" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="410.0" y1="185.0" x2="560.0" y2="185.0" stroke="#16a34a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="570.0" y="180.0" text-anchor="start" font-size="16" font-weight="700" fill="#166534">Y = I2</text>
+<text x="570.0" y="200.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">(the chosen input)</text>
+<line x1="320.0" y1="286.2" x2="320.0" y2="335.0" stroke="#d97706" stroke-width="2.4"/>
+<rect x="296.0" y="318.0" width="48.0" height="26.0" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="320.0" y="336.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">S1=1</text>
+<line x1="370.0" y1="268.8" x2="370.0" y2="335.0" stroke="#d97706" stroke-width="2.4"/>
+<rect x="346.0" y="318.0" width="48.0" height="26.0" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="370.0" y="336.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">S0=0</text>
+<text x="480.0" y="330.0" text-anchor="start" font-size="14" font-weight="700" fill="#b45309">select = 10₂ = 2 → I2</text>
+</svg>

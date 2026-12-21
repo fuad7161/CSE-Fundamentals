@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="440.0" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Every HTTP/1.x message has the same four parts</text>
+<text x="220" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">REQUEST (client → server)</text>
+<rect x="60" y="86" width="370" height="70" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="72" y="108" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#0f172a">POST /api/students HTTP/1.1</text>
+<text x="72" y="136" font-size="13" fill="#7c3aed">method · path · version</text>
+<circle cx="40" cy="121" r="12" fill="#7c3aed"/><text x="40" y="126" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+<rect x="60" y="164" width="370" height="90" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="72" y="188" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Host:</tspan> example.com</text>
+<text x="72" y="214" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Content-Type:</tspan> application/json</text>
+<text x="72" y="240" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Content-Length:</tspan> 29</text>
+<circle cx="40" cy="209.0" r="12" fill="#2563eb"/><text x="40" y="214.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+<rect x="60" y="262" width="370" height="22" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="245" y="278" text-anchor="middle" font-size="13" fill="#64748b">(empty line = end of headers)</text>
+<circle cx="40" cy="273" r="12" fill="#64748b"/><text x="40" y="278" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+<rect x="60" y="292" width="370" height="62" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="72" y="317" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a">{&quot;name&quot;:&quot;Sumi&quot;,&quot;roll&quot;:&quot;1234&quot;}</text>
+<text x="72" y="341" font-size="13" fill="#16a34a">body: the data being sent</text>
+<circle cx="40" cy="323" r="12" fill="#16a34a"/><text x="40" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+<text x="660" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">RESPONSE (server → client)</text>
+<rect x="500" y="86" width="370" height="70" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="512" y="108" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#0f172a">HTTP/1.1 201 Created</text>
+<text x="512" y="136" font-size="13" fill="#7c3aed">version · status code · reason</text>
+<circle cx="480" cy="121" r="12" fill="#7c3aed"/><text x="480" y="126" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+<rect x="500" y="164" width="370" height="90" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="512" y="188" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Content-Type:</tspan> application/json</text>
+<text x="512" y="214" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Location:</tspan> /api/students/7</text>
+<text x="512" y="240" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a"><tspan font-weight="700" fill="#2563eb">Content-Length:</tspan> 22</text>
+<circle cx="480" cy="209.0" r="12" fill="#2563eb"/><text x="480" y="214.0" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+<rect x="500" y="262" width="370" height="22" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="685" y="278" text-anchor="middle" font-size="13" fill="#64748b">(empty line = end of headers)</text>
+<circle cx="480" cy="273" r="12" fill="#64748b"/><text x="480" y="278" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+<rect x="500" y="292" width="370" height="62" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="512" y="317" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#0f172a">{&quot;id&quot;:7,&quot;name&quot;:&quot;Sumi&quot;}</text>
+<text x="512" y="341" font-size="13" fill="#16a34a">body: the answer</text>
+<circle cx="480" cy="323" r="12" fill="#16a34a"/><text x="480" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+<text x="440.0" y="388" text-anchor="middle" font-size="13.5" fill="#475569">Request line starts with the METHOD; status line starts with the VERSION. GET requests usually have no body.</text>
+</svg>

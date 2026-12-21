@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 552" width="880" height="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="440" y="34" font-size="18" text-anchor="middle" font-weight="700" fill="#0f172a">Software wraps the hardware in layers</text>
+<circle cx="255" cy="298" r="225" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="255" cy="298" r="180" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<circle cx="255" cy="298" r="135" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<circle cx="255" cy="298" r="90" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="255" cy="298" r="48" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="255" y="100.5" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Application software</text>
+<text x="255" y="145.5" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Utilities + translators</text>
+<text x="255" y="190.5" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Operating system + drivers</text>
+<text x="255" y="234.0" font-size="13" text-anchor="middle" font-weight="700" fill="#0f172a">Firmware (BIOS/UEFI)</text>
+<text x="255" y="303" font-size="14" text-anchor="middle" font-weight="700" fill="#0f172a">Hardware</text>
+<text x="255" y="320" font-size="13" text-anchor="middle" font-weight="400" fill="#334155">CPU, RAM, disk</text>
+<text x="255" y="52" font-size="15" text-anchor="middle" font-weight="700" fill="#0f172a">👤 User</text>
+<line x1="255" y1="57" x2="255" y2="71" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="520" y="96" width="340" height="64" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="532" y="118" font-size="14" text-anchor="start" font-weight="700" fill="#0f172a">Application software</text>
+<text x="532" y="136" font-size="13" text-anchor="start" font-weight="400" fill="#334155">Word, Chrome, bKash app, AutoCAD</text>
+<text x="532" y="153" font-size="13" text-anchor="start" font-weight="600" fill="#334155">→ does the user's job</text>
+<rect x="520" y="170" width="340" height="64" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="532" y="192" font-size="14" text-anchor="start" font-weight="700" fill="#0f172a">Utilities + translators</text>
+<text x="532" y="210" font-size="13" text-anchor="start" font-weight="400" fill="#334155">antivirus, 7-Zip, compiler, linker</text>
+<text x="532" y="227" font-size="13" text-anchor="start" font-weight="600" fill="#334155">→ maintain PC, build programs</text>
+<rect x="520" y="244" width="340" height="64" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="532" y="266" font-size="14" text-anchor="start" font-weight="700" fill="#0f172a">Operating system + drivers</text>
+<text x="532" y="284" font-size="13" text-anchor="start" font-weight="400" fill="#334155">Windows, Linux, Android; printer driver</text>
+<text x="532" y="301" font-size="13" text-anchor="start" font-weight="600" fill="#334155">→ manages all hardware</text>
+<rect x="520" y="318" width="340" height="64" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="532" y="340" font-size="14" text-anchor="start" font-weight="700" fill="#0f172a">Firmware</text>
+<text x="532" y="358" font-size="13" text-anchor="start" font-weight="400" fill="#334155">BIOS/UEFI in a flash chip</text>
+<text x="532" y="375" font-size="13" text-anchor="start" font-weight="600" fill="#334155">→ wakes the hardware up</text>
+<rect x="520" y="392" width="340" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="532" y="414" font-size="14" text-anchor="start" font-weight="700" fill="#0f172a">Hardware</text>
+<text x="532" y="432" font-size="13" text-anchor="start" font-weight="400" fill="#334155">CPU, RAM, SSD, screen</text>
+<text x="532" y="449" font-size="13" text-anchor="start" font-weight="600" fill="#334155">→ does the real work</text>
+<path d="M510,170 L502,170 L502,308 L510,308" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="494" y="239" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="middle" transform="rotate(-90 494 239)">system software</text>
+<text x="440" y="542" font-size="13" text-anchor="middle" font-weight="400" fill="#334155">Each ring uses the ring just inside it and hides its details from the ring outside.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="450.0" y="34.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">The memory hierarchy: fast and small at the top, big and cheap at the bottom</text>
+<text x="700.0" y="68.0" text-anchor="start" font-size="13" font-weight="700" fill="#64748b">Typical size · access time</text>
+<polygon points="331.8,68 428.2,68 470.8,144 289.2,144" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="380.0" y="104.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Registers</text>
+<text x="380.0" y="123.0" text-anchor="middle" font-size="13" fill="#334155">inside the CPU</text>
+<text x="700.0" y="104.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">a few hundred bytes</text>
+<text x="700.0" y="123.0" text-anchor="start" font-size="13" fill="#334155">&lt; 1 ns</text>
+<line x1="457.5" y1="106.0" x2="690" y2="106.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<polygon points="285.8,150 474.2,150 516.7,226 243.3,226" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+<text x="380.0" y="186.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Cache  L1 · L2 · L3</text>
+<text x="380.0" y="205.0" text-anchor="middle" font-size="13" fill="#334155">SRAM, on the CPU chip</text>
+<text x="700.0" y="186.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">KB to tens of MB</text>
+<text x="700.0" y="205.0" text-anchor="start" font-size="13" fill="#334155">~1–10 ns</text>
+<line x1="503.4" y1="188.0" x2="690" y2="188.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<polygon points="239.9,232 520.1,232 562.6,308 197.4,308" fill="#dbeafe" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<text x="380.0" y="268.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Main memory (RAM)</text>
+<text x="380.0" y="287.0" text-anchor="middle" font-size="13" fill="#334155">DRAM, on the motherboard</text>
+<text x="700.0" y="268.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">8–64 GB</text>
+<text x="700.0" y="287.0" text-anchor="start" font-size="13" fill="#334155">~50–100 ns</text>
+<line x1="549.4" y1="270.0" x2="690" y2="270.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<polygon points="194.0,314 566.0,314 608.6,390 151.4,390" fill="#ccfbf1" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<text x="380.0" y="350.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Secondary storage</text>
+<text x="380.0" y="369.0" text-anchor="middle" font-size="13" fill="#334155">SSD / HDD</text>
+<text x="700.0" y="350.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">hundreds of GB to TB</text>
+<text x="700.0" y="369.0" text-anchor="start" font-size="13" fill="#334155">SSD ~0.1 ms · HDD ~10 ms</text>
+<line x1="595.3" y1="352.0" x2="690" y2="352.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<polygon points="148.1,396 611.9,396 654.5,472 105.5,472" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<text x="380.0" y="432.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Tertiary / offline</text>
+<text x="380.0" y="451.0" text-anchor="middle" font-size="13" fill="#334155">tape, optical disc, cloud backup</text>
+<text x="700.0" y="432.0" text-anchor="start" font-size="14" font-weight="700" fill="#0f172a">TB to PB</text>
+<text x="700.0" y="451.0" text-anchor="start" font-size="13" fill="#334155">seconds or more</text>
+<line x1="641.2" y1="434.0" x2="690" y2="434.0" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M96,68 L86,68 L86,308 L96,308" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text x="74.0" y="188.0" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626" transform="rotate(-90 74 188.0)">Volatile: lost at power-off</text>
+<path d="M96,314 L86,314 L86,472 L96,472" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<text x="74.0" y="393.0" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a" transform="rotate(-90 74 393.0)">Non-volatile</text>
+<line x1="30" y1="468" x2="30" y2="70" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="46.0" y="269.0" text-anchor="middle" font-size="13" font-weight="700" fill="#334155" transform="rotate(-90 46 269.0)">Faster · costlier per byte · smaller  ▲</text>
+<text x="450.0" y="504.0" text-anchor="middle" font-size="14" fill="#334155">Each level keeps copies of the data the level above is most likely to need next.</text>
+</svg>

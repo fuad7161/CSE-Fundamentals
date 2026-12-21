@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><clipPath id="cA0"><circle cx="110" cy="140" r="56"/></clipPath><clipPath id="cA1"><circle cx="325" cy="140" r="56"/></clipPath><clipPath id="cA2"><circle cx="540" cy="140" r="56"/></clipPath><clipPath id="cA3"><circle cx="755" cy="140" r="56"/></clipPath></defs>
+<text x="440.0" y="32.0" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" >Boolean operations as Venn diagrams (shaded = output is 1)</text>
+<rect x="30" y="60" width="200" height="160" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><circle cx="160" cy="140" r="56" fill="#93b4f5" clip-path="url(#cA0)"/><circle cx="110" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="160" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><text x="80.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A</text>
+<text x="190.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >B</text>
+<text x="130.0" y="242.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A · B (AND)</text>
+<text x="130.0" y="262.0" font-size="13" font-weight="400" fill="#334155" text-anchor="middle" >only the overlap</text>
+<rect x="245" y="60" width="200" height="160" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><circle cx="325" cy="140" r="56" fill="#93b4f5"/><circle cx="375" cy="140" r="56" fill="#93b4f5"/><circle cx="325" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="375" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><text x="295.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A</text>
+<text x="405.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >B</text>
+<text x="345.0" y="242.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A + B (OR)</text>
+<text x="345.0" y="262.0" font-size="13" font-weight="400" fill="#334155" text-anchor="middle" >anything inside A or B</text>
+<rect x="460" y="60" width="200" height="160" rx="8" fill="#93b4f5" stroke="#64748b" stroke-width="1.5"/><circle cx="540" cy="140" r="56" fill="#ffffff"/><circle cx="540" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="590" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><text x="510.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A</text>
+<text x="620.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >B</text>
+<text x="560.0" y="242.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >¬A (NOT A)</text>
+<text x="560.0" y="262.0" font-size="13" font-weight="400" fill="#334155" text-anchor="middle" >everything outside A</text>
+<rect x="675" y="60" width="200" height="160" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><circle cx="755" cy="140" r="56" fill="#93b4f5"/><circle cx="805" cy="140" r="56" fill="#93b4f5"/><circle cx="805" cy="140" r="56" fill="#ffffff" clip-path="url(#cA3)"/><circle cx="755" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="805" cy="140" r="56" fill="none" stroke="#0f172a" stroke-width="2"/><text x="725.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A</text>
+<text x="835.0" y="145.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >B</text>
+<text x="775.0" y="242.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" >A ⊕ B (XOR)</text>
+<text x="775.0" y="262.0" font-size="13" font-weight="400" fill="#334155" text-anchor="middle" >in one circle, not both</text>
+</svg>

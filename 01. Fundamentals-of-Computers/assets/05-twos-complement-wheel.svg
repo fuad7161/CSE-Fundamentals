@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" width="860" height="600" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="430.0" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" >4-bit 2's complement: the number wheel</text>
+<circle cx="300" cy="320" r="200" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="266.0" y="104.0" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="300.0" y="125.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0000</text>
+<text x="300.0" y="188.0" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >0</text>
+<rect x="342.536686473018" y="119.22409349774264" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="376.536686473018" y="140.22409349774264" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0001</text>
+<text x="352.8103136663824" y="198.50462451344242" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+1</text>
+<rect x="407.4213562373095" y="162.57864376269052" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="441.4213562373095" y="183.57864376269052" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0010</text>
+<text x="397.58073580374355" y="228.41926419625645" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+2</text>
+<rect x="450.7759065022574" y="227.46331352698206" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="484.7759065022574" y="248.46331352698206" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0011</text>
+<text x="427.4953754865576" y="273.1896863336176" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+3</text>
+<rect x="466.0" y="304.0" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="500.0" y="325.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0100</text>
+<text x="438.0" y="326.0" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+4</text>
+<rect x="450.7759065022574" y="380.53668647301794" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="484.7759065022574" y="401.53668647301794" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0101</text>
+<text x="427.4953754865576" y="378.8103136663824" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+5</text>
+<rect x="407.4213562373095" y="445.4213562373095" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="441.4213562373095" y="466.4213562373095" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0110</text>
+<text x="397.58073580374355" y="423.58073580374355" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+6</text>
+<rect x="342.536686473018" y="488.7759065022574" width="68" height="32" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="376.536686473018" y="509.7759065022574" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0111</text>
+<text x="352.8103136663824" y="453.4953754865576" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a" >+7</text>
+<rect x="266.0" y="504.0" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="300.0" y="525.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1000</text>
+<text x="300.0" y="464.0" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−8</text>
+<rect x="189.46331352698206" y="488.7759065022574" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="223.46331352698206" y="509.7759065022574" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1001</text>
+<text x="247.1896863336176" y="453.4953754865576" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−7</text>
+<rect x="124.57864376269052" y="445.4213562373095" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="158.57864376269052" y="466.4213562373095" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1010</text>
+<text x="202.41926419625645" y="423.58073580374355" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−6</text>
+<rect x="81.22409349774264" y="380.536686473018" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="115.22409349774264" y="401.536686473018" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1011</text>
+<text x="172.50462451344242" y="378.8103136663824" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−5</text>
+<rect x="66.0" y="304.0" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="100.0" y="325.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1100</text>
+<text x="162.0" y="326.0" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−4</text>
+<rect x="81.22409349774264" y="227.46331352698206" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="115.22409349774264" y="248.46331352698206" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1101</text>
+<text x="172.50462451344242" y="273.1896863336176" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−3</text>
+<rect x="124.57864376269046" y="162.57864376269052" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="158.57864376269046" y="183.57864376269052" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1110</text>
+<text x="202.41926419625642" y="228.41926419625645" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−2</text>
+<rect x="189.46331352698212" y="119.22409349774264" width="68" height="32" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="223.46331352698212" y="140.22409349774264" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1111</text>
+<text x="247.18968633361766" y="198.50462451344242" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626" >−1</text>
+<line x1="333.2" y1="486.7" x2="346.8" y2="555.4" stroke="#d97706" stroke-width="4" stroke-dasharray="6 4"/>
+<text x="350.8216772838708" y="573.3884672967753" text-anchor="start" font-size="13" font-weight="700" fill="#d97706" >overflow edge: +7 → −8</text>
+<text x="300" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a" >MSB 0 = positive</text>
+<text x="300" y="330" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626" >MSB 1 = negative</text>
+<text x="300" y="354" text-anchor="middle" font-size="13" font-weight="400" fill="#334155" >one zero only</text>
+<path d="M351.6,77.4 A248,248 0 0 1 490.0,160.6" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="371.56209932280433" y="67.41939501801622" text-anchor="start" font-size="13" font-weight="600" fill="#475569" >clockwise: +1 each step</text>
+<rect x="570" y="90" width="270" height="196" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="586" y="116" text-anchor="start" font-size="15" font-weight="700" fill="#2e1065" >Make −5 from +5</text>
+<text x="586" y="148" text-anchor="start" font-size="14" font-weight="600" fill="#2e1065" >① +5</text>
+<text x="820" y="148" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0101</text>
+<text x="586" y="182" text-anchor="start" font-size="14" font-weight="600" fill="#2e1065" >② flip bits</text>
+<text x="820" y="182" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1010</text>
+<text x="586" y="216" text-anchor="start" font-size="14" font-weight="600" fill="#2e1065" >③ add 1</text>
+<text x="820" y="216" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1011</text>
+<text x="586" y="250" text-anchor="start" font-size="14" font-weight="600" fill="#2e1065" >= −5 ✓</text>
+<text x="820" y="250" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1011</text>
+<text x="586" y="270" text-anchor="start" font-size="13" font-weight="400" fill="#334155" >(1011 sits at −5 on the wheel)</text>
+<rect x="570" y="304" width="270" height="180" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="586" y="330" text-anchor="start" font-size="15" font-weight="700" fill="#451a03" >Range with n bits</text>
+<text x="586" y="358" text-anchor="start" font-size="15" font-weight="600" fill="#451a03" >−2ⁿ⁻¹  to  +(2ⁿ⁻¹ − 1)</text>
+<text x="586" y="388" text-anchor="start" font-size="14" font-weight="400" fill="#451a03" >4 bits:  −8 to +7</text>
+<text x="586" y="412" text-anchor="start" font-size="14" font-weight="400" fill="#451a03" >8 bits:  −128 to +127</text>
+<text x="586" y="436" text-anchor="start" font-size="14" font-weight="400" fill="#451a03" >16 bits: −32,768 to +32,767</text>
+<text x="586" y="466" text-anchor="start" font-size="13" font-weight="600" fill="#451a03" >One more negative than positive</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="440.0" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Four graph families every exam asks about</text>
+<rect x="20.0" y="50" width="200" height="290" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="120.0" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Complete K₅</text>
+<line x1="120.0" y1="105.0" x2="186.6" y2="153.4" stroke="#2563eb" stroke-width="2"/>
+<line x1="120.0" y1="105.0" x2="161.1" y2="231.6" stroke="#2563eb" stroke-width="2"/>
+<line x1="120.0" y1="105.0" x2="78.9" y2="231.6" stroke="#2563eb" stroke-width="2"/>
+<line x1="120.0" y1="105.0" x2="53.4" y2="153.4" stroke="#2563eb" stroke-width="2"/>
+<line x1="186.6" y1="153.4" x2="161.1" y2="231.6" stroke="#2563eb" stroke-width="2"/>
+<line x1="186.6" y1="153.4" x2="78.9" y2="231.6" stroke="#2563eb" stroke-width="2"/>
+<line x1="186.6" y1="153.4" x2="53.4" y2="153.4" stroke="#2563eb" stroke-width="2"/>
+<line x1="161.1" y1="231.6" x2="78.9" y2="231.6" stroke="#2563eb" stroke-width="2"/>
+<line x1="161.1" y1="231.6" x2="53.4" y2="153.4" stroke="#2563eb" stroke-width="2"/>
+<line x1="78.9" y1="231.6" x2="53.4" y2="153.4" stroke="#2563eb" stroke-width="2"/>
+<circle cx="120.0" cy="105.0" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="186.6" cy="153.4" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="161.1" cy="231.6" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="78.9" cy="231.6" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="53.4" cy="153.4" r="11" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="120.0" y="286" text-anchor="middle" font-size="13" fill="#334155">every pair joined</text>
+<text x="120.0" y="306" text-anchor="middle" font-size="13" fill="#334155">edges = 5·4/2 = 10</text>
+<text x="120.0" y="326" text-anchor="middle" font-size="13" fill="#334155">not planar</text>
+<rect x="233.33333333333334" y="50" width="200" height="290" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="333.33333333333337" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Bipartite K₃,₃</text>
+<line x1="278.3" y1="125.0" x2="278.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="278.3" y1="125.0" x2="333.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="278.3" y1="125.0" x2="388.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="333.3" y1="125.0" x2="278.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="333.3" y1="125.0" x2="333.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="333.3" y1="125.0" x2="388.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="388.3" y1="125.0" x2="278.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="388.3" y1="125.0" x2="333.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<line x1="388.3" y1="125.0" x2="388.3" y2="235.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="278.3" cy="125.0" r="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="333.3" cy="125.0" r="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="388.3" cy="125.0" r="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="278.3" cy="235.0" r="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<circle cx="333.3" cy="235.0" r="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<circle cx="388.3" cy="235.0" r="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="333.33333333333337" y="286" text-anchor="middle" font-size="13" fill="#334155">edges only across sides</text>
+<text x="333.33333333333337" y="306" text-anchor="middle" font-size="13" fill="#334155">edges = 3 × 3 = 9</text>
+<text x="333.33333333333337" y="326" text-anchor="middle" font-size="13" fill="#334155">not planar</text>
+<rect x="446.6666666666667" y="50" width="200" height="290" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="546.6666666666667" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Odd cycle C₅</text>
+<line x1="546.7" y1="105.0" x2="613.2" y2="153.4" stroke="#d97706" stroke-width="2"/>
+<line x1="613.2" y1="153.4" x2="587.8" y2="231.6" stroke="#d97706" stroke-width="2"/>
+<line x1="587.8" y1="231.6" x2="505.5" y2="231.6" stroke="#d97706" stroke-width="2"/>
+<line x1="505.5" y1="231.6" x2="480.1" y2="153.4" stroke="#d97706" stroke-width="2"/>
+<line x1="480.1" y1="153.4" x2="546.7" y2="105.0" stroke="#d97706" stroke-width="2"/>
+<circle cx="546.7" cy="105.0" r="11" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="613.2" cy="153.4" r="11" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<circle cx="587.8" cy="231.6" r="11" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="505.5" cy="231.6" r="11" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<circle cx="480.1" cy="153.4" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="546.6666666666667" y="286" text-anchor="middle" font-size="13" fill="#334155">5 edges, every degree 2</text>
+<text x="546.6666666666667" y="306" text-anchor="middle" font-size="13" fill="#334155">needs 3 colours: χ = 3</text>
+<text x="546.6666666666667" y="326" text-anchor="middle" font-size="13" fill="#334155">(even cycle needs only 2)</text>
+<rect x="660.0" y="50" width="200" height="290" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="760.0" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Tree</text>
+<line x1="760.0" y1="120.0" x2="715.0" y2="175.0" stroke="#16a34a" stroke-width="2"/>
+<line x1="760.0" y1="120.0" x2="805.0" y2="175.0" stroke="#16a34a" stroke-width="2"/>
+<line x1="715.0" y1="175.0" x2="690.0" y2="235.0" stroke="#16a34a" stroke-width="2"/>
+<line x1="715.0" y1="175.0" x2="740.0" y2="235.0" stroke="#16a34a" stroke-width="2"/>
+<line x1="805.0" y1="175.0" x2="780.0" y2="235.0" stroke="#16a34a" stroke-width="2"/>
+<line x1="805.0" y1="175.0" x2="830.0" y2="235.0" stroke="#16a34a" stroke-width="2"/>
+<circle cx="760.0" cy="120.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="715.0" cy="175.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="805.0" cy="175.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="690.0" cy="235.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="740.0" cy="235.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="780.0" cy="235.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<circle cx="830.0" cy="235.0" r="11" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<text x="760.0" y="286" text-anchor="middle" font-size="13" fill="#334155">connected, no cycle</text>
+<text x="760.0" y="306" text-anchor="middle" font-size="13" fill="#334155">7 vertices → 6 edges</text>
+<text x="760.0" y="326" text-anchor="middle" font-size="13" fill="#334155">n vertices → n − 1 edges</text>
+<text x="440.0" y="360" text-anchor="middle" font-size="13.5" fill="#475569">Count the lines in each picture: they match the edge formulas underneath.</text>
+</svg>

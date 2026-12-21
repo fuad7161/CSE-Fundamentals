@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="450.0" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">How RAID levels lay blocks out across disks</text>
+<text x="150.0" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">RAID 0 · striping</text>
+<text x="150.0" y="90" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">blocks spread, no copy</text>
+<rect x="40" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="72.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 1</text>
+<rect x="46.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="46.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A4</text>
+<rect x="46.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A7</text>
+<rect x="118" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="150.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 2</text>
+<rect x="124.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="124.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A5</text>
+<rect x="124.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A8</text>
+<rect x="196" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="228.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 3</text>
+<rect x="202.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="202.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A6</text>
+<rect x="202.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A9</text>
+<text x="150.0" y="254" text-anchor="middle" font-size="13" font-weight="600" fill="#dc2626">Usable 3/3 · survives 0 failures</text>
+<text x="387.0" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">RAID 1 · mirroring</text>
+<text x="387.0" y="90" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">same blocks on both</text>
+<rect x="316" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="348.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 1</text>
+<rect x="322.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="348.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="322.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="348.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="322.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="348.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="394" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="426.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 2</text>
+<rect x="400.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="426.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="400.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="426.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="400.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="426.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<text x="387.0" y="254" text-anchor="middle" font-size="13" font-weight="600" fill="#16a34a">Usable 1/2 · survives 1 failure</text>
+<text x="685.0" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">RAID 10 · stripe of mirrors</text>
+<text x="685.0" y="90" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">mirror pairs, striped</text>
+<rect x="531" y="100" width="152" height="136" rx="10" fill="none" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="607.0" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">Mirror pair 1</text>
+<rect x="687" y="100" width="152" height="136" rx="10" fill="none" stroke="#0d9488" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="763.0" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">Mirror pair 2</text>
+<rect x="536" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="568.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 1</text>
+<rect x="542.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="568.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="542.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="568.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="542.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="568.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A5</text>
+<rect x="614" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="646.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 2</text>
+<rect x="620.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="646.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="620.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="646.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="620.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="646.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A5</text>
+<rect x="692" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="724.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 3</text>
+<rect x="698.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="724.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="698.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="724.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A4</text>
+<rect x="698.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="724.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A6</text>
+<rect x="770" y="106" width="64" height="124" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="802.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 4</text>
+<rect x="776.0" y="128" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="802.0" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="776.0" y="160" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="802.0" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A4</text>
+<rect x="776.0" y="192" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="802.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A6</text>
+<text x="685.0" y="274" text-anchor="middle" font-size="13" font-weight="600" fill="#16a34a">Usable 2/4 · 1 failure per pair</text>
+<text x="189.0" y="318" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">RAID 5 · one parity, rotating</text>
+<text x="189.0" y="336" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">parity P moves disk to disk</text>
+<rect x="40" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="72.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 1</text>
+<rect x="46.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="46.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B1</text>
+<rect x="46.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="72.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C1</text>
+<rect x="46.0" y="470" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="72.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Dp</text>
+<rect x="118" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="150.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 2</text>
+<rect x="124.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="124.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B2</text>
+<rect x="124.0" y="438" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="150.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Cp</text>
+<rect x="124.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D1</text>
+<rect x="196" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="228.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 3</text>
+<rect x="202.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="202.0" y="406" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="228.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Bp</text>
+<rect x="202.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C2</text>
+<rect x="202.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D2</text>
+<rect x="274" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="306.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 4</text>
+<rect x="280.0" y="374" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="306.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Ap</text>
+<rect x="280.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="306.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B3</text>
+<rect x="280.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="306.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C3</text>
+<rect x="280.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="306.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D3</text>
+<text x="189.0" y="532" text-anchor="middle" font-size="13" font-weight="600" fill="#16a34a">Usable 3/4 · survives 1 failure</text>
+<text x="620.0" y="318" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">RAID 6 · two parities, rotating</text>
+<text x="620.0" y="336" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">P and Q on different disks</text>
+<rect x="432" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="464.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 1</text>
+<rect x="438.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="464.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A1</text>
+<rect x="438.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="464.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B1</text>
+<rect x="438.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="464.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C1</text>
+<rect x="438.0" y="470" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="464.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Dp</text>
+<rect x="510" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="542.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 2</text>
+<rect x="516.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="542.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A2</text>
+<rect x="516.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="542.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B2</text>
+<rect x="516.0" y="438" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="542.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Cp</text>
+<rect x="516.0" y="470" width="52" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="542.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Dq</text>
+<rect x="588" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="620.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 3</text>
+<rect x="594.0" y="374" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="620.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">A3</text>
+<rect x="594.0" y="406" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="620.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Bp</text>
+<rect x="594.0" y="438" width="52" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="620.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Cq</text>
+<rect x="594.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="620.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D1</text>
+<rect x="666" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="698.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 4</text>
+<rect x="672.0" y="374" width="52" height="26" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="698.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Ap</text>
+<rect x="672.0" y="406" width="52" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="698.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Bq</text>
+<rect x="672.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="698.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C2</text>
+<rect x="672.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="698.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D2</text>
+<rect x="744" y="352" width="64" height="156" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="776.0" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">Disk 5</text>
+<rect x="750.0" y="374" width="52" height="26" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="776.0" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Aq</text>
+<rect x="750.0" y="406" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="776.0" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">B3</text>
+<rect x="750.0" y="438" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="776.0" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">C3</text>
+<rect x="750.0" y="470" width="52" height="26" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="776.0" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">D3</text>
+<text x="620.0" y="532" text-anchor="middle" font-size="13" font-weight="600" fill="#16a34a">Usable 3/5 · survives any 2</text>
+<rect x="200" y="566" width="22" height="18" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="230" y="580" text-anchor="start" font-size="13" font-weight="400" fill="#334155">data block</text>
+<rect x="390" y="566" width="22" height="18" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="420" y="580" text-anchor="start" font-size="13" font-weight="400" fill="#334155">parity P (XOR)</text>
+<rect x="580" y="566" width="22" height="18" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="610" y="580" text-anchor="start" font-size="13" font-weight="400" fill="#334155">parity Q (2nd parity)</text>
+</svg>

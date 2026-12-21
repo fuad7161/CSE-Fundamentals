@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="440.0" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Three tools of cryptography</text>
+<rect x="20" y="56" width="270" height="356" rx="12" fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text x="155" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb">1  Symmetric</text>
+<text x="155" y="104" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">one shared secret key</text>
+<rect x="305" y="56" width="270" height="356" rx="12" fill="#ede9fe" fill-opacity="0.45" stroke="#7c3aed" stroke-width="2"/>
+<text x="440" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#7c3aed">2  Asymmetric</text>
+<text x="440" y="104" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">public key + private key pair</text>
+<rect x="590" y="56" width="270" height="356" rx="12" fill="#ccfbf1" fill-opacity="0.45" stroke="#0d9488" stroke-width="2"/>
+<text x="725" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#0d9488">3  Hashing</text>
+<text x="725" y="104" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">no key, one-way fingerprint</text>
+<text x="70" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Rahim</text>
+<text x="240" y="138" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Sumi</text>
+<g><circle cx="50" cy="165" r="11" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="50" cy="165" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/><rect x="61" y="162" width="30" height="6" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/><rect x="81" y="168" width="5" height="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/><rect x="72" y="168" width="5" height="5" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/></g>
+<g><circle cx="220" cy="165" r="11" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="220" cy="165" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/><rect x="231" y="162" width="30" height="6" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/><rect x="251" y="168" width="5" height="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/><rect x="242" y="168" width="5" height="5" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/></g>
+<text x="70" y="198" text-anchor="middle" font-size="13" font-weight="600" fill="#b45309">key K</text>
+<text x="240" y="198" text-anchor="middle" font-size="13" font-weight="600" fill="#b45309">same key K</text>
+<path d="M143,210 L143,198 A12,12 0 0 1 167,198 L167,210" fill="none" stroke="#2563eb" stroke-width="5"/>
+<rect x="133" y="210" width="44" height="34" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="155" cy="224" r="4" fill="#2563eb"/><rect x="153.5" y="226" width="3" height="9" fill="#2563eb"/>
+<line x1="92" y1="172" x2="128" y2="214" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="218" y1="172" x2="182" y2="214" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<text x="155" y="268" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">locks AND unlocks</text>
+<text x="36" y="310" text-anchor="start" font-size="13" font-weight="500" fill="#334155">✔ Very fast: bulk data, disks, Wi-Fi</text>
+<text x="36" y="333" text-anchor="start" font-size="13" font-weight="500" fill="#dc2626">✘ Problem: how to share K safely?</text>
+<text x="36" y="356" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Examples: AES, ChaCha20, (DES)</text>
+<text x="36" y="379" text-anchor="start" font-size="13" font-weight="500" fill="#334155">n users need n(n−1)/2 keys</text>
+<path d="M365,180 L365,164 A12,12 0 0 1 389,164 L389,170" fill="none" stroke="#16a34a" stroke-width="5" transform="translate(10,-8)"/>
+<rect x="355" y="180" width="44" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<circle cx="377" cy="194" r="4" fill="#16a34a"/><rect x="375.5" y="196" width="3" height="9" fill="#16a34a"/>
+<text x="379" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">Sumi's PUBLIC key</text>
+<text x="379" y="252" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">anyone can lock</text>
+<g><circle cx="483" cy="196" r="11" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><circle cx="483" cy="196" r="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/><rect x="494" y="193" width="30" height="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><rect x="514" y="199" width="5" height="7" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/><rect x="505" y="199" width="5" height="5" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/></g>
+<text x="505" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">Sumi's PRIVATE key</text>
+<text x="505" y="252" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">only Sumi unlocks</text>
+<text x="440" y="128" text-anchor="middle" font-size="13" font-weight="500" fill="#334155">open padlocks handed out to all</text>
+<text x="440" y="278" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">one key locks, the OTHER unlocks</text>
+<text x="321" y="310" text-anchor="start" font-size="13" font-weight="500" fill="#334155">✔ No secret to share in advance</text>
+<text x="321" y="333" text-anchor="start" font-size="13" font-weight="500" fill="#dc2626">✘ Slow: used only for small things</text>
+<text x="321" y="356" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Uses: key exchange, signatures</text>
+<text x="321" y="379" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Examples: RSA, ECC, Diffie-Hellman</text>
+<rect x="610" y="128" width="90" height="30" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="655" y="148" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">"hello"</text>
+<rect x="740" y="128" width="104" height="30" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="792" y="148" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">a 2 GB movie</text>
+<path d="M650,170 L800,170 L750,212 L700,212 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="725" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#451a03">SHA-256</text>
+<line x1="655" y1="158" x2="680" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="792" y1="158" x2="770" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="725" y1="212" x2="725" y2="232" stroke="#475569" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="630" y="234" width="190" height="30" rx="6" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="725" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#042f2e">2cf24d…9824 (256 bits)</text>
+<path d="M628,249 C598,236 594,176 620,160" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ahr)"/>
+<text x="606" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#dc2626">✘</text>
+<text x="606" y="310" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Any size in, fixed size out</text>
+<text x="606" y="333" text-anchor="start" font-size="13" font-weight="500" fill="#dc2626">✘ Cannot be reversed (no decrypt)</text>
+<text x="606" y="356" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Uses: integrity, passwords, signatures</text>
+<text x="606" y="379" text-anchor="start" font-size="13" font-weight="500" fill="#334155">Safe: SHA-256, SHA-3 · Broken: MD5</text>
+</svg>

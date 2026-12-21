@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="430.0" y="32.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Decimal → binary: divide for the whole part, multiply for the fraction</text>
+<rect x="16.0" y="50.0" width="470.0" height="404.0" rx="12" fill="#f8fbff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="251.0" y="76.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">156 → binary: keep dividing by 2</text>
+<text x="80.0" y="120.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="100.0" x2="88.0" y2="129.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="129.0" x2="190.0" y2="129.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="120.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">156</text>
+<text x="200.0" y="120.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="101.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="121.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="80.0" y="153.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="133.0" x2="88.0" y2="162.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="162.0" x2="190.0" y2="162.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="153.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">78</text>
+<text x="200.0" y="153.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="134.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="154.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="80.0" y="186.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="166.0" x2="88.0" y2="195.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="195.0" x2="190.0" y2="195.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="186.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">39</text>
+<text x="200.0" y="186.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="167.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="187.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="80.0" y="219.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="199.0" x2="88.0" y2="228.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="228.0" x2="190.0" y2="228.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="219.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">19</text>
+<text x="200.0" y="219.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="200.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="220.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="80.0" y="252.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="232.0" x2="88.0" y2="261.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="261.0" x2="190.0" y2="261.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="252.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">9</text>
+<text x="200.0" y="252.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="233.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="253.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="80.0" y="285.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="265.0" x2="88.0" y2="294.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="294.0" x2="190.0" y2="294.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="285.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">4</text>
+<text x="200.0" y="285.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="266.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="286.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="80.0" y="318.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="298.0" x2="88.0" y2="327.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="327.0" x2="190.0" y2="327.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="318.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<text x="200.0" y="318.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="299.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="319.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="80.0" y="351.0" text-anchor="end" font-size="17" font-weight="700" fill="#64748b" font-family="ui-monospace, Menlo, Consolas, monospace">2</text>
+<line x1="88.0" y1="331.0" x2="88.0" y2="360.0" stroke="#64748b" stroke-width="2"/>
+<line x1="88.0" y1="360.0" x2="190.0" y2="360.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="100.0" y="351.0" text-anchor="start" font-size="17" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="200.0" y="351.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">→ remainder</text>
+<rect x="290.0" y="332.0" width="34.0" height="28.0" rx="6" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+<text x="307.0" y="352.0" text-anchor="middle" font-size="17" font-weight="700" fill="#042f2e" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="100.0" y="384.0" text-anchor="start" font-size="17" font-weight="700" fill="#94a3b8" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="130.0" y="384.0" text-anchor="start" font-size="13" font-weight="400" fill="#64748b">← stop when quotient is 0</text>
+<line x1="345.0" y1="355.0" x2="345.0" y2="108.0" stroke="#16a34a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="360.0" y="136.0" text-anchor="start" font-size="14" font-weight="700" fill="#16a34a">read</text>
+<text x="360.0" y="154.0" text-anchor="start" font-size="14" font-weight="700" fill="#16a34a">UPWARDS</text>
+<text x="360.0" y="128.0" text-anchor="start" font-size="13" font-weight="400" fill="#0f172a"></text>
+<text x="360.0" y="224.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">(last</text>
+<text x="360.0" y="238.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">remainder</text>
+<text x="360.0" y="252.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">= MSB)</text>
+<rect x="66.0" y="412.0" width="400.0" height="34.0" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="266.0" y="435.0" text-anchor="middle" font-size="17" font-weight="700" fill="#052e16" font-family="ui-monospace, Menlo, Consolas, monospace">156₁₀ = 10011100₂</text>
+<rect x="500.0" y="50.0" width="344.0" height="404.0" rx="12" fill="#fbfaff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="672.0" y="76.0" text-anchor="middle" font-size="15" font-weight="700" fill="#6d28d9">0.625 → binary: keep multiplying by 2</text>
+<text x="520.0" y="132.0" text-anchor="start" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0.625 × 2 = 1.25</text>
+<rect x="686.0" y="112.0" width="34.0" height="30.0" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="703.0" y="133.0" text-anchor="middle" font-size="17" font-weight="700" fill="#451a03" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<text x="520.0" y="154.0" text-anchor="start" font-size="13" font-weight="400" fill="#334155">whole part → digit, keep the rest</text>
+<text x="520.0" y="194.0" text-anchor="start" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0.25 × 2 = 0.5</text>
+<rect x="686.0" y="174.0" width="34.0" height="30.0" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="703.0" y="195.0" text-anchor="middle" font-size="17" font-weight="700" fill="#451a03" font-family="ui-monospace, Menlo, Consolas, monospace">0</text>
+<text x="520.0" y="256.0" text-anchor="start" font-size="16" font-weight="700" fill="#0f172a" font-family="ui-monospace, Menlo, Consolas, monospace">0.5 × 2 = 1</text>
+<rect x="686.0" y="236.0" width="34.0" height="30.0" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="703.0" y="257.0" text-anchor="middle" font-size="17" font-weight="700" fill="#451a03" font-family="ui-monospace, Menlo, Consolas, monospace">1</text>
+<line x1="764.0" y1="112.0" x2="764.0" y2="264.0" stroke="#16a34a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="778.0" y="190.0" text-anchor="start" font-size="14" font-weight="700" fill="#16a34a">read</text>
+<text x="778.0" y="208.0" text-anchor="start" font-size="14" font-weight="700" fill="#16a34a">DOWN</text>
+<text x="672.0" y="340.0" text-anchor="middle" font-size="13" font-weight="400" fill="#64748b">stop when the fraction part becomes 0</text>
+<rect x="560.0" y="412.0" width="224.0" height="34.0" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="672.0" y="435.0" text-anchor="middle" font-size="17" font-weight="700" fill="#052e16" font-family="ui-monospace, Menlo, Consolas, monospace">0.625₁₀ = 0.101₂</text>
+</svg>

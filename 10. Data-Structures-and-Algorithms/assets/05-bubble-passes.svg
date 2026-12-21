@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 586" width="880" height="586" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="440.0" y="34.0" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Bubble sort on [5, 1, 4, 2, 8]: every comparison, pass by pass</text>
+<text x="30.0" y="94.0" font-size="15" font-weight="700" fill="#7c3aed" text-anchor="start">Pass 1</text>
+<text x="130.0" y="94.0" font-size="13" fill="#334155" text-anchor="start">compare [0],[1]</text>
+<rect x="250" y="74" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="275.0" y="98.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="74" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="331.0" y="98.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="362" y="74" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="387.0" y="98.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="418" y="74" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="443.0" y="98.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="474" y="74" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="499.0" y="98.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="97.0" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">5 &gt; 1 → swap</text>
+<text x="130.0" y="140.0" font-size="13" fill="#334155" text-anchor="start">compare [1],[2]</text>
+<rect x="250" y="120" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="144.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="120" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="331.0" y="144.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="362" y="120" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="387.0" y="144.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="418" y="120" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="443.0" y="144.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="474" y="120" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="499.0" y="144.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="143.0" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">5 &gt; 4 → swap</text>
+<text x="130.0" y="186.0" font-size="13" fill="#334155" text-anchor="start">compare [2],[3]</text>
+<rect x="250" y="166" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="190.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="166" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="331.0" y="190.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="362" y="166" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="387.0" y="190.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="418" y="166" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="443.0" y="190.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="166" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="499.0" y="190.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="189.0" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">5 &gt; 2 → swap</text>
+<text x="130.0" y="232.0" font-size="13" fill="#334155" text-anchor="start">compare [3],[4]</text>
+<rect x="250" y="212" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="236.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="212" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="331.0" y="236.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="362" y="212" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="387.0" y="236.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="418" y="212" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="443.0" y="236.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="212" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="499.0" y="236.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="235.0" font-size="14" font-weight="600" fill="#2563eb" text-anchor="start">5 &lt; 8 → keep</text>
+<line x1="30" y1="256" x2="850" y2="256" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30.0" y="292.0" font-size="15" font-weight="700" fill="#7c3aed" text-anchor="start">Pass 2</text>
+<text x="130.0" y="292.0" font-size="13" fill="#334155" text-anchor="start">compare [0],[1]</text>
+<rect x="250" y="272" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="275.0" y="296.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="272" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="331.0" y="296.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="362" y="272" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="387.0" y="296.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="418" y="272" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="443.0" y="296.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="272" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="499.0" y="296.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="295.0" font-size="14" font-weight="600" fill="#2563eb" text-anchor="start">1 &lt; 4 → keep</text>
+<text x="130.0" y="338.0" font-size="13" fill="#334155" text-anchor="start">compare [1],[2]</text>
+<rect x="250" y="318" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="342.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="318" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="331.0" y="342.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="362" y="318" width="50" height="36" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="387.0" y="342.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="418" y="318" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="443.0" y="342.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="318" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="499.0" y="342.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="341.0" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">4 &gt; 2 → swap</text>
+<text x="130.0" y="384.0" font-size="13" fill="#334155" text-anchor="start">compare [2],[3]</text>
+<rect x="250" y="364" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="388.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="364" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="331.0" y="388.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="362" y="364" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="387.0" y="388.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="418" y="364" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="443.0" y="388.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="364" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="499.0" y="388.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="387.0" font-size="14" font-weight="600" fill="#2563eb" text-anchor="start">4 &lt; 5 → keep</text>
+<line x1="30" y1="408" x2="850" y2="408" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="30.0" y="444.0" font-size="15" font-weight="700" fill="#7c3aed" text-anchor="start">Pass 3</text>
+<text x="130.0" y="444.0" font-size="13" fill="#334155" text-anchor="start">compare [0],[1]</text>
+<rect x="250" y="424" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="275.0" y="448.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="424" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="331.0" y="448.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="362" y="424" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="387.0" y="448.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="418" y="424" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="443.0" y="448.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="424" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="499.0" y="448.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="447.0" font-size="14" font-weight="600" fill="#2563eb" text-anchor="start">1 &lt; 2 → keep</text>
+<text x="130.0" y="490.0" font-size="13" fill="#334155" text-anchor="start">compare [1],[2]</text>
+<rect x="250" y="470" width="50" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="275.0" y="494.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="306" y="470" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="331.0" y="494.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="362" y="470" width="50" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="387.0" y="494.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<rect x="418" y="470" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="443.0" y="494.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<rect x="474" y="470" width="50" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="499.0" y="494.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">8</text>
+<text x="550.0" y="493.0" font-size="14" font-weight="600" fill="#2563eb" text-anchor="start">2 &lt; 4 → keep</text>
+<text x="550.0" y="493.0" font-size="12" fill="#0f172a" text-anchor="middle"></text>
+<text x="440.0" y="542.0" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle">Pass 3 made no swap, so the array is sorted: stop early.   Green = fixed at the end.</text>
+</svg>

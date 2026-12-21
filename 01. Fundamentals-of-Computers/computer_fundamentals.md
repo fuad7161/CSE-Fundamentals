@@ -1,5 +1,36 @@
 # Computer Fundamentals — Study Notes
 
+> **In one line:** A one-file revision sheet: how a computer takes input, processes it in the CPU using binary data and logic circuits, stores it in memory, gives output, runs software, and talks to other computers over networks.
+
+## The big picture
+
+```mermaid
+flowchart LR
+    IN["⌨️ Input devices<br/>§4"]:::blue --> CPU
+    subgraph CPU["CPU · §2"]
+        direction LR
+        CU["Control Unit"]:::purple
+        ALU["ALU"]:::purple
+        REG["Registers"]:::purple
+    end
+    CPU <--> MEM[("Memory and storage<br/>§3")]:::teal
+    CPU --> OUT["🖥️ Output devices<br/>§4"]:::green
+    DATA["Data is binary<br/>codes §5 · arithmetic §6"]:::amber -.- CPU
+    LOG["Built from logic<br/>Boolean §7 · gates §8"]:::amber -.- CPU
+    SW["Software §9 · OS §10<br/>languages §11"]:::key -.->|"tells it what to do"| CPU
+    CPU <-->|"modem, cables"| NET["🌐 Networks §12<br/>Internet §13"]:::teal
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef teal   fill:#ccfbf1,stroke:#0d9488,stroke-width:2px,color:#042f2e
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+    classDef amber  fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#451a03
+    classDef key    fill:#fde68a,stroke:#b45309,stroke-width:3px,color:#451a03
+```
+
+*Figure: All 13 sections on one page. The § numbers tell you which section covers each box: data flows from input through the CPU to output, the CPU works with memory, everything inside is binary logic, software controls it, and networks connect it to other computers.*
+
+> **Analogy:** A computer is a restaurant kitchen. Orders come in (**input**), the head chef (**control unit**) reads the recipe (**software**) and tells the cooks (**ALU**) what to do, ingredients sit on the counter (**registers**), in the fridge (**RAM**) and in the store room (**storage**), and finished plates go out (**output**). Phone orders from outside arrive over the **network**.
+
 ## Table of Contents
 1. [Introduction to Computers](#1-introduction-to-computers)
 2. [Computer Organisation and Architecture](#2-computer-organisation-and-architecture)
@@ -61,7 +92,7 @@ A computer is an electronic machine that:
 | Difference Engine | Charles Babbage | 1822 | First automatic mechanical computer |
 | Analytical Engine | Charles Babbage | 1833 | First general-purpose programmable digital computer |
 | MARK I | Howard Aiken | 1944 | Multiplication in 6 seconds |
-| Colossus | Alan Turing | 1944 | First pure electronic digital computer |
+| Colossus | Tommy Flowers (for Bletchley Park codebreakers) | 1944 | First programmable electronic digital computer |
 | ENIAC | Eckert & Mauchly | 1946 | 17,468 vacuum tubes, 1000x faster than MARK I |
 | EDVAC | Eckert & Mauchly | 1949 | First stored-program computer |
 | EDSAC | Maurice Wilkes | 1949 | Used mercury delay lines for memory |
@@ -76,6 +107,20 @@ A computer is an electronic machine that:
 | 3rd | 1964-1975 | Integrated Circuits (ICs) | Smaller, high-level languages |
 | 4th | 1975-1989 | LSI/VLSI, Microprocessors | Personal computers, GUI, LAN |
 | 5th | 1989-present | ULSI technology | Laptops, PDAs, Internet, parallel processing |
+
+```mermaid
+timeline
+    title Five generations: the switch gets smaller each time
+    1st, 1940-1956 : Vacuum tubes : machine language
+    2nd, 1956-1963 : Transistors : assembly language
+    3rd, 1964-1975 : Integrated circuits : high-level languages
+    4th, 1975-1989 : Microprocessor (VLSI) : PCs, GUI, LAN
+    5th, 1989-now : ULSI, parallel, AI : laptops, Internet
+```
+
+*Figure: The five generations. Each one is named after the electronic "switch" inside it; the language row shows how programming got easier at the same time.*
+
+> **Mnemonic:** **V**ery **T**iny **I**deas **M**ake **U**s smart: **V**acuum tube → **T**ransistor → **I**C → **M**icroprocessor → **U**LSI.
 
 ### Classification of Computers
 
@@ -141,10 +186,41 @@ A computer is an electronic machine that:
 | Cache Memory | Fast memory for frequently accessed data |
 | Registers | High-speed temporary storage |
 
+```mermaid
+flowchart LR
+    IN["Input unit"]:::blue --> MEM
+    subgraph CPU["CPU"]
+        direction TB
+        CU["Control Unit<br/>directs everything"]:::purple
+        ALU["ALU<br/>arithmetic + logic"]:::purple
+        REG["Registers<br/>PC, IR, MAR, MDR, ACC"]:::purple
+    end
+    MEM[("Main memory<br/>RAM + cache")]:::teal <-->|"data bus"| CPU
+    CPU -->|"address bus"| MEM
+    CPU --> OUT["Output unit"]:::green
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef teal   fill:#ccfbf1,stroke:#0d9488,stroke-width:2px,color:#042f2e
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+```
+
+*Figure: Block diagram of a computer (von Neumann model). Input goes into memory, the CPU fetches it over the buses, and results go to output. Program and data share the same memory.*
+
 ### CPU Cycle (Machine Cycle)
+
+```mermaid
+flowchart LR
+    F["① Fetch<br/>get instruction at PC"]:::blue --> D["② Decode<br/>opcode + operands"]:::purple
+    D --> E["③ Execute<br/>ALU does the work"]:::amber
+    E --> S["④ Store<br/>write the result"]:::green
+    S -->|"PC → next instruction"| F
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef amber  fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#451a03
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
 ```
-Fetch → Decode → Execute → Store
-```
+
+*Figure: The machine cycle repeats billions of times a second: fetch, decode, execute, store, then the Program Counter points to the next instruction and it starts again.*
 
 | Phase | Description |
 |---|---|
@@ -157,7 +233,7 @@ Fetch → Decode → Execute → Store
 | Type | Location | Speed | Size |
 |---|---|---|---|
 | L1 Cache (Primary) | Inside CPU | Fastest | Smallest |
-| L2 Cache (Secondary) | On Motherboard | Slower | Larger |
+| L2 Cache (Secondary) | On motherboard in old PCs; inside the CPU chip today | Slower | Larger |
 
 ### Registers
 | Register | Purpose |
@@ -227,7 +303,13 @@ Fetch → Decode → Execute → Store
 
 ### Memory Types
 
-**Primary Memory (Volatile)**
+![Figure: Memory hierarchy pyramid](assets/cf-memory-pyramid.svg)
+
+*Figure: The memory hierarchy. Going up: faster and more expensive per bit, but smaller. Going down: bigger and cheaper, but slower. Registers and cache are inside the CPU; RAM is main memory; SSD/HDD and tape are secondary storage.*
+
+> **Exam tip:** "Which memory is fastest?" → **registers** (then cache). "Which is cheapest per bit / largest?" → magnetic tape / hard disk. The order is the answer.
+
+**Primary Memory (RAM is volatile, ROM is non-volatile)**
 
 | Type | Description | Characteristics |
 |---|---|---|
@@ -292,7 +374,7 @@ Fetch → Decode → Execute → Store
 | Reliability | No moving parts | - |
 | Cost | - | More expensive |
 | Capacity | - | Lower capacity |
-| Writing Speed | - | Slower than hard drives |
+| Lifespan | - | Each flash cell survives a limited number of writes |
 
 ### Storage Evaluation Criteria
 - **Access Mode:** Random, Sequential, Direct
@@ -327,6 +409,29 @@ Fetch → Decode → Execute → Store
 ---
 
 ## 4. INPUT AND OUTPUT DEVICES
+
+```mermaid
+mindmap
+  root((I/O devices))
+    Input
+      Keyboard
+      Pointing: mouse, trackball, joystick, light pen, touchscreen
+      Scanners: hand-held, flatbed, drum
+      Recognition: OCR, OMR, MICR, bar code
+      Camera, microphone, sensors
+    Output
+      Monitors: CRT, LCD, TFT
+      Printers
+        Impact: dot matrix, daisy wheel, drum
+        Non-impact: ink-jet, laser
+      Plotters
+      Speakers and voice output
+      Projectors
+```
+
+*Figure: All input and output devices of this section in one map. Input turns the outside world into data; output turns data back into something people can see, hear or hold.*
+
+> **Mnemonic (recognition devices):** **OMR** = **M**arks (MCQ answer sheets), **MICR** = **M**agnetic **I**nk on cheques (**C**heque **R**eader), **OCR** = printed **C**haracters.
 
 ### Input Devices
 
@@ -498,10 +603,24 @@ Add 3 to each digit before converting to binary
 
 ### 16-Bit Unicode
 - International character set
-- Supports 65,536 characters
+- The original 16-bit form allowed 65,536 characters (today Unicode has room for over 1.1 million, including Bangla)
 - Handles all major languages
 
 ### Number System Conversions
+
+```mermaid
+flowchart LR
+    DEC(["Decimal<br/>base 10"]):::blue -->|"divide by 2,<br/>read remainders upward"| BIN(["Binary<br/>base 2"]):::key
+    BIN -->|"multiply by 2ⁿ, add"| DEC
+    BIN <-->|"group 3 bits"| OCT(["Octal<br/>base 8"]):::purple
+    BIN <-->|"group 4 bits"| HEX(["Hexadecimal<br/>base 16"]):::green
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef key    fill:#fde68a,stroke:#b45309,stroke-width:3px,color:#451a03
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+```
+
+*Figure: Binary is the hub. To go octal ↔ hex, pass through binary (as in the 365₈ example below): 3 bits per octal digit, 4 bits per hex digit.*
 
 **Binary to Decimal**
 ```
@@ -605,8 +724,8 @@ Result: 11110₂
 | Representation | Range | Uses |
 |---|---|---|
 | Unsigned Magnitude | 0 to (2^n - 1) | Positive integers |
-| Signed Magnitude | -(2^n-1) to +(2^n-1) | Positive and negative |
-| One's Complement | -(2^n-1) to +(2^n-1) | Negative integers |
+| Signed Magnitude | -(2^(n-1)-1) to +(2^(n-1)-1) | Positive and negative |
+| One's Complement | -(2^(n-1)-1) to +(2^(n-1)-1) | Negative integers |
 | Two's Complement | -2^(n-1) to +(2^(n-1)-1) | Most common |
 
 ### Floating-Point Representation
@@ -616,6 +735,15 @@ Example: 325.123 = 3.25123 × 10²
 ```
 
 **IEEE 754 Format (32-bit)**
+
+```mermaid
+packet-beta
+    0-0: "S"
+    1-8: "Exponent: 8 bits, excess-127"
+    9-31: "Mantissa (fraction): 23 bits"
+```
+
+*Figure: The 32 bits of an IEEE 754 single-precision number: 1 sign bit, 8 exponent bits, 23 mantissa bits (1 + 8 + 23 = 32).*
 
 | Component | Bits | Description |
 |---|---|---|
@@ -763,6 +891,10 @@ F(A,B,C) = (A+B)(¬B+C)(A+¬C)
 - Overlapped areas represent AND operation
 - Combined areas represent OR operation
 
+![Figure: AND, OR, NOT and XOR as Venn diagrams](assets/cf-venn.svg)
+
+*Figure: The shaded area is where the output is 1. AND = overlap only, OR = everything inside either circle, NOT A = everything outside A, XOR = inside exactly one circle.*
+
 ### Practice Questions
 
 **Fill in the Blanks**
@@ -831,6 +963,22 @@ F(A,B,C) = (A+B)(¬B+C)(A+¬C)
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
 
+```mermaid
+flowchart LR
+    A(["A"]):::blue --> X{{"XOR"}}:::purple
+    B(["B"]):::blue --> X
+    A --> N{{"AND"}}:::purple
+    B --> N
+    X --> SUM(["Sum"]):::green
+    N --> CAR(["Carry"]):::amber
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+    classDef amber  fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#451a03
+```
+
+*Figure: A half adder is just two gates side by side: XOR gives the sum bit, AND gives the carry bit. Check with 1 + 1: XOR = 0 (sum), AND = 1 (carry), so the answer is 10₂.*
+
 **Full Adder**
 - Adds 3 bits
 - Uses two half adders and an OR gate
@@ -886,6 +1034,21 @@ F(A,B,C) = (A+B)(¬B+C)(A+¬C)
 ---
 
 ## 9. COMPUTER SOFTWARE
+
+```mermaid
+flowchart TD
+    SW(["Software"]):::key --> SYS["System software<br/>runs the computer"]:::purple
+    SW --> APP["Application software<br/>does the user's job"]:::green
+    SYS --> MGT["Management programs<br/>OS, utilities, device drivers"]:::purple
+    SYS --> DEV["Development programs<br/>translators, linkers, debuggers, editors"]:::purple
+    APP --> STD["Standard packages<br/>Word, Excel, DBMS, browser"]:::green
+    APP --> UNI["Unique (custom) programs<br/>payroll, airline reservation"]:::green
+    classDef key    fill:#fde68a,stroke:#b45309,stroke-width:3px,color:#451a03
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+```
+
+*Figure: Software family tree. Purple = system software (for the computer), green = application software (for the user). A compiler is system software; MS Word is application software.*
 
 ### System Software
 
@@ -993,13 +1156,21 @@ F(A,B,C) = (A+B)(¬B+C)(A+¬C)
 ### Process Management
 
 **Process States**
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> New
+    New --> Ready : admitted
+    Ready --> Running : scheduler picks it
+    Running --> Ready : time slice over or interrupt
+    Running --> Waiting : waits for I/O or event
+    Waiting --> Ready : I/O or event done
+    Running --> Terminated : finishes
+    Terminated --> [*]
 ```
-New → Ready → Running → Terminated
-         ↓          ↓
-      Waiting    Blocked
-         ↓
-      Suspended
-```
+
+*Figure: The five-state process model. Only Running uses the CPU. A waiting (also called blocked) process always goes back to Ready, never straight to Running. Some books add Suspended states for processes swapped out to disk.*
 
 **Process Control Block (PCB) Contents**
 - Process ID
@@ -1125,11 +1296,29 @@ New → Ready → Running → Terminated
 | 4GL | Very High-Level | SQL, PowerBuilder | Database-oriented |
 | 5GL | AI Languages | Prolog, Mercury | Constraint programming |
 
+```mermaid
+flowchart LR
+    G1["1GL<br/>Machine<br/>10110000"]:::gray --> G2["2GL<br/>Assembly<br/>MOV A, 5"]:::blue
+    G2 --> G3["3GL<br/>High-level<br/>C, FORTRAN"]:::purple
+    G3 --> G4["4GL<br/>Very high-level<br/>SQL"]:::teal
+    G4 --> G5["5GL<br/>AI / logic<br/>Prolog"]:::green
+    LOW(["closer to the machine,<br/>faster, harder to write"]):::amber -.- G1
+    HIGH(["closer to humans,<br/>easier to write"]):::amber -.- G5
+    classDef gray   fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px,color:#0f172a
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef teal   fill:#ccfbf1,stroke:#0d9488,stroke-width:2px,color:#042f2e
+    classDef green  fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#052e16
+    classDef amber  fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#451a03
+```
+
+*Figure: Five generations of languages, from raw binary to "tell me what you want" languages. 1GL and 2GL are low-level (machine-dependent); 3GL and above are high-level.*
+
 ### Language Translators
 | Translator | Process | Output |
 |---|---|---|
 | Compiler | Translates entire program | Machine code |
-| Interpreter | Translates line by line | Machine code |
+| Interpreter | Translates line by line | No object file; runs each line directly |
 | Assembler | Translates assembly | Machine code |
 
 ### Programming Paradigms
@@ -1197,6 +1386,10 @@ New → Ready → Running → Terminated
 | VAN | Value-added services | Extra features | Costly |
 
 ### Network Topologies
+
+![Figure: Bus, star, ring and mesh topologies](assets/cf-topologies.svg)
+
+*Figure: Four basic topologies. The red line under each one is its weak point; for mesh, the green line is the link-count formula (4 PCs need 4 × 3 / 2 = 6 cables).*
 | Topology | Pros | Cons |
 |---|---|---|
 | Bus | Less cabling, simple | Single point of failure |
@@ -1262,7 +1455,7 @@ New → Ready → Running → Terminated
 | Year | Event |
 |---|---|
 | 1969 | ARPAnet established |
-| 1972 | ARPAnet opened to public |
+| 1972 | ARPAnet shown to the public (first public demonstration) |
 | 1974 | TCP/IP developed |
 | 1979 | Usenet created |
 | 1982 | Eunet in Europe |
@@ -1271,7 +1464,20 @@ New → Ready → Running → Terminated
 | 1987 | NSFNET established |
 | 1990 | Archie (FTP search) |
 | 1991 | Gopher and Veronica |
-| 1992 | World Wide Web |
+| 1991 | World Wide Web released to the public (proposed by Tim Berners-Lee in 1989) |
+
+```mermaid
+timeline
+    title From ARPAnet to the Web
+    1969 : ARPAnet
+    1974 : TCP/IP designed
+    1983 : TCP/IP becomes the standard
+    1984 : DNS introduced
+    1987 : NSFNET
+    1991 : World Wide Web goes public
+```
+
+*Figure: The six Internet dates asked most often, in order.*
 
 ### Internet Services
 | Service | Description |
@@ -1328,6 +1534,23 @@ Example: shruti_garg@yahoo.com
 | Physical | RS-232C, V.35, IEEE 802.3 |
 
 **OSI Model (7 Layers)**
+
+```mermaid
+block-beta
+    columns 7
+    O7["7<br/>Application"] O6["6<br/>Presentation"] O5["5<br/>Session"] O4["4<br/>Transport"] O3["3<br/>Network"] O2["2<br/>Data Link"] O1["1<br/>Physical"]
+    T1["TCP/IP: Application<br/>HTTP, FTP, SMTP, DNS"]:3 T2["Transport<br/>TCP, UDP"]:1 T3["Internet<br/>IP, ICMP"]:1 T4["Network access<br/>Ethernet, Wi-Fi"]:2
+    classDef purple fill:#ede9fe,stroke:#7c3aed,stroke-width:2px,color:#2e1065
+    classDef amber  fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#451a03
+    classDef blue   fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#0f172a
+    classDef teal   fill:#ccfbf1,stroke:#0d9488,stroke-width:2px,color:#042f2e
+    class O7,O6,O5,T1 purple
+    class O4,T2 amber
+    class O3,T3 blue
+    class O2,O1,T4 teal
+```
+
+*Figure: OSI (top row, 7 layers) above TCP/IP (bottom row, 4 layers). Each TCP/IP box sits under the OSI layers it replaces: OSI 7–5 become one Application layer, and OSI 2–1 become Network access.*
 
 | Layer | Function |
 |---|---|
@@ -1406,7 +1629,7 @@ Example: shruti_garg@yahoo.com
 - Number Systems: Binary (2), Octal (8), Decimal (10), Hexadecimal (16)
 - OS Functions: Process, Memory, File, Device, Security Management
 - Network Topologies: Bus, Star, Ring, Mesh, Tree, Hybrid
-- Internet History: ARPAnet (1969) → TCP/IP (1974) → DNS (1984) → WWW (1992)
+- Internet History: ARPAnet (1969) → TCP/IP (1974) → DNS (1984) → WWW (1991)
 - Programming: Machine → Assembly → High-level → Very High-level → AI
 
 **Common Formulas**

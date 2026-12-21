@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<text x="410.0" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">Same job, different number of boxes</text>
+<text x="190" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b">OSI · 7 layers (reference)</text><text x="630" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#64748b">TCP/IP · 4 layers (used on the Internet)</text>
+<rect x="60" y="80" width="260" height="52" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="80" y="112" font-size="15" font-weight="700" fill="#7c3aed">7</text><text x="104" y="112" font-size="15.5" font-weight="600" fill="#0f172a">Application</text>
+<rect x="60" y="138" width="260" height="52" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="80" y="170" font-size="15" font-weight="700" fill="#7c3aed">6</text><text x="104" y="170" font-size="15.5" font-weight="600" fill="#0f172a">Presentation</text>
+<rect x="60" y="196" width="260" height="52" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="80" y="228" font-size="15" font-weight="700" fill="#7c3aed">5</text><text x="104" y="228" font-size="15.5" font-weight="600" fill="#0f172a">Session</text>
+<rect x="60" y="254" width="260" height="52" rx="9" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="80" y="286" font-size="15" font-weight="700" fill="#d97706">4</text><text x="104" y="286" font-size="15.5" font-weight="600" fill="#0f172a">Transport</text>
+<rect x="60" y="312" width="260" height="52" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="80" y="344" font-size="15" font-weight="700" fill="#2563eb">3</text><text x="104" y="344" font-size="15.5" font-weight="600" fill="#0f172a">Network</text>
+<rect x="60" y="370" width="260" height="52" rx="9" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/><text x="80" y="402" font-size="15" font-weight="700" fill="#0d9488">2</text><text x="104" y="402" font-size="15.5" font-weight="600" fill="#0f172a">Data Link</text>
+<rect x="60" y="428" width="260" height="52" rx="9" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="80" y="460" font-size="15" font-weight="700" fill="#64748b">1</text><text x="104" y="460" font-size="15.5" font-weight="600" fill="#0f172a">Physical</text>
+<rect x="500" y="80" width="260" height="168" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="630" y="162.0" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Application</text><text x="630" y="183.0" text-anchor="middle" font-size="13" fill="#334155">HTTP · DNS · SMTP · FTP · SSH</text>
+<path d="M328,84 C410,84 410,84 492,84 L492,244 C410,244 410,244 328,244 Z" fill="#7c3aed" opacity="0.10"/>
+<text x="410" y="169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">layers 7–5 →</text>
+<rect x="500" y="254" width="260" height="52" rx="9" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="630" y="278.0" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Transport</text><text x="630" y="299.0" text-anchor="middle" font-size="13" fill="#334155">TCP · UDP</text>
+<path d="M328,258 C410,258 410,258 492,258 L492,302 C410,302 410,302 328,302 Z" fill="#d97706" opacity="0.10"/>
+<text x="410" y="285.0" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">layer 4 →</text>
+<rect x="500" y="312" width="260" height="52" rx="9" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="630" y="336.0" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Internet</text><text x="630" y="357.0" text-anchor="middle" font-size="13" fill="#334155">IPv4 · IPv6 · ICMP</text>
+<path d="M328,316 C410,316 410,316 492,316 L492,360 C410,360 410,360 328,360 Z" fill="#2563eb" opacity="0.10"/>
+<text x="410" y="343.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">layer 3 →</text>
+<rect x="500" y="370" width="260" height="110" rx="9" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="630" y="423.0" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">Network Access</text><text x="630" y="444.0" text-anchor="middle" font-size="13" fill="#334155">Ethernet · Wi-Fi · ARP</text>
+<path d="M328,374 C410,374 410,374 492,374 L492,476 C410,476 410,476 328,476 Z" fill="#0d9488" opacity="0.10"/>
+<text x="410" y="430.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">layers 2–1 →</text>
+<text x="410.0" y="504" text-anchor="middle" font-size="13.5" fill="#475569">Top three OSI layers merge into one Application layer; bottom two merge into Network Access.</text>
+</svg>

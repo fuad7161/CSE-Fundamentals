@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="410" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">AI ⊃ Machine Learning ⊃ Deep Learning ⊃ Generative AI</text>
+<ellipse cx="330" cy="280" rx="300" ry="215" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+<ellipse cx="350" cy="315" rx="255" ry="165" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<ellipse cx="370" cy="350" rx="200" ry="115" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<ellipse cx="390" cy="385" rx="130" ry="62" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text x="330" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#64748b">Artificial Intelligence</text>
+<text x="330" y="118" text-anchor="middle" font-size="13" fill="#334155">any technique that mimics intelligence</text>
+<text x="330" y="135" text-anchor="middle" font-size="13" font-style="italic" fill="#475569">rules · search · expert systems (MYCIN)</text>
+<text x="350" y="175" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb">Machine Learning</text>
+<text x="350" y="193" text-anchor="middle" font-size="13" fill="#334155">learns patterns from data</text>
+<text x="350" y="210" text-anchor="middle" font-size="13" font-style="italic" fill="#475569">spam filter · k-NN · decision tree</text>
+<text x="370" y="256" text-anchor="middle" font-size="16" font-weight="700" fill="#7c3aed">Deep Learning</text>
+<text x="370" y="274" text-anchor="middle" font-size="13" fill="#334155">many-layer neural networks</text>
+<text x="370" y="291" text-anchor="middle" font-size="13" font-style="italic" fill="#475569">face unlock · speech-to-text</text>
+<text x="390" y="370" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a">Generative AI</text>
+<text x="390" y="388" text-anchor="middle" font-size="13" fill="#334155">creates new text, images</text>
+<text x="390" y="405" text-anchor="middle" font-size="13" font-style="italic" fill="#475569">ChatGPT · Claude</text>
+<rect x="650" y="120" width="150" height="250" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="725" y="146" text-anchor="middle" font-size="13.5" font-weight="700" fill="#451a03">Read inside-out:</text>
+<text x="725" y="166" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03"></text>
+<text x="725" y="186" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">Generative AI</text>
+<text x="725" y="206" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">is a kind of</text>
+<text x="725" y="226" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">Deep Learning,</text>
+<text x="725" y="246" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">which is a kind of</text>
+<text x="725" y="266" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">Machine Learning,</text>
+<text x="725" y="286" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03">which is a kind of AI.</text>
+<text x="725" y="306" text-anchor="middle" font-size="13.5" font-weight="400" fill="#451a03"></text>
+<text x="725" y="326" text-anchor="middle" font-size="13.5" font-weight="700" fill="#451a03">Not the other</text>
+<text x="725" y="346" text-anchor="middle" font-size="13.5" font-weight="700" fill="#451a03">way round!</text>
+<text x="410" y="506" text-anchor="middle" font-size="13.5" fill="#475569">Each circle sits completely inside the one around it: a subset, like dolls inside dolls.</text>
+</svg>
