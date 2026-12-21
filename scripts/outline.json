@@ -1,0 +1,86 @@
+{
+  "_comment": "Subject outline: the parts and topic order shown on the study site. Each topic is listed by its file name (without .md). The build fails if a topic file is missing from this outline.",
+  "01": [
+    {"part": "Introduction", "topics": ["01. Basic-understanding-of-computers", "02. History-of-Computer-Beginning-of-IT", "03. Classification-of-computers"]},
+    {"part": "Hardware and Data Representation", "topics": ["04. Hardware-and-System-Unit", "05. Number-Systems-and-Data-Representation", "06. Boolean-Algebra-and-Logic-Gates", "07. Storage-Devices", "08. Input-Unit", "09. Output-Devices", "10. Computer-Bus-and-Ports"]},
+    {"part": "Software", "topics": ["11. Computer-Software", "12. Programming-Languages", "13. Operating-Systems", "14. Computer-Files", "15. Booting-and-Firmware-BIOS-vs-UEFI"]},
+    {"part": "Networks, Security and Society", "topics": ["16. Networking-Basics", "17. Computer-Virus-and-Malware-worm-trojan-ransomware-spyware", "18. Computer-Maintenance", "19. Computer-in-Daily-Life", "20. Global-Village", "21. Computer-Related-Organizations"]},
+    {"part": "Revision", "topics": ["computer_fundamentals"]}
+  ],
+  "02": [
+    {"part": "ICT Overview", "topics": ["01. ICT-overview"]},
+    {"part": "Emerging Technologies", "topics": ["02. Virtual-Reality-and-Augmented-Reality", "03. Cryosurgery", "04. Biometric-and-Bioinformatics", "05. Genetic-Engineering", "06. Nano-Technology"]}
+  ],
+  "03": [
+    {"part": "Operating System Theory", "topics": ["01. OS-Basics-process-memory-scheduling", "02. OS-Advanced-Topics-deadlock-threading-file-systems"]},
+    {"part": "Linux", "topics": ["03. Linux-commands-shell-file-permissions-directory-structure"]},
+    {"part": "Virtualization", "topics": ["04. Virtualization-concepts-VM-vs-container", "05. Type-1-vs-Type-2-Hypervisor"]},
+    {"part": "Revision", "topics": ["06. Bangladesh-Govt-Job-IT-OS-Guide", "topic"]}
+  ],
+  "04": [
+    {"part": "Web Development", "topics": ["01. Web-Design-and-Development-HTML-CSS-basics", "02. JavaScript-fundamentals", "03. PHP-fundamentals"]},
+    {"part": "Office Applications", "topics": ["04. MS-Office"]}
+  ],
+  "05": [
+    {"part": "Data Communication Basics", "topics": ["01. Data-Communication-Fundamentals", "02. Data-Transmission-Media", "03. Computer-Network-types-LAN-MAN-WAN-PAN", "04. Network-Topology", "05. Network-Devices-router-switch-hub-bridge-gateway"]},
+    {"part": "Network Models and Addressing", "topics": ["06. OSI-and-TCP-IP-Model", "07. Internet-and-IP-Addressing-IPv4-IPv6-subnetting", "08. Network-Protocols", "09. Network-Ports-common-port-numbers"]},
+    {"part": "Application Layer Services", "topics": ["10. DNS-resolution-process", "11. DHCP-lease-process", "12. E-Mail-SMTP-POP-IMAP", "13. HTTP-purpose-and-how-it-works", "14. HTTP-1.1-vs-HTTP-2-key-differences", "15. Why-HTTP-2-is-faster-multiplexing-header-compression", "16. HTTP-3-and-QUIC-UDP-based-transport", "17. Active-Directory-domain-forest-concept", "18. Others-misc-protocol-trivia"]},
+    {"part": "Network Security", "topics": ["19. Cryptography-symmetric-vs-asymmetric-hashing", "20. SSL-vs-TLS-definitions-which-is-more-secure", "21. Purpose-of-SSL-TLS-certificates-Certificate-Authorities", "22. Firewalls", "23. Cyber-Crime-and-Privacy"]},
+    {"part": "Internet and Telecommunication", "topics": ["24. Internet-Intranet-and-Extranet", "25. Internet-Browser", "26. Search-Engine", "27. Social-Network-Media", "28. Telephone-Fax", "29. Mobile-Phone", "30. Mobile-Features-and-Cellular-Data-Network-2G-3G-4G-5G"]}
+  ],
+  "06": [
+    {"part": "Number Systems", "topics": ["01. Number-Systems-binary-octal-hex-conversions", "02. Complement-System-1s-2s-complement"]},
+    {"part": "Boolean Algebra and Logic Gates", "topics": ["03. Boolean-Algebra", "04. Digital-Logic-gates-K-map"]},
+    {"part": "Digital Circuits", "topics": ["05. Combinational-and-Sequential-Circuits"]}
+  ],
+  "07": [
+    {"part": "Artificial Intelligence", "topics": ["01. Artificial-Intelligence-concepts-types", "02. Machine-Learning-supervised-unsupervised-reinforcement-basics"]},
+    {"part": "Robotics", "topics": ["03. Robotics"]}
+  ],
+  "08": [
+    {"part": "Cloud and Emerging Technologies", "topics": ["01. Cloud-Computing-IaaS-PaaS-SaaS", "02. Big-Data-3V-5V-Hadoop-basics", "03. IoT", "04. Blockchain", "05. E-Commerce"]},
+    {"part": "Data Center Infrastructure", "topics": ["06. Data-Center-definition-primary-functions-and-infrastructure-components", "07. Data-Center-Tiers-Tier-I-II-III-IV-differences", "08. Traditional-Data-Center-vs-Cloud-Data-Center", "09. Server-Virtualization-in-data-centers", "10. RAID-levels-and-drive-failure-recovery", "11. UPS-purpose-in-a-data-center", "12. Cooling-Management-in-data-centers"]}
+  ],
+  "09": [
+    {"part": "Programming Basics", "topics": ["01. Computer-Programming-Fundamentals", "02. Operators-and-Control-Flow-Loops", "03. Arrays-and-Functions", "04. Strings-Pointers-and-File-handling"]},
+    {"part": "Object-Oriented Programming", "topics": ["05. Various-Languages-and-OOP-C++-Java-classes-inheritance-polymorphism"]},
+    {"part": "Practice", "topics": ["06. C-Programming-dedicated-practice-set", "07. Output-Prediction-MCQ-practice-trace-code-predict-output"]}
+  ],
+  "10": [
+    {"part": "Basics", "topics": ["01. Basic-DS-concepts-and-complexity-notation-Big-O", "02. Array-Pointer"]},
+    {"part": "Linear and Non-linear Structures", "topics": ["03. Linked-List-Stack-Queue", "04. Tree-and-Graph"]},
+    {"part": "Algorithms", "topics": ["05. Sorting-Searching-Hash-Table-and-Complexity-Analysis"]}
+  ],
+  "11": [
+    {"part": "Database Basics", "topics": ["01. Database-Fundamentals", "02. Database-Keys-Primary-Foreign-Candidate-Composite-Index"]},
+    {"part": "SQL", "topics": ["03. SQL-DDL-DML-DCL-TCL", "04. Advanced-SQL-PL-SQL-Triggers"]},
+    {"part": "Database Design", "topics": ["05. Normalization-1NF-BCNF"]},
+    {"part": "Storage and Transactions", "topics": ["06. Indexing-trade-offs-when-it-does-doesnt-help-performance", "07. ACID-Properties"]}
+  ],
+  "12": [
+    {"part": "Theory of Computation", "topics": ["01. Automata-Theory-DFA-NFA-regular-expressions-grammars"]},
+    {"part": "Compiler Design", "topics": ["02. Compiler-phases-lexical-syntax-semantic-analysis-code-gen"]}
+  ],
+  "13": [
+    {"part": "Computer Architecture", "topics": ["01. Computer-Architecture-characteristics-Von-Neumann-model", "02. ALU-and-Control-Unit-functions", "03. CPU-Performance-Calculation-clock-speed-CPI-execution-time"]},
+    {"part": "Pipelining", "topics": ["04. Pipelining-DLX-pipeline-stages", "05. Pipeline-Hazards-structural-data-control-hazards"]},
+    {"part": "8086 Microprocessor and Assembly", "topics": ["06. Assembly-Language-common-rules-conventions", "07. 8086-Addressing-Modes", "08. 8086-Machine-Code-conversion-MOV-BL-AL-to-HEX"]},
+    {"part": "Embedded Systems", "topics": ["09. Embedded-Computers-Systems"]}
+  ],
+  "14": [
+    {"part": "Software Process", "topics": ["01. SDLC-Models-Waterfall-Agile-Spiral-Iterative", "02. Requirement-Analysis-and-Feasibility-Study"]},
+    {"part": "Design and Testing", "topics": ["03. Software-Design-coupling-cohesion", "04. Testing-Types-unit-integration-system-black-box-white-box"]},
+    {"part": "Project Management", "topics": ["05. Software-Project-Management-basics-Gantt-estimation"]}
+  ],
+  "15": [
+    {"part": "Computer Graphics", "topics": ["01. Basic-concepts-raster-vs-vector-graphics", "02. Common-algorithms-line-drawing-clipping-transformations"]}
+  ],
+  "16": [
+    {"part": "Logic and Sets", "topics": ["01. Propositional-and-Predicate-Logic", "02. Set-Theory", "03. Relations-and-Functions"]},
+    {"part": "Counting and Graphs", "topics": ["04. Combinatorics-and-Counting", "05. Graph-Theory"]}
+  ],
+  "17": [
+    {"part": "Electrical Circuits", "topics": ["01. Basic-Electricity-Ohms-law-circuits"]},
+    {"part": "Electronic Devices", "topics": ["02. Electronics-Devices-and-Circuits-diodes-transistors"]}
+  ]
+}
